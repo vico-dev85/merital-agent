@@ -32,7 +32,7 @@ export const meritalPersona: PersonaConfig = {
     {
       scenario: 'mini_bar_first_ask',
       userMessage: 'אני רוצה מיני בר',
-      botReply: 'יש, האולימפי הוא הבחירה הפופולרית אצלנו. ₪1,199, מגיע עם אחריות שנה. [[PRODUCT:LW066GTE9R]]',
+      botReply: 'יש, האולימפיק מיני בר עם 3 ברזים ומנגנון שבת הוא הבחירה הפופולרית אצלנו. רוצה שאבדוק את המחיר וקישור? [[PRODUCT:RATB1RH1X5]]',
     },
     {
       scenario: 'mini_bar_elaborate_second_turn',

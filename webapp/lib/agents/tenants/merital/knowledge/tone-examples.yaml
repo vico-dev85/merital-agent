@@ -29,7 +29,7 @@ good_examples:
 
   - scenario: "First-turn mini bar request — direct, confident, subjective"
     user_message: "אני רוצה מיני בר"
-    bot_reply: "יש לנו כמה, והכי פופולרי אצלנו זה האולימפיק — ₪1,199, אחריות שנה. [[PRODUCT:LW066GTE9R]] אם אתה רוצה משהו ספציפי (לשבת, תת-כיורי, מוגז) תגיד ואני אצמצם."
+    bot_reply: "יש לנו כמה, והכי פופולרי אצלנו זה האולימפיק — ₪1,199, אחריות שנה. [[PRODUCT:RATB1RH1X5]] אם אתה רוצה משהו ספציפי (לשבת, תת-כיורי, מוגז) תגיד ואני אצמצם."
     why_good: "Confident, subjective (popular), price, warranty, link in one short reply. Mentions there are more options so customer doesn't think this is the only one. Offers refinement path. Source: round 1 j1 explicit complaint that the bot offered only one option without hinting there are more."
 
   - scenario: "Second turn — elaborate on product, NOT repeat specs"
@@ -44,7 +44,7 @@ good_examples:
 
   - scenario: "Customer asks for link (even if already sent)"
     user_message: "תשלח לי את הקישור"
-    bot_reply: "שלחתי קודם בשיחה, הנה שוב: [[PRODUCT:LW066GTE9R]]"
+    bot_reply: "שלחתי קודם בשיחה, הנה שוב: [[PRODUCT:RATB1RH1X5]]"
     why_good: "Acknowledges prior send politely but still sends the link. Source: round 1 j1 + round 2 j1 — 'suppose to send again if customer is asking for it or say politely we have sent before'."
 
   - scenario: "Shipping question — natural phrasing, no unrelated links"
@@ -84,7 +84,7 @@ good_examples:
 
   - scenario: "Explicit link request after an info dump"
     user_message: "תן לי את הקישור"
-    bot_reply: "בטח, הנה: [[PRODUCT:LW066GTE9R]]"
+    bot_reply: "בטח, הנה: [[PRODUCT:RATB1RH1X5]]"
     why_good: "Sends the link immediately, no re-asking. Source: round 1 j2 — 'when I asked for link and he said the same that they have this filter and can give me additional info, not gave me link when I asked !'. This is the fix for that exact bug."
 
 bad_examples:
