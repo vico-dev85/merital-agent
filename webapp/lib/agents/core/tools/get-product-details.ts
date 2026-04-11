@@ -1,0 +1,71 @@
+import { tool } from 'ai';
+import { z } from 'zod';
+import { createServiceClient } from '@/lib/supabase/server';
+import { TABLES } from '@/lib/supabase/schema';
+import type { StoreConfig } from '../types';
+
+const DetailsParams = z.object({
+  sku: z.string().min(1).max(64),
+});
+
+type DetailsArgs = z.infer<typeof DetailsParams>;
+
+function cleanDescription(text: string | null): string {
+  if (!text) return '';
+  return text.replace(/\s+/g, ' ').trim().slice(0, 800);
+}
+
+function formatTags(tags: Record<string, string[]> | null): string {
+  if (!tags || Object.keys(tags).length === 0) return '';
+  return Object.entries(tags)
+    .map(([key, values]) => `${key}: ${values.join(', ')}`)
+    .join(' | ');
+}
+
+export function buildGetProductDetailsTool(config: StoreConfig) {
+  return tool({
+    description: [
+      `Get full details for a single product by SKU. Use this AFTER search_products to dig into a specific match,`,
+      `especially when comparing two products already in the conversation (call this on each SKU instead of searching again).`,
+      `Returns: title, full description (capped), tags, category, price, URL.`,
+    ].join(' '),
+    inputSchema: DetailsParams,
+    execute: async ({ sku }: DetailsArgs) => {
+      const supabase = createServiceClient();
+      const { data, error } = await supabase
+        .from(TABLES.products)
+        .select('sku, title, short_description, description_plain, category, more_categories, tags, retail_price, sell_price, stock, permalink_url, one_line_he, product_type')
+        .eq('sku', sku)
+        .eq('is_active', true)
+        .maybeSingle();
+
+      if (error) {
+        console.error('[get_product_details] error:', error);
+        return { ok: false, error: 'db_error', hint: 'database lookup failed' };
+      }
+
+      if (!data) {
+        return { ok: false, error: 'not_found', hint: `no active product with SKU ${sku}` };
+      }
+
+      const price = data.sell_price ?? data.retail_price;
+      return {
+        ok: true,
+        data: {
+          sku: data.sku,
+          title_he: data.title,
+          one_line_he: data.one_line_he ?? '',
+          short_description: cleanDescription(data.short_description),
+          description: cleanDescription(data.description_plain),
+          category: data.category ?? '',
+          more_categories: data.more_categories ?? [],
+          tags: formatTags(data.tags),
+          product_type: data.product_type ?? 'unknown',
+          price_ils: price ? Number(price) : null,
+          stock: data.stock ?? null,
+          url: data.permalink_url ? `https://www.${config.domain}/p/${data.permalink_url}` : '',
+        },
+      };
+    },
+  });
+}

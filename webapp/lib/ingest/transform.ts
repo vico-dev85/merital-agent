@@ -21,6 +21,7 @@ export interface MeritalProductRow {
   language: string;
   raw_data: Record<string, unknown>;
   content_hash: string;
+  one_line_he?: string | null;
 }
 
 export function stripHtml(html: string): string {

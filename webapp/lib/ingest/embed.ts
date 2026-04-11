@@ -1,7 +1,6 @@
-import { getOpenAI } from '../openai/client';
+import { embedCohere } from '../cohere/embed';
 
-export const EMBEDDING_MODEL = 'text-embedding-3-small';
-const BATCH_SIZE = 100;
+export const EMBEDDING_MODEL = 'embed-v4.0';
 
 export interface EmbeddingResult {
   sku: string;
@@ -9,28 +8,19 @@ export interface EmbeddingResult {
   embeddedText: string;
 }
 
-async function embedBatch(items: { sku: string; text: string }[]): Promise<EmbeddingResult[]> {
-  if (items.length === 0) return [];
-  const response = await getOpenAI().embeddings.create({
-    model: EMBEDDING_MODEL,
-    input: items.map((item) => item.text),
-  });
-  return response.data.map((d, i) => ({
-    sku: items[i].sku,
-    embedding: d.embedding,
-    embeddedText: items[i].text,
-  }));
-}
-
 export async function embedMany(
   items: { sku: string; text: string }[]
 ): Promise<EmbeddingResult[]> {
-  const results: EmbeddingResult[] = [];
-  for (let i = 0; i < items.length; i += BATCH_SIZE) {
-    const batch = items.slice(i, i + BATCH_SIZE);
-    const batchResults = await embedBatch(batch);
-    results.push(...batchResults);
-    console.log(`  embedded ${Math.min(i + BATCH_SIZE, items.length)}/${items.length}`);
+  if (items.length === 0) return [];
+  console.log(`  embedding ${items.length} products with Cohere ${EMBEDDING_MODEL}...`);
+  const texts = items.map((item) => item.text);
+  const vectors = await embedCohere(texts, 'search_document');
+  if (vectors.length !== items.length) {
+    throw new Error(`Cohere returned ${vectors.length} vectors for ${items.length} inputs`);
   }
-  return results;
+  return items.map((item, i) => ({
+    sku: item.sku,
+    embedding: vectors[i],
+    embeddedText: item.text,
+  }));
 }

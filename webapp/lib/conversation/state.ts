@@ -1,6 +1,5 @@
 import { createServiceClient } from '../supabase/server';
 import { TABLES } from '../supabase/schema';
-import { isFollowUpTurn } from '../rag/follow-up';
 import type { ConversationTurn } from '../rag/types';
 import type { CapabilityResult } from '../capabilities/types';
 
@@ -86,20 +85,11 @@ export async function saveConversationTurn(
 
   const trimmedHistory = newHistory.slice(-HISTORY_LIMIT);
 
-  // Update active_context based on the turn's shape:
-  //
-  //   1. Answer with products → set active_product_sku to the first product,
-  //      accumulate all shown SKUs in linked_product_skus (prevents card spam).
-  //
-  //   2. Answer without products + NOT a follow-up → TOPIC SWITCH. Clear
-  //      active_product_sku so the next turn doesn't drag the old product back.
-  //      This fixes the "asked about kitchen faucets, bot kept talking about
-  //      mini bar" bug.
-  //
-  //   3. Follow-up turn (any action) → leave active_product_sku alone.
-  //
-  //   4. Clarify/escalate actions → leave active_product_sku alone.
-  const followUp = isFollowUpTurn(userMessage);
+  // Update active_context based on the turn's shape.
+  // Simplified for agentic architecture: the agent sees linked_product_skus in
+  // its system prompt and judges whether to re-link. We don't clear
+  // active_product_sku on "no products" turns because the agent might be
+  // answering a follow-up about shipping/warranty/etc. for the same active product.
   let updatedContext = { ...ctx.active_context };
 
   if (result.action === 'answer' && result.products.length > 0) {
@@ -109,31 +99,14 @@ export async function saveConversationTurn(
     const newSkus = result.products.map((p) => p.sku);
     const mergedLinked = Array.from(new Set([...prevLinked, ...newSkus]));
 
-    // Clear last_clarification_asked since we've moved past the clarification
-    const { last_clarification_asked: _c1, ...rest1 } = updatedContext;
     updatedContext = {
-      ...rest1,
+      ...updatedContext,
       active_product_sku: result.products[0].sku,
       linked_product_skus: mergedLinked,
       last_retrieval_count: result.products.length,
     };
-  } else if (result.action === 'answer' && result.products.length === 0 && !followUp) {
-    // Topic switched but no new product focus — clear stale active_product_sku
-    // AND any pending clarification context.
-    const { active_product_sku: _dropped, last_clarification_asked: _c2, ...rest } =
-      updatedContext;
-    updatedContext = rest;
-  } else if (result.action === 'clarify') {
-    // Remember what we just asked so the next turn's understandQuery knows not to re-ask.
-    updatedContext = {
-      ...updatedContext,
-      last_clarification_asked: result.text,
-    };
-  } else if (result.action === 'answer' && result.products.length === 0 && followUp) {
-    // Follow-up with no products attached — clear clarification if any (we responded).
-    const { last_clarification_asked: _c3, ...rest } = updatedContext;
-    updatedContext = rest;
   }
+  // For answer-without-products, clarify, or escalate — leave active_context untouched.
 
   const now = new Date();
   const escalated_at_str =

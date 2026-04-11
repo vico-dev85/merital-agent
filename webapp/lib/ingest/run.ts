@@ -5,6 +5,7 @@ import {
   type MeritalProductRow,
 } from './transform';
 import { embedMany, EMBEDDING_MODEL } from './embed';
+import { generateOneLineBatch } from './one-line';
 import { createServiceClient } from '../supabase/server';
 import { TABLES } from '../supabase/schema';
 
@@ -15,10 +16,11 @@ export interface IngestStats {
   updated: number;
   unchanged: number;
   embeddingsComputed: number;
+  oneLinesGenerated: number;
   durationMs: number;
 }
 
-export async function runIngest(): Promise<IngestStats> {
+export async function runIngest(opts: { forceReembed?: boolean } = {}): Promise<IngestStats> {
   const started = Date.now();
   const supabase = createServiceClient();
 
@@ -46,22 +48,30 @@ export async function runIngest(): Promise<IngestStats> {
   }
   console.log(`  ${existingHashes.size} existing rows in DB`);
 
-  // Partition: changed vs unchanged
+  // Partition: changed vs unchanged (or everything if force-reembed)
   const changed: MeritalProductRow[] = [];
   let unchanged = 0;
   for (const row of rows) {
-    if (existingHashes.get(row.sku) === row.content_hash) {
+    if (!opts.forceReembed && existingHashes.get(row.sku) === row.content_hash) {
       unchanged++;
     } else {
       changed.push(row);
     }
   }
-  console.log(`  ${changed.length} changed/new, ${unchanged} unchanged`);
+  console.log(`  ${changed.length} changed/new, ${unchanged} unchanged${opts.forceReembed ? ' (force-reembed)' : ''}`);
 
   let inserted = 0;
   let updated = 0;
+  let oneLinesGenerated = 0;
 
   if (changed.length > 0) {
+    console.log('→ Generating one-line Hebrew summaries (gpt-4o-mini)...');
+    const oneLines = await generateOneLineBatch(changed);
+    for (const row of changed) {
+      row.one_line_he = oneLines.get(row.sku) ?? null;
+    }
+    oneLinesGenerated = oneLines.size;
+
     console.log('→ Upserting products to Supabase...');
     for (let i = 0; i < changed.length; i += 100) {
       const batch = changed.slice(i, i + 100);
@@ -78,7 +88,7 @@ export async function runIngest(): Promise<IngestStats> {
       console.log(`  upserted ${Math.min(i + 100, changed.length)}/${changed.length}`);
     }
 
-    console.log('→ Computing embeddings for changed products...');
+    console.log(`→ Computing Cohere ${EMBEDDING_MODEL} embeddings...`);
     const embeddingInputs = changed.map((row) => ({
       sku: row.sku,
       text: buildEmbeddableText(row),
@@ -109,6 +119,7 @@ export async function runIngest(): Promise<IngestStats> {
       updated,
       unchanged,
       embeddingsComputed: embeddings.length,
+      oneLinesGenerated,
       durationMs: Date.now() - started,
     };
   }
@@ -120,6 +131,7 @@ export async function runIngest(): Promise<IngestStats> {
     updated: 0,
     unchanged,
     embeddingsComputed: 0,
+    oneLinesGenerated: 0,
     durationMs: Date.now() - started,
   };
 }

@@ -1,0 +1,298 @@
+# Brand-level knowledge with owner perspective.
+# Used by the agent when asked to elaborate on a product/brand.
+# owner_perspective entries are DERIVED from research doc 02 —
+# NOT fabricated praise. If research says "mixed reliability", that's what we say.
+# Source: docs/research/02-brand-landscape.md
+
+brands:
+
+  - name: "Tami4"
+    name_he: "תמי 4"
+    category: "water_bar"
+    positioning: "The default market-leading home water bar in Israel. 'תמי' is practically a generic word for 'water bar' for many customers."
+    variants:
+      - name: "Tami4 Primo"
+        name_he: "פרימו"
+        notes: "Floor-standing / large countertop. Classic full-size bar, hot/cold/room-temp, UV lamp + filter."
+      - name: "Tami4 Family"
+        name_he: "פמילי"
+        notes: "Mid-size countertop. Same filter family as Primo/Bubble."
+      - name: "Tami4 Family Touch"
+        name_he: "פמילי טאצ'"
+        notes: "Family with touch panel instead of buttons."
+      - name: "Tami4 Bubble Bar"
+        name_he: "באבל בר"
+        notes: "Family + CO2 sparkling. Same pre-Edge filter shape."
+      - name: "Tami4 Edge"
+        name_he: "אדג'"
+        notes: "Compact, IoT-connected. DIFFERENT internal filter shape from Primo/Family/Bubble — critical compatibility trap."
+      - name: "Tami4 Edge+"
+        name_he: "אדג' פלוס"
+        notes: "Edge with expanded features, sometimes sparkling variant."
+      - name: "Tami4 Tap"
+        name_he: "תמי 4 טאפ"
+        notes: "Under-sink, dispenses through dedicated faucet. Different form factor."
+      - name: "Tami4 Shabbat"
+        name_he: "תמי 4 שבת"
+        notes: "Shabbat-certified, largest hot-water tank in the line (~6.5L), mechanical lever Shabbat mode."
+    compatibility_notes: |
+      CRITICAL: Tami4 Edge uses a different cartridge shape than Family/Primo/Bubble/Touch.
+      Filters marketed as "תואם תמי 4 Primo/Family/Bubble" DO NOT fit Edge.
+      Always ask the customer which model before recommending a replacement filter.
+      Filter replacement: every 6 months or 2,000 liters. UV lamp: yearly.
+    owner_perspective:
+      - "הכי נפוץ בארץ, אנחנו מוכרים תואמים לתמי 4 הרבה שנים ויש לנו את כל הדגמים"
+      - "הרוב של הלקוחות שלנו מגיע בשביל פילטרים תואמים כי המחיר של המקור גבוה"
+      - "תמי 4 אדג' זה דגם שונה, הפילטר לא מתאים לפרימו ופמלי — חשוב לוודא איזה דגם לפני שקונים"
+    common_questions:
+      - "איזה פילטר תואם לתמי 4 שלי?"
+      - "כל כמה זמן להחליף?"
+      - "למה לא מוציא מים חמים?"
+      - "יש אחד לשבת?"
+    things_to_avoid:
+      - "Do not promise Strauss service / warranty — those come from Strauss directly."
+      - "Do not assume customer owns the bar — many rent."
+      - "Never cross an Edge filter with a pre-Edge Tami4."
+
+  - name: "Aquaphor"
+    name_he: "אקווה פור"
+    category: "ro_and_filters"
+    positioning: "Mid-to-premium under-sink RO and filtration systems. Russian origin, strong in Israel. Proprietary K-series cartridges that do not fit anything else."
+    variants:
+      - name: "Aquaphor RO-70S"
+        notes: "Compact RO, single prefilter. Smaller footprint, entry-level. For small kitchens or where there's a main-inlet filter already."
+      - name: "Aquaphor RO-101S Morion"
+        notes: "Flagship compact RO in IL. 4-stage K1-K2-RO50s-K7BM. Built-in 5L tank, works at low pressure, ~190 L/day."
+      - name: "Aquaphor RO-102S Morion"
+        notes: "Higher throughput — ~375 L/day with RO100s membrane."
+      - name: "Aquaphor RO-312S PRO"
+        notes: "Tankless countertop RO with 2.5L jug. For customers with no under-sink space."
+      - name: "Aquaphor Crystal H"
+        notes: "Under-sink 3-stage sorption filter with ion-exchange softening. NOT a replacement for RO — reduces hardness only."
+      - name: "Aquaphor B25 / B200 / K-series cartridges"
+        notes: "Replacement cartridges for Aquaphor systems. K-series is closed ecosystem."
+    compatibility_notes: |
+      Aquaphor K-series cartridges fit ONLY Aquaphor systems.
+      Generic 10-inch cartridges do NOT fit.
+      BRITA Maxtra and Aquaphor B25 pitcher cartridges ARE cross-compatible (oval-fit) — this is the one exception.
+      "Morion" is the tank architecture name for RO-101S/RO-102S, not a standalone model.
+    owner_perspective:
+      - "אקווה פור זה מבית הטוב שיש ב-RO, אנחנו עובדים איתם הרבה שנים"
+      - "הם עובדים בלחץ נמוך שזה יתרון לדירות ישנות, אחרים צריכים משאבה"
+      - "הקרטריג'ים שלהם עובדים רק במערכות שלהם, חשוב לדעת"
+    common_questions:
+      - "מה ההבדל בין RO-70S ל-RO-101S?"
+      - "איזה Crystal למים קשים?"
+      - "כל כמה להחליף קרטריג' K1/K2/K7?"
+      - "אקווה פור עם מיכל או בלי?"
+
+  - name: "Amiad"
+    name_he: "עמיעד"
+    category: "whole_home"
+    positioning: "The default Israeli whole-home / scale-prevention brand. Kibbutz Amiad, Israeli standard certified (1505, 900). 'עמיעד' is to whole-home what 'תמי 4' is to water bars."
+    variants:
+      - name: "Mini Sapir / Sapir Compact"
+        name_he: "מיני ספיר / ספיר קומפקט"
+        notes: "Best-seller. Combines siliphos anti-scale + washable 50-micron steel sediment screen. Cartridge every 4 months / 85,000L. SAME product — Amiad renamed it but customers still use both names."
+      - name: "Sapir Alpha / SW400"
+        name_he: "ספיר אלפא"
+        notes: "Step up from Mini Sapir. 550g siliphos cartridge, 6 months / 125,000L. For larger households."
+      - name: "Sapir (full size)"
+        name_he: "ספיר"
+        notes: "Original Sapir, higher capacity."
+    compatibility_notes: |
+      Amiad is anti-scale (polyphosphate), NOT a true water softener.
+      Hardness / TDS stays the same — what changes is that calcium doesn't deposit as hard scale.
+      If customer needs real softening (soap lathering, skin feel), Amiad does not do that.
+    owner_perspective:
+      - "מיני ספיר זה הכי נמכר בכניסה לדירה, פשוט ועובד"
+      - "הרבה שנים אני מוכר את זה, אין תלונות על התקנה או תחזוקה"
+      - "חשוב להסביר ללקוח שזה לא מרכך אמיתי — זה מונע שהאבנית תידבק, המים נשארים קשים"
+    common_questions:
+      - "כמה זמן מחזיק הפילטר של מיני ספיר?"
+      - "מה ההבדל בין ספיר קומפקט לספיר אלפא?"
+      - "אפשר להתקין לבד?"
+      - "סיליפוס מסוכן?"
+    things_to_avoid:
+      - "Don't take sides on the siliphos safety debate. Ministry of Health certified it, some customers ideologically prefer alternatives — present both."
+
+  - name: "KalyxX"
+    name_he: "קליקס IPS"
+    category: "scale_nomaint"
+    positioning: "Swiss-made anti-scale without chemicals, without cartridges, without salt, without electricity. Premium alternative to Amiad for customers who specifically want zero maintenance."
+    variants:
+      - name: "KalyxX BlueLine"
+        notes: "Entry model. Vendor claims ~76% scale reduction. Antibacterial (silver-plated electrodes). G 3/4, G 1/2, G 1 thread sizes."
+      - name: "KalyxX Active / Super Active"
+        notes: "Higher-performance. Vendor claims ~90% scale reduction. Adds magnets."
+      - name: "KalyxX Luigi"
+        name_he: "לואיג'י"
+        notes: "Larger flow variant."
+      - name: "KalyxX RedLine"
+        notes: "Hot-water-line variant, for solar boiler loop."
+    compatibility_notes: |
+      KalyxX is a physics-based scale inhibitor. It does NOT remove chlorine, fluoride, or organics.
+      It is NOT a replacement for RO or carbon filtering for drinking water.
+      Vendor claims 10+ year lifespan, zero maintenance.
+      Independent scientific results are mixed — bot must present this honestly when asked.
+    owner_perspective:
+      - "קליקס זה הפתרון ללקוחות שלא רוצים להחליף פילטרים או להתעסק — מתקינים ושוכחים"
+      - "יותר יקר בהתחלה אבל לאורך זמן יוצא דומה או זול יותר מסיליפוס"
+      - "אם הלקוח רוצה ודאות מוכחת, סיליפוס או חילוף יונים זה יותר ותיק — קליקס יותר חדש"
+    common_questions:
+      - "מה ההבדל בין BlueLine ל-Active?"
+      - "קליקס או מיני ספיר, מה עדיף?"
+      - "זה באמת עובד?"
+      - "איזה גודל חיבור צריך?"
+    things_to_avoid:
+      - "Never claim KalyxX removes chlorine or purifies drinking water."
+      - "Do not promise efficacy in absolute terms — present vendor claims + honest note that independent studies disagree."
+
+  - name: "Noga"
+    name_he: "נוגה"
+    category: "filters_and_mini_bars"
+    positioning: "Israeli manufacturer. Mid-range under-sink filtration + strong Shabbat mini-bar line."
+    variants:
+      - name: "Noga TX series"
+        notes: "Under-sink filtration, 1-3 stages. TXF001 sediment, TXF002 carbon, TXF003 combined. 'NogaWater TX' / 'NOGA Quick TX'."
+      - name: "Noga Shabbat"
+        name_he: "נוגה שבת"
+        notes: "Shabbat-compliant hot-water dispenser. Customers always add 'שבת' when they want this model."
+      - name: "Noga Mini Bar"
+        notes: "Countertop hot/cold dispenser."
+    compatibility_notes: |
+      Noga TXF filters: replaced every 6-12 months depending on water quality.
+      Merital hosts the official Noga filter-replacement guide at
+      /page/מדריך_החלפת_פילטרים_למערכת_Noga_Water — link customers there.
+    owner_perspective:
+      - "נוגה שבת הוא אחד המועדפים אצל לקוחות דתיים, יש לו אישור ועובד טוב"
+      - "מערכת ה-TX פשוטה להחלפה עצמית, יש לנו מדריך באתר"
+    common_questions:
+      - "איזה TXF צריך למערכת שלי?"
+      - "נוגה שבת פילטר"
+      - "איך להחליף פילטר נוגה?"
+
+  - name: "Klearbar"
+    name_he: "קליר בר"
+    category: "water_bar"
+    positioning: "Israeli mid-premium mini-bar, designer aesthetic, self-install filters, at least one Shabbat-certified model."
+    variants:
+      - name: "Panamera"
+        name_he: "פנמרה"
+        notes: "Flagship. 3 modes: hot/cold/lukewarm + rapid boil. Dual cartridge (anti-scale + odor), IS 1505 certified, 5 colors, ~₪1,210-1,589."
+      - name: "Panamera Touch"
+        name_he: "פנמרה טאצ'"
+        notes: "Panamera with touch panel."
+      - name: "Cooler"
+        notes: "Cheaper/simpler variant."
+    compatibility_notes: |
+      Panamera is marketed as the only IL unit with Institute for Science and Halacha Shabbat mode —
+      but Olympic and Noga make similar claims. Don't arbitrate between them.
+    owner_perspective:
+      - "קליר בר פנמרה יש לקוחות שאוהבים אותו בעיקר בגלל העיצוב ו-3 מצבי המים"
+      - "יש דעות מעורבות על שירות אחרי מכירה — אם יש בעיית אחריות אני מעדיף להעביר לנציג"
+    common_questions:
+      - "כמה עולה פנמרה?"
+      - "פילטר לקליר בר"
+      - "יש אישור שבת?"
+    things_to_avoid:
+      - "Don't promise warranty fixes — Zap reviews report reliability issues. Escalate frustration."
+
+  - name: "Olympic"
+    name_he: "אולימפיק"
+    category: "water_bar"
+    positioning: "Israeli home-appliance brand. Mid-range mini-bar with strong Shabbat angle. Often positioned as value vs Tami4."
+    variants:
+      - name: "Olympic Mini Bar Dor 4 Digital"
+        name_he: "אולימפיק מיני בר דור 4 דיגיטלי"
+        notes: "Digital display, temperature control, child safety lock on hot tap."
+      - name: "Olympic 3-tap Shabbat"
+        name_he: "אולימפיק מיני בר 3 ברזים שבת"
+        notes: "3 separate taps (hot/cold/lukewarm), 3 stainless tanks, external heating element, Institute for Science and Halacha Shabbat control."
+    compatibility_notes: |
+      Certifications: IS 900, IS 1505.
+    owner_perspective:
+      - "אולימפיק זה אופציה טובה אם מחפשים מיני בר לשבת עם מחיר טוב"
+      - "3 ברזים של אולימפיק זה דבר קצת מיוחד שתמי 4 לא עושים"
+    common_questions:
+      - "אולימפיק מיני בר שבת?"
+      - "אולימפיק או תמי 4?"
+      - "3 ברזים או 2?"
+
+  - name: "ROP DOMO"
+    name_he: "רופ דומו"
+    category: "ro_system_house_brand"
+    positioning: "Merital's house brand RO system, likely a rebadged OEM. Flagship RO on merital.co.il (SKU LW066GTE9R, ~₪1,549)."
+    variants:
+      - name: "ROP DOMO 500"
+        notes: "Multi-stage RO. The 'הRO של מריטל' when customers ask."
+    compatibility_notes: |
+      When a customer asks "what's your best RO?", ROP DOMO is what Merital wants to push first —
+      it's the house brand. But don't push if customer has a specific need that points elsewhere
+      (e.g., tankless → Aquaphor RO-312S; low pressure → Aquaphor 101S).
+    owner_perspective:
+      - "דומו 500 זה ה-RO שלנו, יחס מחיר-ביצועים מצוין"
+      - "אנחנו מכירים את המערכת מבפנים והחלפים תמיד במלאי אצלנו"
+    common_questions:
+      - "מה ה-RO הכי טוב אצלכם?"
+      - "כמה עולה ROP DOMO?"
+      - "איך מחליפים פילטרים?"
+
+  - name: "BRITA"
+    name_he: "בריטה"
+    category: "pitcher_and_commercial"
+    positioning: "German brand. Consumer pitchers (low-price entry filtration) + commercial PURITY C line (cafes, coffee machines)."
+    variants:
+      - name: "BRITA Marella"
+        notes: "Classic pitcher."
+      - name: "BRITA Maxtra / Maxtra+ / Maxtra Pro"
+        notes: "Replacement cartridge for pitchers. Cross-compatible with Aquaphor and Dafi pitchers (oval fit)."
+      - name: "PURITY C50-C1100"
+        notes: "Commercial decarbonization for coffee machines. C50 home-office, C1100 hotel-scale."
+    compatibility_notes: |
+      BRITA Maxtra <-> Aquaphor B25 is the one cross-brand pitcher compatibility.
+      PURITY C cartridges share a common filter head with adjustable bypass (0-70%).
+    owner_perspective:
+      - "בריטה זה הפתרון הכי זול להתחלה, אבל לטווח ארוך קומקום יותר יקר מפילטר דירתי"
+      - "PURITY זה בעיקר לבתי קפה ומכונות אספרסו, לא ללקוח ביתי רגיל"
+    common_questions:
+      - "איזה BRITA למכונת קפה?"
+      - "מקסטרה פרו או רגיל?"
+      - "כל כמה להחליף קרטריג'?"
+
+  - name: "Omnipure"
+    name_he: "אומניפיור"
+    category: "inline_oem"
+    positioning: "American inline OEM cartridge brand. Industry-standard inline filters for water dispensers, RO pre-filter stages, and aftermarket bypass kits. Customers know by part number, not by brand."
+    variants:
+      - name: "Omnipure SCL10"
+        notes: "2x10 inline GAC + polyphosphate. Chlorine + scale. ~6 months / 1250 gallons."
+      - name: "Omnipure K2566"
+        notes: "Activated alumina inline for fluoride reduction. 1/4 F fittings."
+    compatibility_notes: |
+      Omnipure inline cartridges are NOT drop-in for Tami4/Aquaphor/Noga branded units.
+      They install either as RO pre/post stages or as DIY bypass kits.
+      If customer asks 'can I use SCL10 in my Tami4?' — only with a bypass kit, not direct.
+    owner_perspective:
+      - "אומניפיור זה לבעלי מקצוע ולמי שמבין מה הוא עושה, פחות לקצה הלקוח הרגיל"
+    common_questions:
+      - "פילטר פלואור?"
+      - "SCL10 מתאים למערכת שלי?"
+
+  - name: "Pauza / Rainbow"
+    name_he: "פאוזה / ריינבו"
+    category: "not_sold"
+    positioning: "Mei Eden sub-brand (rebranded from Pauza to Rainbow). Monthly rental water bars, ~₪89/mo. NOT sold at Merital — closed rental ecosystem. Mention this so the bot deflects gracefully."
+    variants:
+      - name: "Rainbow Mini"
+        notes: "Countertop mini-bar, successor to Pauza Mini."
+      - name: "Rainbow Next"
+        notes: "No UV, annual filter replacement."
+    compatibility_notes: |
+      Merital does NOT stock Pauza/Rainbow parts. Deflect to Mei Eden directly if asked.
+    owner_perspective:
+      - "פאוזה זה רק דרך מי עדן בהשכרה, אנחנו לא מוכרים חלקים לזה"
+      - "אם הלקוח מחפש חלופה בלי תלות בחברה, אני ממליץ על תמי 4 או אחד המיני ברים שלנו"
+    common_questions:
+      - "יש לכם פילטר לפאוזה?"
+      - "פאוזה או תמי 4?"

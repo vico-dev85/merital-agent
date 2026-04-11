@@ -1,0 +1,592 @@
+# Customer terms -> canonical catalog terms (Hebrew)
+# Used to rewrite user queries before vector search.
+# Most important: symptom words -> product category words.
+# Source: docs/research/01-hebrew-customer-vocabulary.md + 02-brand-landscape.md
+
+aliases:
+
+  # ===== SCALE / SOFTENING (CRITICAL — biggest test failure, journey 3) =====
+  # Israeli customers say "ריכוך מים" but usually mean anti-scale, not true ion-exchange.
+  ריכוך מים:
+    canonical: "מערכת נגד אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad", "KalyxX", "Siliphos"]
+    search_hint: "anti-scale system, NOT mini bar / water cooler. Clarify: whole-house or point-of-use?"
+
+  מרכך מים:
+    canonical: "מערכת נגד אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad", "KalyxX", "Siliphos"]
+    search_hint: "ambiguous: usually anti-scale (Amiad/KalyxX), rarely real salt softener. Ask if they want whole-house."
+
+  מרכך מלח:
+    canonical: "מרכך מים חילוף יונים"
+    category: "softener_ion_exchange"
+    brands_to_surface: []
+    search_hint: "true salt softener — rare in IL apartments. Probably escalate."
+
+  מים קשים:
+    canonical: "מערכת נגד אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad", "KalyxX", "Siliphos"]
+    search_hint: "hard water symptom — route to anti-scale whole-house."
+
+  אבנית:
+    canonical: "מונע אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad", "KalyxX", "Siliphos"]
+    search_hint: "scale complaint — ask where (kettle? whole house? boiler?)."
+
+  אבנית בקומקום:
+    canonical: "מונע אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad Sapir Compact", "Siliphos"]
+    search_hint: "kettle scale — cheap siliphos-based whole-house usually enough."
+
+  מסנן אבנית:
+    canonical: "מסנן אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad", "Siliphos"]
+
+  פילטר אבנית:
+    canonical: "מסנן אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad", "Siliphos"]
+
+  מונע אבנית:
+    canonical: "מונע אבנית"
+    category: "scale"
+    brands_to_surface: ["Amiad", "KalyxX", "Siliphos"]
+
+  מונע אבנית מגנטי:
+    canonical: "מונע אבנית אלקטרוני ללא תחזוקה"
+    category: "scale_nomaint"
+    brands_to_surface: ["KalyxX"]
+    search_hint: "physics-based, no cartridges — KalyxX line."
+
+  מונע אבנית אלקטרוני:
+    canonical: "מונע אבנית אלקטרוני ללא תחזוקה"
+    category: "scale_nomaint"
+    brands_to_surface: ["KalyxX"]
+
+  ללא סיליפוס:
+    canonical: "מונע אבנית ללא כימיקלים"
+    category: "scale_nomaint"
+    brands_to_surface: ["KalyxX"]
+    search_hint: "customer actively avoiding siliphos — route to KalyxX physics-based."
+
+  ללא כימיקלים:
+    canonical: "מונע אבנית ללא כימיקלים"
+    category: "scale_nomaint"
+    brands_to_surface: ["KalyxX"]
+
+  פתרון טבעי לאבנית:
+    canonical: "מונע אבנית ללא כימיקלים"
+    category: "scale_nomaint"
+    brands_to_surface: ["KalyxX"]
+
+  # ===== MINI BAR / WATER BAR =====
+  # Customers blur "מיני בר" and "בר מים" — treat as same category space.
+  מיני בר:
+    canonical: "בר מים שולחני"
+    category: "water_bar"
+    brands_to_surface: ["Olympic", "Klearbar", "Noga", "Tami4 Edge"]
+    search_hint: "main unit, NOT stand / accessory. Exclude if query also mentions כן/מעמד/עגלה/מגש/טפטוף."
+
+  מיני-בר:
+    canonical: "בר מים שולחני"
+    category: "water_bar"
+    brands_to_surface: ["Olympic", "Klearbar", "Noga", "Tami4 Edge"]
+
+  בר מים:
+    canonical: "בר מים"
+    category: "water_bar"
+    brands_to_surface: ["Tami4", "Olympic", "Klearbar"]
+    search_hint: "floor-standing OR countertop — do not assume. Ask if unclear."
+
+  בר מים שולחני:
+    canonical: "בר מים שולחני"
+    category: "water_bar"
+    brands_to_surface: ["Olympic", "Klearbar", "Noga", "Tami4 Edge"]
+
+  בר מים עומד:
+    canonical: "בר מים עומד"
+    category: "water_bar_floor"
+    brands_to_surface: ["Tami4 Primo"]
+
+  מתקן מים:
+    canonical: "בר מים"
+    category: "water_bar"
+    brands_to_surface: ["Tami4", "Olympic", "Klearbar"]
+
+  מטהר מים:
+    canonical: "מערכת סינון מים"
+    category: "water_purifier"
+    brands_to_surface: ["Aquaphor", "Noga"]
+    search_hint: "leans toward active purification (UV/RO/multi-stage), not passive filter."
+
+  בר מים לשבת:
+    canonical: "בר מים כשר לשבת"
+    category: "water_bar_shabbat"
+    brands_to_surface: ["Noga Shabbat", "Olympic Shabbat", "Klearbar Panamera", "Tami4 Shabbat"]
+    search_hint: "HARD filter: only Shabbat-certified models. Mention Zomet cert if present."
+
+  בר שבת:
+    canonical: "בר מים כשר לשבת"
+    category: "water_bar_shabbat"
+    brands_to_surface: ["Noga Shabbat", "Olympic", "Klearbar", "Tami4 Shabbat"]
+
+  דגם שבת:
+    canonical: "בר מים כשר לשבת"
+    category: "water_bar_shabbat"
+    brands_to_surface: ["Noga Shabbat", "Olympic", "Klearbar", "Tami4 Shabbat"]
+
+  אישור צומת:
+    canonical: "בר מים כשר לשבת"
+    category: "water_bar_shabbat"
+    brands_to_surface: ["Noga Shabbat", "Olympic", "Klearbar", "Tami4 Shabbat"]
+    search_hint: "Zomet certification — take religious customer seriously, don't offer non-cert alternatives."
+
+  בר תת כיורי:
+    canonical: "בר מים תת כיורי"
+    category: "water_bar_undersink"
+    brands_to_surface: ["Tami4Tap", "Electra Bar", "Quooker"]
+
+  תת כיורי:
+    canonical: "מערכת תת כיורית"
+    category: "undersink"
+    brands_to_surface: ["Aquaphor", "Tami4Tap"]
+
+  בר מוגזים:
+    canonical: "בר מים מוגזים"
+    category: "water_bar_sparkling"
+    brands_to_surface: ["Tami4 Bubble Bar"]
+
+  בובל בר:
+    canonical: "בר מים מוגזים"
+    category: "water_bar_sparkling"
+    brands_to_surface: ["Tami4 Bubble Bar"]
+
+  # ===== REVERSE OSMOSIS =====
+  אוסמוזה:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "ro_system"
+    brands_to_surface: ["ROP DOMO", "Aquaphor"]
+
+  אוסמוזה הפוכה:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "ro_system"
+    brands_to_surface: ["ROP DOMO", "Aquaphor"]
+
+  מערכת RO:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "ro_system"
+    brands_to_surface: ["ROP DOMO", "Aquaphor"]
+
+  מערכת 5 שלבים:
+    canonical: "מערכת אוסמוזה 5 שלבים"
+    category: "ro_system"
+    brands_to_surface: ["ROP DOMO", "Aquaphor"]
+
+  מערכת 6 שלבים:
+    canonical: "מערכת אוסמוזה 6 שלבים עם מינרלייזר"
+    category: "ro_system"
+    brands_to_surface: ["ROP DOMO", "Aquaphor"]
+
+  מערכת 7 שלבים:
+    canonical: "מערכת אוסמוזה 7 שלבים"
+    category: "ro_system"
+    brands_to_surface: ["Aquaphor"]
+    search_hint: "often a marketing number — real difference is 5 vs 6. Explain honestly."
+
+  מינרלייזר:
+    canonical: "מחסנית מינרלים"
+    category: "ro_accessory"
+    brands_to_surface: ["Aquaphor"]
+
+  ממברנה:
+    canonical: "ממברנת אוסמוזה"
+    category: "ro_part"
+
+  מיכל אגירה:
+    canonical: "מיכל אגירה RO"
+    category: "ro_part"
+
+  # ===== FILTERS (GENERAL + CATEGORIES) =====
+  פילטר:
+    canonical: "פילטר מים"
+    category: "filter"
+    search_hint: "ambiguous — ask if replacement/compatible, RO, whole-home, pitcher..."
+
+  מסנן:
+    canonical: "מסנן מים"
+    category: "filter"
+
+  פילטר חלופי:
+    canonical: "פילטר להחלפה"
+    category: "replacement_cart"
+
+  פילטר תואם:
+    canonical: "פילטר תואם אפטרמרקט"
+    category: "replacement_cart"
+    search_hint: "aftermarket — Merital's core business. Always ask which device."
+
+  תואם:
+    canonical: "פילטר תואם"
+    category: "replacement_cart"
+
+  מסנן חלופי:
+    canonical: "מסנן להחלפה"
+    category: "replacement_cart"
+
+  מחסנית:
+    canonical: "מחסנית פילטר"
+    category: "replacement_cart"
+
+  מחסנית סינון:
+    canonical: "מחסנית סינון"
+    category: "replacement_cart"
+
+  פילטר משקעים:
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+
+  מסנן משקעים:
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+
+  פילטר פחם:
+    canonical: "מסנן פחם פעיל"
+    category: "carbon_filter"
+
+  מסנן פחם:
+    canonical: "מסנן פחם פעיל"
+    category: "carbon_filter"
+
+  פחם פעיל:
+    canonical: "מסנן פחם פעיל"
+    category: "carbon_filter"
+
+  פילטר 5 מיקרון:
+    canonical: "מסנן משקעים 5 מיקרון"
+    category: "sediment_filter"
+
+  פילטר 1 מיקרון:
+    canonical: "מסנן משקעים 1 מיקרון"
+    category: "sediment_filter"
+
+  נורת UV:
+    canonical: "נורת UV"
+    category: "uv_lamp"
+    search_hint: "replaced yearly. Component inside many bars/purifiers."
+
+  מסנן פלואור:
+    canonical: "מסנן פלואוריד"
+    category: "specialty"
+    brands_to_surface: ["Omnipure K2566"]
+
+  מסנן פלואוריד:
+    canonical: "מסנן פלואוריד"
+    category: "specialty"
+    brands_to_surface: ["Omnipure K2566"]
+
+  # ===== WHOLE-HOME / MAIN INLET =====
+  מסנן דירתי:
+    canonical: "מסנן מים דירתי"
+    category: "wholehome"
+    brands_to_surface: ["Amiad", "KalyxX"]
+
+  פילטר דירתי:
+    canonical: "מסנן מים דירתי"
+    category: "wholehome"
+    brands_to_surface: ["Amiad", "KalyxX"]
+
+  מסנן ראשי:
+    canonical: "מסנן מים ראשי"
+    category: "wholehome"
+    brands_to_surface: ["Amiad", "KalyxX"]
+
+  פילטר לבית:
+    canonical: "מסנן מים דירתי"
+    category: "wholehome"
+    brands_to_surface: ["Amiad", "KalyxX"]
+
+  בכניסה לדירה:
+    canonical: "מסנן כניסה לדירה"
+    category: "wholehome"
+    brands_to_surface: ["Amiad", "KalyxX"]
+
+  מסנן כניסה:
+    canonical: "מסנן כניסה לדירה"
+    category: "wholehome"
+    brands_to_surface: ["Amiad", "KalyxX"]
+
+  # ===== PITCHER FILTERS =====
+  קנקן סינון:
+    canonical: "קנקן סינון מים"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor", "Dafi"]
+
+  קנקן בריטה:
+    canonical: "קנקן סינון מים"
+    category: "pitcher"
+    brands_to_surface: ["BRITA"]
+
+  קנקן פילטר:
+    canonical: "קנקן סינון מים"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor"]
+
+  # ===== SHOWER / SPECIALTY =====
+  פילטר למקלחת:
+    canonical: "מסנן למקלחת"
+    category: "shower"
+
+  # ===== SYMPTOM WORDS (route by pain, not by product) =====
+  מים עכורים:
+    canonical: "בעיית מים עכורים"
+    category: "troubleshooting"
+    search_hint: "symptom — route to troubleshooting, usually new filter / air in lines."
+
+  מים מעוננים:
+    canonical: "בעיית מים עכורים"
+    category: "troubleshooting"
+
+  טעם של כלור:
+    canonical: "בעיית טעם כלור"
+    category: "troubleshooting"
+    search_hint: "carbon filter is the answer."
+
+  טעם רע:
+    canonical: "בעיית טעם"
+    category: "troubleshooting"
+    search_hint: "usually time to replace carbon."
+
+  ריח במים:
+    canonical: "בעיית ריח"
+    category: "troubleshooting"
+
+  ריח של ביוב:
+    canonical: "בעיית ריח ביוב"
+    category: "troubleshooting"
+    search_hint: "drainage issue, NOT filter — escalate."
+
+  לחץ נמוך:
+    canonical: "בעיית לחץ מים נמוך"
+    category: "troubleshooting"
+    search_hint: "usually clogged sediment pre-filter."
+
+  המים יוצאים לאט:
+    canonical: "בעיית לחץ מים נמוך"
+    category: "troubleshooting"
+
+  לא מוציא מים חמים:
+    canonical: "תקלה בחימום"
+    category: "troubleshooting"
+    search_hint: "Tami4 common fault — heating element / electric faucet."
+
+  אין מים חמים:
+    canonical: "תקלה בחימום"
+    category: "troubleshooting"
+
+  אין מים קרים:
+    canonical: "תקלה בקירור"
+    category: "troubleshooting"
+
+  לא מקרר:
+    canonical: "תקלה בקירור"
+    category: "troubleshooting"
+
+  נוזל:
+    canonical: "תקלת נזילה"
+    category: "troubleshooting"
+
+  נזילה:
+    canonical: "תקלת נזילה"
+    category: "troubleshooting"
+
+  תקלה 4:
+    canonical: "תקלה 4 תמי 4"
+    category: "troubleshooting_tami4"
+    search_hint: "Tami4 error code — link to the existing Merital troubleshooting page."
+
+  תקלה 2:
+    canonical: "תקלה 2 תמי 4"
+    category: "troubleshooting_tami4"
+
+# ===== BRAND SPELLINGS =====
+# Hebrew <-> English variants the catalog / customers mix.
+# Run a brand-normalization pass on queries before embedding.
+
+brand_spellings:
+  Tami4:
+    - "תמי 4"
+    - "תמי4"
+    - "תמי פור"
+    - "טמי 4"
+    - "טמי4"
+    - "תמי-4"
+    - "תמי ארבע"
+    - "תמי"
+    - "Tami4"
+    - "Tami 4"
+    - "TAMI4"
+    - "Tami-4"
+
+  Tami4_Edge:
+    - "אדג'"
+    - "תמי 4 אדג'"
+    - "Edge"
+    - "Edge+"
+    - "אדג' פלוס"
+
+  Tami4_Primo:
+    - "פרימו"
+    - "תמי 4 פרימו"
+    - "Primo"
+
+  Tami4_Family:
+    - "פמילי"
+    - "פמלי"
+    - "תמי 4 פמלי"
+    - "Family"
+
+  Tami4_BubbleBar:
+    - "באבל בר"
+    - "בועות"
+    - "Bubble Bar"
+    - "Bubble"
+
+  Aquaphor:
+    - "אקווה פור"
+    - "אקוופור"
+    - "אקואפור"
+    - "אקווהפור"
+    - "אקווה-פור"
+    - "Aquaphor"
+    - "AquaPhor"
+    - "aquaphor"
+
+  Amiad:
+    - "עמיעד"
+    - "עמייעד"
+    - "Amiad"
+
+  Amiad_SapirCompact:
+    - "מיני ספיר"
+    - "ספיר קומפקט"
+    - "Sapir Compact"
+    - "Mini Sapir"
+
+  Amiad_SapirAlpha:
+    - "ספיר אלפא"
+    - "אלפא"
+    - "SW400"
+    - "Sapir Alpha"
+
+  Siliphos:
+    - "סיליפוס"
+    - "סילגארד"
+    - "סילגרד"
+    - "סיליגארד"
+    - "Siliphos"
+    - "Silguard"
+    - "Siligard"
+
+  KalyxX:
+    - "קליקס"
+    - "קאליקס"
+    - "קליקס IPS"
+    - "IPS"
+    - "KalyxX"
+    - "IPS KalyxX"
+    - "BlueLine"
+    - "Active"
+    - "לואיג'י"
+    - "מריו"
+    - "Luigi"
+    - "Mario"
+
+  Noga:
+    - "נוגה"
+    - "נוגא"
+    - "נוגה שבת"
+    - "Noga"
+    - "NOGA"
+    - "NogaWater"
+
+  Klearbar:
+    - "קליר בר"
+    - "קלירבר"
+    - "מי בר צלולים"
+    - "צלולים"
+    - "פנמרה"
+    - "Klearbar"
+    - "Klear Bar"
+    - "Panamera"
+
+  Olympic:
+    - "אולימפיק"
+    - "אולימפי"
+    - "אולימפיק מיני בר"
+    - "דור 4"
+    - "Olympic"
+
+  Pauza_Rainbow:
+    - "פאוזה"
+    - "ריינבו"
+    - "מי עדן"
+    - "מיעדן"
+    - "Pauza"
+    - "Rainbow"
+    - "Mei Eden"
+    - "Mey Eden"
+
+  BRITA:
+    - "בריטה"
+    - "ברייטה"
+    - "בריתה"
+    - "מקסטרה"
+    - "מקסטרה פרו"
+    - "מארלה"
+    - "מרלה"
+    - "BRITA"
+    - "Brita"
+    - "Maxtra"
+    - "Maxtra Pro"
+    - "Marella"
+
+  Dafi:
+    - "דאפי"
+    - "דפי"
+    - "Dafi"
+
+  Strauss:
+    - "שטראוס"
+    - "שטראוס מים"
+    - "Strauss"
+    - "Strauss Water"
+
+  ROP_DOMO:
+    - "ROP"
+    - "רופ"
+    - "דומו"
+    - "דומי"
+    - "ROP DOMO"
+    - "ROP DOMO 500"
+    - "DOMO 500"
+
+  Omnipure:
+    - "אומניפיור"
+    - "Omnipure"
+    - "SCL10"
+    - "K2566"
+    - "K5605"
+
+  ThreeM:
+    - "3M"
+    - "3 אמ"
+    - "תרי אמ"
+    - "HF10"
+    - "HF-10"
+    - "3M HF10"
