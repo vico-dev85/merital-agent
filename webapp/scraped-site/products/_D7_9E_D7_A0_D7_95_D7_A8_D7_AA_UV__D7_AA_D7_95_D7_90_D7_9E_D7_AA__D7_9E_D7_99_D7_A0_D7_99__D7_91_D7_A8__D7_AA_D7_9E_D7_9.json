@@ -1,0 +1,29 @@
+{
+  "url": "https://www.merital.co.il/p/%D7%9E%D7%A0%D7%95%D7%A8%D7%AA_UV_%D7%AA%D7%95%D7%90%D7%9E%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%AA%D7%9E%D7%994",
+  "type": "product",
+  "slug": "_D7_9E_D7_A0_D7_95_D7_A8_D7_AA_UV__D7_AA_D7_95_D7_90_D7_9E_D7_AA__D7_9E_D7_99_D7_A0_D7_99__D7_91_D7_A8__D7_AA_D7_9E_D7_9",
+  "scraped_at": "2026-04-11T19:41:11.110Z",
+  "status": 200,
+  "title": "מנורת UV תואמת מיני בר תמי4 - פילטרים לתמי4",
+  "data": {
+    "sku": "HQPGOODXZJ",
+    "price_display": "₪199.00\n            \n\n        \n        \n    \n\n    \n        function userLikeStore(prodid) {\n            like_source = \"product_like_fan_page\";\n\n            ShowLikeMessage(false, function () {\n                unlockitem(2);\n                $('.close_image').click();\n                GlobalClicksEvents.CallClickEvent(storeContext, 'step_2', 'like_product', 3, prodid);\n            });\n\n            if(typeof(FB) != \"undefined\") {\n                FB.XFBML.parse();\n            }\n\n        }\n\n        function unlockitem(type) {\n            if (type && parseInt(type) == 2) {\n                isLiked = true;\n                cart.IsLikePrices = true;\n            }\n\n            var el = $(\".offer-item-cont[data-typenum=\" + type + \"]\");\n            strike(el, type);\n            setactive(el, type);\n        }\n\n        function strike(el, type) {\n            $(\".offer-item-cont.product-lowest-price\").removeClass(\"product-lowest-price\").removeClass(\"selected\").removeClass(\"highlighted\");\n            for (var i = 0; i < type; i++) {\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").addClass(\"strike\");\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").find(\".offer-action\").hide();\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").find(\"i\").addClass(\"fa-unlock\");\n            }\n        }\n\n        function setactive(el, type) {\n            el.addClass(\"selected\").addClass(\"highlighted\").addClass(\"product-lowest-price\");\n            el.find(\".offer-action\").hide();\n            el.find(\"i\").addClass(\"fa-unlock\");\n            el.find(\".offer-item\").append($(\".offer-here-pointer\")[0]);\n        }",
+    "sale_price_display": null,
+    "breadcrumbs": [
+      "דף בית",
+      "פילטרים",
+      "פילטרים לתמי4"
+    ],
+    "description_text": "מנורת UV תואמת למתקן מים תמי4 Bubbel /Family/Primo ​ הוראות התקנה לנורת UV: הסירו את המכסה את המתקן (משטח הגומי). שילפו את הנורה הישנה כלפי מעלה, ניתן להעזר בכף המידה ומתקשים להוציא את הנושא הסירו את עטיפת הנורה החדשה והמנעו מכל מגע בגוף הנורה הכניסו את הנורה החדשה למכשיר המים עד להישמע ה\"קליק\". הלחצני הדיפדוף, דפדפו ל\"נורה חדשה\" ו לחצו OK החזירו את המכסה של המתקן (משטח הגומי).",
+    "description_html": "\n    <span style=\"color: rgb(93, 69, 56); font-family: &quot;Noto Sans Hebrew&quot;, Arial; font-size: 12px; text-align: right;\">מנורת UV תואמת למתקן מים </span>תמי4 Bubbel /Family/Primo&nbsp;​<br>\n<br>\n<br>\n<strong>הוראות התקנה לנורת UV:</strong><br>\n<br>\nהסירו את המכסה את המתקן (משטח הגומי).<br>\nשילפו את הנורה הישנה כלפי מעלה, ניתן להעזר בכף המידה ומתקשים להוציא את הנושא<br>\nהסירו את עטיפת הנורה החדשה והמנעו מכל מגע בגוף הנורה<br>\nהכניסו את הנורה החדשה למכשיר המים עד להישמע ה\"קליק\".<br>\nהלחצני הדיפדוף, דפדפו ל\"נורה חדשה\" ו לחצו OK<br>\nהחזירו את המכסה של המתקן (משטח הגומי).\n",
+    "specs": {},
+    "faq_items": [],
+    "related_products": [],
+    "images": [],
+    "youtube_embeds": [
+      "https://www.youtube.com/embed/8acNr1Zsm90"
+    ],
+    "raw_body_text_sample": " × התחל להקליד כדי לחפש מוצרים... תוצאות מופעלות על ידי Algolia (function () { /* ── CONFIG ── */ var APP_ID = 'NRJKPPS145'; var API_KEY = '920368787255cdc86551a6b6a0a47970'; var INDEX = 'merital_products'; var BASE_URL = 'https://www.merital.co.il/'; /* ── Init Algolia ── */ var client = algoliasearch(APP_ID, API_KEY); var index = client.initIndex(INDEX); /* ── DOM refs ── */ var overlay = document.getElementById('merital-search-overlay'); var modal = document.getElementById('merital-search-modal'); var input = document.getElementById('ms-search-input'); var results = document.getElementById('ms-results'); var closeBtn = document.getElementById('ms-close-btn'); var countEl = document.getElementById('ms-result-count'); var debounceTimer = null; /* ── Open modal ── */ function openModal() { overlay.style.display = 'block'; modal.style.display = 'block'; input.value = ''; results.innerHTML = '<div class=\"ms-status\">התחל להקליד כדי לחפש מוצרים...</div>'; countEl.textContent = ''; setTimeout(function () { input.focus(); }, 50); } /* ── Close modal ── */ function closeModal() { overlay.style.display = 'none'; modal.style.display = 'none'; input.value = ''; } /* ── Format price ── */ function formatPrice(price) { if (!price || price === 0) return null; return '₪' + Number(price).toLocaleString('he-IL'); } /* ── Highlight helper ── */ function highlight(hit, attr) { var hl = hit._highlightResult && hit._highlightResult[attr]; if (hl && hl.value) return hl.value; return hit[attr] || ''; } /* ── Render results ── */ function renderResults(hits, nbHits, query) { countEl.textContent = nbHits > 0 ? nbHits + ' תוצאות' : ''; if (hits.length === 0) { results.innerHTML = '<div class=\"ms-status\">לא נמצאו תוצאות עבור \"' + query + '\"</div>'; return; } var html = ''; hits.forEach(function (hit) { var title = highlight(hit, 'Title') || hit.SKU || 'מוצר'; var category = hit.CategoryName || ''; var imgUrl = hit.FileName || ''; var retailP = parseFloat(hit.RetailPrice) || 0; var sellP = pa"
+  },
+  "error": null
+}

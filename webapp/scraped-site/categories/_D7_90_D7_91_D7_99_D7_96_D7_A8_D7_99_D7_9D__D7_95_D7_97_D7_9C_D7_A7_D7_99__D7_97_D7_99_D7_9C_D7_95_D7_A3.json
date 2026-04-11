@@ -1,0 +1,330 @@
+{
+  "url": "https://www.merital.co.il/c/%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D_%D7%95%D7%97%D7%9C%D7%A7%D7%99_%D7%97%D7%99%D7%9C%D7%95%D7%A3",
+  "type": "category",
+  "slug": "_D7_90_D7_91_D7_99_D7_96_D7_A8_D7_99_D7_9D__D7_95_D7_97_D7_9C_D7_A7_D7_99__D7_97_D7_99_D7_9C_D7_95_D7_A3",
+  "scraped_at": "2026-04-11T19:42:00.776Z",
+  "status": 200,
+  "title": "חלפים - הכל - מריטל טיהור מים",
+  "data": {
+    "name": "חלפים - הכל",
+    "description_text": "אביזרים למערכת טיהור מים ומיני בר מגוון רחב של אביזרים למערכות טיהור מים כגון ברזים, צינורות, מחברים, מפתח בית סנן, בתי סנן, משאבות לחץ, מקטין לחץ, חלקי חילוף למיני בר ועוד. מתלבטים? לא מוצאים את החלק המתאים? בכל שאלה או במידה ולא מצאתם את המוצר המתאים, אנחנו זמינים - בטלפון: 072-2358877 , נייד: 054-4515652 אימייל: [email protected] או טופס יצירת קשר",
+    "subcategory_links": [
+      {
+        "title": "בר מים",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99-%D7%91%D7%A8-%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "title": "מיני בר מים על השיש",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "title": "בר מים תת כיורי (חם/קר)",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%AA%D7%AA_%D7%9B%D7%99%D7%95%D7%A8%D7%99"
+      },
+      {
+        "title": "פילטרים",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D"
+      },
+      {
+        "title": "KalyxX",
+        "url": "https://www.merital.co.il/c/KalyxX"
+      },
+      {
+        "title": "Aquaphor",
+        "url": "https://www.merital.co.il/c/Aquaphor"
+      },
+      {
+        "title": "Noga Water",
+        "url": "https://www.merital.co.il/c/Noga_Water"
+      },
+      {
+        "title": "Omnipure",
+        "url": "https://www.merital.co.il/c/Omnipure"
+      },
+      {
+        "title": "Microfilter",
+        "url": "https://www.merital.co.il/c/microfilter_water"
+      },
+      {
+        "title": "Everpure",
+        "url": "https://www.merital.co.il/c/Everpure"
+      },
+      {
+        "title": "SmartFilter",
+        "url": "https://www.merital.co.il/c/SmartFilter"
+      },
+      {
+        "title": "Sanyo Aqua Fresh",
+        "url": "https://www.merital.co.il/c/Sanyo_Aqua_Fresh"
+      },
+      {
+        "title": "BRITA",
+        "url": "https://www.merital.co.il/c/BRITA"
+      },
+      {
+        "title": "Bestmax",
+        "url": "https://www.merital.co.il/c/Bestmax"
+      },
+      {
+        "title": "עמיעד פתרונות אבנית",
+        "url": "https://www.merital.co.il/c/%D7%A2%D7%9E%D7%99%D7%A2%D7%93_%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA_%D7%90%D7%91%D7%A0%D7%99%D7%AA"
+      },
+      {
+        "title": "צלול",
+        "url": "https://www.merital.co.il/c/%D7%A6%D7%9C%D7%95%D7%9C"
+      },
+      {
+        "title": "Purely",
+        "url": "https://www.merital.co.il/c/Purely"
+      },
+      {
+        "title": "Aqualink",
+        "url": "https://www.merital.co.il/c/Aqualink"
+      },
+      {
+        "title": "פילטרים לתמי4",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99-%D7%91%D7%A8-%D7%95%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "title": "סינון מתחת לכיור",
+        "url": "https://www.merital.co.il/c/%D7%A1%D7%99%D7%A0%D7%95%D7%9F_%D7%AA%D7%AA_%D7%9B%D7%99%D7%95%D7%A8%D7%99"
+      },
+      {
+        "title": "פילטר קו",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%A7%D7%95"
+      },
+      {
+        "title": "מסננים לאוסמוזה הפוכה",
+        "url": "https://www.merital.co.il/c/%D7%A2%D7%A8%D7%9B%D7%AA_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%9C%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94"
+      },
+      {
+        "title": "מסננים למיני בר",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8"
+      },
+      {
+        "title": "סט החלפה עמיעד",
+        "url": "https://www.merital.co.il/c/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%A2%D7%9E%D7%99%D7%A2%D7%93_65X9R"
+      },
+      {
+        "title": "פילטרים לאלקטרה בר",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%94_%D7%91%D7%A8_HD5TZ"
+      },
+      {
+        "title": "פילטר אבנית בכניסה לבית",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%91%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%9C%D7%91%D7%99%D7%AA__%D7%90%D7%97%D7%A8%D7%99_%D7%94%D7%A9%D7%A2%D7%95%D7%9F"
+      },
+      {
+        "title": "פילטרים למקרר",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A7%D7%A8%D7%A8_TR3GW"
+      },
+      {
+        "title": "פילטרים למכונות קפה",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%9B%D7%95%D7%A0%D7%95%D7%AA_%D7%A7%D7%A4%D7%94"
+      },
+      {
+        "title": "מציאון",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%9F"
+      },
+      {
+        "title": "ברזים ואביזרים",
+        "url": "https://www.merital.co.il/c/%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D_%D7%95%D7%97%D7%9C%D7%A4%D7%99%D7%9D_%D7%9C%D7%9E%D7%98%D7%94%D7%A8%D7%99_%D7%9E%D7%99%D7%9D_%D7%95%D7%AA%D7%9E%D7%994"
+      }
+    ],
+    "product_links": [
+      {
+        "title": "מיכל אגירה לאוסמוזה",
+        "url": "https://www.merital.co.il/p/מיכל_אגירה_לאוסמוזה?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%99%D7%9B%D7%9C_%D7%90%D7%92%D7%99%D7%A8%D7%94_%D7%9C%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94?refc=40533"
+      },
+      {
+        "title": "ברז מטבח משולב טיהור מים Aquaphor C126",
+        "url": "https://www.merital.co.il/p/ברז_מטבח_משולב_טיהור_מים_Aquaphor_C126?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9E%D7%98%D7%91%D7%97_%D7%9E%D7%A9%D7%95%D7%9C%D7%91_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_Aquaphor_C126?refc=40533"
+      },
+      {
+        "title": "ברז מטבח משולב טיהור מים Aquaphor C125",
+        "url": "https://www.merital.co.il/p/ברז_מטבח_משולב_טיהור_מים_Aquaphor_C125?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9E%D7%98%D7%91%D7%97_%D7%9E%D7%A9%D7%95%D7%9C%D7%91_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_Aquaphor_C125?refc=40533"
+      },
+      {
+        "title": "מכסה חור לכיור/ברז  קוטר 49 מ\"מ (מתאים ל-16–35 מ\"מ)",
+        "url": "https://www.merital.co.il/p/מכסה_חור_לכיור_ברז__קוטר_49_ממ__מתאים_ל-16–35_ממ?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%9B%D7%A1%D7%94_%D7%97%D7%95%D7%A8_%D7%9C%D7%9B%D7%99%D7%95%D7%A8_%D7%91%D7%A8%D7%96__%D7%A7%D7%95%D7%98%D7%A8_49_%D7%9E%D7%9E__%D7%9E%D7%AA%D7%90%D7%99%D7%9D_%D7%9C-16%E2%80%9335_%D7%9E%D7%9E?refc=40533"
+      },
+      {
+        "title": "צינור סיליקון לפנים המכשיר תמי4",
+        "url": "https://www.merital.co.il/p/צינור_סיליקון_לפנים_המכשיר_תמי4?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A6%D7%99%D7%A0%D7%95%D7%A8_%D7%A1%D7%99%D7%9C%D7%99%D7%A7%D7%95%D7%9F_%D7%9C%D7%A4%D7%A0%D7%99%D7%9D_%D7%94%D7%9E%D7%9B%D7%A9%D7%99%D7%A8_%D7%AA%D7%9E%D7%994?refc=40533"
+      },
+      {
+        "title": "ברז מים חם / קר להחלפה בתמי 4 אדג Edge",
+        "url": "https://www.merital.co.il/p/ברז_מים_חם___קר_להחלפה_בתמי_4_אדג_Edge?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9E%D7%99%D7%9D_%D7%97%D7%9D___%D7%A7%D7%A8_%D7%9C%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%91%D7%AA%D7%9E%D7%99_4_%D7%90%D7%93%D7%92_Edge?refc=40533"
+      },
+      {
+        "title": "מיכל מים חמים – תמי 4 (1800W)",
+        "url": "https://www.merital.co.il/p/מיכל_מים_חמים_–_תמי_4__1800W?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%99%D7%9B%D7%9C_%D7%9E%D7%99%D7%9D_%D7%97%D7%9E%D7%99%D7%9D_%E2%80%93_%D7%AA%D7%9E%D7%99_4__1800W?refc=40533"
+      },
+      {
+        "title": "רגש מים חמים לקומפקט בר",
+        "url": "https://www.merital.co.il/p/רגש_מים_חמים_לקומפקט_בר?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A8%D7%92%D7%A9_%D7%9E%D7%99%D7%9D_%D7%97%D7%9E%D7%99%D7%9D_%D7%9C%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98_%D7%91%D7%A8?refc=40533"
+      },
+      {
+        "title": "ברז הזנה מפצל \"1/2 - 8מ\"מ",
+        "url": "https://www.merital.co.il/p/עותק_של_ברז_הזנה_מפצל_1_2_-_8ממ?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A2%D7%95%D7%AA%D7%A7_%D7%A9%D7%9C_%D7%91%D7%A8%D7%96_%D7%94%D7%96%D7%A0%D7%94_%D7%9E%D7%A4%D7%A6%D7%9C_1_2_-_8%D7%9E%D7%9E?refc=40533"
+      },
+      {
+        "title": "מתאם מסנן חיבור מהיר 6 ממ לצינור 8ממ",
+        "url": "https://www.merital.co.il/p/מתאם_מסנן_חיבור_מהיר_6_ממ_לצינור_8ממ?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%AA%D7%90%D7%9D_%D7%9E%D7%A1%D7%A0%D7%9F_%D7%97%D7%99%D7%91%D7%95%D7%A8_%D7%9E%D7%94%D7%99%D7%A8_6_%D7%9E%D7%9E_%D7%9C%D7%A6%D7%99%D7%A0%D7%95%D7%A8_8%D7%9E%D7%9E?refc=40533"
+      },
+      {
+        "title": "מאוורר למתקן תמי 4 באבל בר",
+        "url": "https://www.merital.co.il/p/עותק_של_מאוורר_למתקן_תמי_4_באבל_בר?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A2%D7%95%D7%AA%D7%A7_%D7%A9%D7%9C_%D7%9E%D7%90%D7%95%D7%95%D7%A8%D7%A8_%D7%9C%D7%9E%D7%AA%D7%A7%D7%9F_%D7%AA%D7%9E%D7%99_4_%D7%91%D7%90%D7%91%D7%9C_%D7%91%D7%A8?refc=40533"
+      },
+      {
+        "title": "ערכה להתקנה עצמית לתמי4 + פילטר תואם והוראות התקנה",
+        "url": "https://www.merital.co.il/p/ערכה_להתקנה_עצמית_לתמי4___פילטר_תואם_והוראות_התקנה?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A2%D7%A8%D7%9B%D7%94_%D7%9C%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%9C%D7%AA%D7%9E%D7%994___%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%AA%D7%95%D7%90%D7%9D_%D7%95%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94?refc=40533"
+      },
+      {
+        "title": "מחבר לברז הזנה \"3/8 - 6מ\"מ",
+        "url": "https://www.merital.co.il/p/עותק_של_ברז_הזנה_3_8_-_6ממ?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A2%D7%95%D7%AA%D7%A7_%D7%A9%D7%9C_%D7%91%D7%A8%D7%96_%D7%94%D7%96%D7%A0%D7%94_3_8_-_6%D7%9E%D7%9E?refc=40533"
+      },
+      {
+        "title": "זוג בית סנן למערכת טיהור מים מתחת לכיור \"1/4",
+        "url": "https://www.merital.co.il/p/זוג_בית_סנן_למערכת_טיהור_מים_מתחת_לכיור_1_4?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%96%D7%95%D7%92_%D7%91%D7%99%D7%AA_%D7%A1%D7%A0%D7%9F_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_%D7%9E%D7%AA%D7%97%D7%AA_%D7%9C%D7%9B%D7%99%D7%95%D7%A8_1_4?refc=40533"
+      },
+      {
+        "title": "שלושה ביתי סנן למערכת טיהור מים מתחת לכיור \"1/4",
+        "url": "https://www.merital.co.il/p/שלושה_ביתי_סנן_למערכת_טיהור_מים_מתחת_לכיור_1_4?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A9%D7%9C%D7%95%D7%A9%D7%94_%D7%91%D7%99%D7%AA%D7%99_%D7%A1%D7%A0%D7%9F_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_%D7%9E%D7%AA%D7%97%D7%AA_%D7%9C%D7%9B%D7%99%D7%95%D7%A8_1_4?refc=40533"
+      },
+      {
+        "title": "ברז כפול למערכת מים קרים ומסוננים - שחור",
+        "url": "https://www.merital.co.il/p/ברז_כפול_למערכת_מים_קרים_ומסוננים_-_שחור?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9B%D7%A4%D7%95%D7%9C_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%9E%D7%99%D7%9D_%D7%A7%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A1%D7%95%D7%A0%D7%A0%D7%99%D7%9D_-_%D7%A9%D7%97%D7%95%D7%A8?refc=40533"
+      },
+      {
+        "title": "ברז כפול למערכת מים קרים ומסוננים",
+        "url": "https://www.merital.co.il/p/ברז_כפול_למערכת_מים_קרים_ומסוננים?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9B%D7%A4%D7%95%D7%9C_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%9E%D7%99%D7%9D_%D7%A7%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A1%D7%95%D7%A0%D7%A0%D7%99%D7%9D?refc=40533"
+      },
+      {
+        "title": "קיט ערכה להתקנה עצמית של ברי מים",
+        "url": "https://www.merital.co.il/p/קיט_ערכה_להתקנה_עצמית_של_מיני_בר?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A7%D7%99%D7%98_%D7%A2%D7%A8%D7%9B%D7%94_%D7%9C%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8?refc=40533"
+      },
+      {
+        "title": "קיט ערכת התקנה מלא למיני בר מים כלל פילטר עם תקן",
+        "url": "https://www.merital.co.il/p/קיט_ערכה_להתקנה_עצמית_של_ברי_מים___פילטר_עם_תו_תקן?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A7%D7%99%D7%98_%D7%A2%D7%A8%D7%9B%D7%94_%D7%9C%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%91%D7%A8%D7%99_%D7%9E%D7%99%D7%9D___%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%A2%D7%9D_%D7%AA%D7%95_%D7%AA%D7%A7%D7%9F?refc=40533"
+      },
+      {
+        "title": "בית מסנן ״3/4 QMP - תוצרת ארה״ב",
+        "url": "https://www.merital.co.il/p/בית_מסנן_״3_4_QMP_-_תוצרת_ארה״ב?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%99%D7%AA_%D7%9E%D7%A1%D7%A0%D7%9F_%D7%B43_4_QMP_-_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%90%D7%A8%D7%94%D7%B4%D7%91?refc=40533"
+      },
+      {
+        "title": "רגש קור לתמי4 Edge",
+        "url": "https://www.merital.co.il/p/עותק_של_רגש_קור_לתמי4_Edge?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A2%D7%95%D7%AA%D7%A7_%D7%A9%D7%9C_%D7%A8%D7%92%D7%A9_%D7%A7%D7%95%D7%A8_%D7%9C%D7%AA%D7%9E%D7%994_Edge?refc=40533"
+      },
+      {
+        "title": "מחבר זווית סילקון 8/8 למיכל מים חמים",
+        "url": "https://www.merital.co.il/p/מחבר_זווית_סילקון_8_8_למיכל_מים_חמים?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%97%D7%91%D7%A8_%D7%96%D7%95%D7%95%D7%99%D7%AA_%D7%A1%D7%99%D7%9C%D7%A7%D7%95%D7%9F_8_8_%D7%9C%D7%9E%D7%99%D7%9B%D7%9C_%D7%9E%D7%99%D7%9D_%D7%97%D7%9E%D7%99%D7%9D?refc=40533"
+      },
+      {
+        "title": "ברז למערכת טיהור מים - דגם מפואר לבן",
+        "url": "https://www.merital.co.il/p/ברז_למערכת_טיהור_מים_-_דגם_מפואר_לבן?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_-_%D7%93%D7%92%D7%9D_%D7%9E%D7%A4%D7%95%D7%90%D7%A8_%D7%9C%D7%91%D7%9F?refc=40533"
+      },
+      {
+        "title": "צינור פיה לתמי 4 פרימו",
+        "url": "https://www.merital.co.il/p/צינור_פיה_לתמי_4_פרימו?refc=40533"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A6%D7%99%D7%A0%D7%95%D7%A8_%D7%A4%D7%99%D7%94_%D7%9C%D7%AA%D7%9E%D7%99_4_%D7%A4%D7%A8%D7%99%D7%9E%D7%95?refc=40533"
+      }
+    ],
+    "product_count": 48
+  },
+  "error": null
+}

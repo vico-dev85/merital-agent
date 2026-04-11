@@ -1,0 +1,27 @@
+{
+  "url": "https://www.merital.co.il/p/%D7%AA%D7%A4%D7%A1%D7%9F_%D7%9C%D7%9E%D7%A1%D7%A0%D7%9F_%D7%A7%D7%95",
+  "type": "product",
+  "slug": "_D7_AA_D7_A4_D7_A1_D7_9F__D7_9C_D7_9E_D7_A1_D7_A0_D7_9F__D7_A7_D7_95",
+  "scraped_at": "2026-04-11T19:41:23.301Z",
+  "status": 200,
+  "title": "תפסן למסנן קו - מחברים ואביזרים להתקנה | מריטל טיהור מים",
+  "data": {
+    "sku": "LVN5QS6T6W",
+    "price_display": "₪19.00\n            \n\n        \n        \n    \n\n    \n        function userLikeStore(prodid) {\n            like_source = \"product_like_fan_page\";\n\n            ShowLikeMessage(false, function () {\n                unlockitem(2);\n                $('.close_image').click();\n                GlobalClicksEvents.CallClickEvent(storeContext, 'step_2', 'like_product', 3, prodid);\n            });\n\n            if(typeof(FB) != \"undefined\") {\n                FB.XFBML.parse();\n            }\n\n        }\n\n        function unlockitem(type) {\n            if (type && parseInt(type) == 2) {\n                isLiked = true;\n                cart.IsLikePrices = true;\n            }\n\n            var el = $(\".offer-item-cont[data-typenum=\" + type + \"]\");\n            strike(el, type);\n            setactive(el, type);\n        }\n\n        function strike(el, type) {\n            $(\".offer-item-cont.product-lowest-price\").removeClass(\"product-lowest-price\").removeClass(\"selected\").removeClass(\"highlighted\");\n            for (var i = 0; i < type; i++) {\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").addClass(\"strike\");\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").find(\".offer-action\").hide();\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").find(\"i\").addClass(\"fa-unlock\");\n            }\n        }\n\n        function setactive(el, type) {\n            el.addClass(\"selected\").addClass(\"highlighted\").addClass(\"product-lowest-price\");\n            el.find(\".offer-action\").hide();\n            el.find(\"i\").addClass(\"fa-unlock\");\n            el.find(\".offer-item\").append($(\".offer-here-pointer\")[0]);\n        }",
+    "sale_price_display": null,
+    "breadcrumbs": [
+      "דף בית",
+      "ברזים ואביזרים",
+      "מחברים ואביזרים להתקנה"
+    ],
+    "description_text": "תפסן למסנן קו התפסן מחזיק את מסנן הקו במקומו – מונע זזה, נפילה ועומס על הצינורות. מתאים להרכבה על קיר, לוח עץ או פנל בתוך ארון הכיור. תאימות מתאים למרבית מסנני הקו הסטנדרטיים. לא בטוחים? פנו אלינו.",
+    "description_html": "\n    <h1>תפסן למסנן קו</h1>\n\n<p>התפסן מחזיק את מסנן הקו במקומו – מונע זזה, נפילה ועומס על הצינורות. מתאים להרכבה על קיר, לוח עץ או פנל בתוך ארון הכיור.</p>\n\n<h2>תאימות</h2>\n<p>מתאים למרבית מסנני הקו הסטנדרטיים. לא בטוחים? <a href=\"https://www.merital.co.il/page/%D7%A6%D7%A8%D7%95_%D7%A7%D7%A9%D7%A8\" target=\"_blank\">פנו אלינו</a>.</p>\n",
+    "specs": {},
+    "faq_items": [],
+    "related_products": [],
+    "images": [],
+    "youtube_embeds": [],
+    "raw_body_text_sample": " × התחל להקליד כדי לחפש מוצרים... תוצאות מופעלות על ידי Algolia (function () { /* ── CONFIG ── */ var APP_ID = 'NRJKPPS145'; var API_KEY = '920368787255cdc86551a6b6a0a47970'; var INDEX = 'merital_products'; var BASE_URL = 'https://www.merital.co.il/'; /* ── Init Algolia ── */ var client = algoliasearch(APP_ID, API_KEY); var index = client.initIndex(INDEX); /* ── DOM refs ── */ var overlay = document.getElementById('merital-search-overlay'); var modal = document.getElementById('merital-search-modal'); var input = document.getElementById('ms-search-input'); var results = document.getElementById('ms-results'); var closeBtn = document.getElementById('ms-close-btn'); var countEl = document.getElementById('ms-result-count'); var debounceTimer = null; /* ── Open modal ── */ function openModal() { overlay.style.display = 'block'; modal.style.display = 'block'; input.value = ''; results.innerHTML = '<div class=\"ms-status\">התחל להקליד כדי לחפש מוצרים...</div>'; countEl.textContent = ''; setTimeout(function () { input.focus(); }, 50); } /* ── Close modal ── */ function closeModal() { overlay.style.display = 'none'; modal.style.display = 'none'; input.value = ''; } /* ── Format price ── */ function formatPrice(price) { if (!price || price === 0) return null; return '₪' + Number(price).toLocaleString('he-IL'); } /* ── Highlight helper ── */ function highlight(hit, attr) { var hl = hit._highlightResult && hit._highlightResult[attr]; if (hl && hl.value) return hl.value; return hit[attr] || ''; } /* ── Render results ── */ function renderResults(hits, nbHits, query) { countEl.textContent = nbHits > 0 ? nbHits + ' תוצאות' : ''; if (hits.length === 0) { results.innerHTML = '<div class=\"ms-status\">לא נמצאו תוצאות עבור \"' + query + '\"</div>'; return; } var html = ''; hits.forEach(function (hit) { var title = highlight(hit, 'Title') || hit.SKU || 'מוצר'; var category = hit.CategoryName || ''; var imgUrl = hit.FileName || ''; var retailP = parseFloat(hit.RetailPrice) || 0; var sellP = pa"
+  },
+  "error": null
+}

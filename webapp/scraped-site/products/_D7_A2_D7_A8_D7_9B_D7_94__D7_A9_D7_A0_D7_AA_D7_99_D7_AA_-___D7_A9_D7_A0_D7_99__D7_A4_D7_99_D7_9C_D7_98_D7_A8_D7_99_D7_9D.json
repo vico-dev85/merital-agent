@@ -1,0 +1,29 @@
+{
+  "url": "https://www.merital.co.il/p/%D7%A2%D7%A8%D7%9B%D7%94_%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_-__%D7%A9%D7%A0%D7%99_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D__%D7%9E%D7%A2%D7%A7%D7%A3_%D7%95%D7%9E%D7%A0%D7%95%D7%A8%D7%94_%D7%9E%D7%A7%D7%95%D7%A8%D7%99%D7%AA",
+  "type": "product",
+  "slug": "_D7_A2_D7_A8_D7_9B_D7_94__D7_A9_D7_A0_D7_AA_D7_99_D7_AA_-___D7_A9_D7_A0_D7_99__D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D",
+  "scraped_at": "2026-04-11T19:41:11.796Z",
+  "status": 200,
+  "title": "ערכה שנתית -  שני פילטרים, מעקף ומנורה מקורית",
+  "data": {
+    "sku": "2JSCGLW7N1",
+    "price_display": "₪399.00\n            \n\n        \n        \n    \n\n    \n        function userLikeStore(prodid) {\n            like_source = \"product_like_fan_page\";\n\n            ShowLikeMessage(false, function () {\n                unlockitem(2);\n                $('.close_image').click();\n                GlobalClicksEvents.CallClickEvent(storeContext, 'step_2', 'like_product', 3, prodid);\n            });\n\n            if(typeof(FB) != \"undefined\") {\n                FB.XFBML.parse();\n            }\n\n        }\n\n        function unlockitem(type) {\n            if (type && parseInt(type) == 2) {\n                isLiked = true;\n                cart.IsLikePrices = true;\n            }\n\n            var el = $(\".offer-item-cont[data-typenum=\" + type + \"]\");\n            strike(el, type);\n            setactive(el, type);\n        }\n\n        function strike(el, type) {\n            $(\".offer-item-cont.product-lowest-price\").removeClass(\"product-lowest-price\").removeClass(\"selected\").removeClass(\"highlighted\");\n            for (var i = 0; i < type; i++) {\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").addClass(\"strike\");\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").find(\".offer-action\").hide();\n                $(\".offer-item-cont[data-typenum=\" + i + \"]\").find(\"i\").addClass(\"fa-unlock\");\n            }\n        }\n\n        function setactive(el, type) {\n            el.addClass(\"selected\").addClass(\"highlighted\").addClass(\"product-lowest-price\");\n            el.find(\".offer-action\").hide();\n            el.find(\"i\").addClass(\"fa-unlock\");\n            el.find(\".offer-item\").append($(\".offer-here-pointer\")[0]);\n        }",
+    "sale_price_display": null,
+    "breadcrumbs": [
+      "דף בית",
+      "פילטרים",
+      "פילטרים לתמי4"
+    ],
+    "description_text": "ערכה שנתית – מעקף + זוג פילטרים חיצוניים + מנורה (תמי4) תכולת הערכה מעקף לתמי4 2 × מסנן קו MicroFilter K2010 – GAC + פוספט קריסטל. תקן NSF ותקן ישראלי. אחת ל-6 חודשים 1 × מנורת UV מקורית תמי4 – אחת ל-12 חודשים תאימות מתאים לתמי4 פרימו ופמילי בלבד. לא מתאים ל-Edge. פנו אלינו.",
+    "description_html": "\n    <h1>ערכה שנתית – מעקף + זוג פילטרים חיצוניים + מנורה (תמי4)</h1>\n\n<h2>תכולת הערכה</h2>\n<ul>\n  <li>מעקף לתמי4</li>\n  <li>2 × מסנן קו MicroFilter K2010 – GAC + פוספט קריסטל. תקן NSF ותקן ישראלי. אחת ל-6 חודשים</li>\n  <li>1 × מנורת UV מקורית תמי4 – אחת ל-12 חודשים</li>\n</ul>\n\n<h2>תאימות</h2>\n<p>מתאים לתמי4 <strong>פרימו ופמילי בלבד</strong>. לא מתאים ל-Edge. <a href=\"https://www.merital.co.il/page/%D7%A6%D7%A8%D7%95_%D7%A7%D7%A9%D7%A8\" target=\"_blank\">פנו אלינו</a>.</p>\n",
+    "specs": {},
+    "faq_items": [],
+    "related_products": [],
+    "images": [],
+    "youtube_embeds": [
+      "https://www.youtube.com/embed/1J3Foj0LN_g"
+    ],
+    "raw_body_text_sample": " × התחל להקליד כדי לחפש מוצרים... תוצאות מופעלות על ידי Algolia (function () { /* ── CONFIG ── */ var APP_ID = 'NRJKPPS145'; var API_KEY = '920368787255cdc86551a6b6a0a47970'; var INDEX = 'merital_products'; var BASE_URL = 'https://www.merital.co.il/'; /* ── Init Algolia ── */ var client = algoliasearch(APP_ID, API_KEY); var index = client.initIndex(INDEX); /* ── DOM refs ── */ var overlay = document.getElementById('merital-search-overlay'); var modal = document.getElementById('merital-search-modal'); var input = document.getElementById('ms-search-input'); var results = document.getElementById('ms-results'); var closeBtn = document.getElementById('ms-close-btn'); var countEl = document.getElementById('ms-result-count'); var debounceTimer = null; /* ── Open modal ── */ function openModal() { overlay.style.display = 'block'; modal.style.display = 'block'; input.value = ''; results.innerHTML = '<div class=\"ms-status\">התחל להקליד כדי לחפש מוצרים...</div>'; countEl.textContent = ''; setTimeout(function () { input.focus(); }, 50); } /* ── Close modal ── */ function closeModal() { overlay.style.display = 'none'; modal.style.display = 'none'; input.value = ''; } /* ── Format price ── */ function formatPrice(price) { if (!price || price === 0) return null; return '₪' + Number(price).toLocaleString('he-IL'); } /* ── Highlight helper ── */ function highlight(hit, attr) { var hl = hit._highlightResult && hit._highlightResult[attr]; if (hl && hl.value) return hl.value; return hit[attr] || ''; } /* ── Render results ── */ function renderResults(hits, nbHits, query) { countEl.textContent = nbHits > 0 ? nbHits + ' תוצאות' : ''; if (hits.length === 0) { results.innerHTML = '<div class=\"ms-status\">לא נמצאו תוצאות עבור \"' + query + '\"</div>'; return; } var html = ''; hits.forEach(function (hit) { var title = highlight(hit, 'Title') || hit.SKU || 'מוצר'; var category = hit.CategoryName || ''; var imgUrl = hit.FileName || ''; var retailP = parseFloat(hit.RetailPrice) || 0; var sellP = pa"
+  },
+  "error": null
+}

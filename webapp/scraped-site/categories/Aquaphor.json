@@ -1,0 +1,310 @@
+{
+  "url": "https://www.merital.co.il/c/Aquaphor",
+  "type": "category",
+  "slug": "Aquaphor",
+  "scraped_at": "2026-04-11T19:42:23.063Z",
+  "status": 200,
+  "title": "Aquaphor - מריטל טיהור מים",
+  "data": {
+    "name": "Aquaphor",
+    "description_text": "אקוואפור היא חברה מהמובילות בתחום טיהור וטיפול במים, הפועלת תחת חזון ברור - לספק פתרונות מים נקיים ובריאים לכלל האוכלוסייה בכל רחבי העולם. מוטיבציה זו מניעה אתם לשפר באופן מתמיד את מוצריה הביתיים והתעשייתיים, תוך פיתוח טכנולוגיות חדשניות שעולות על הציפיות המקובלות בטיפול במים ומתמודדות עם אתגרי העידן המודרני. בחברת אקוואפור מתמקדים בתכנון ופיתוח של תהליכים מתקדמים שיאפשרו אספקה של מערכות טיהור מים יעילות, חסכוניות וממוקדות צרכן. מטרתם העליונה היא לשפר את בריאותם של אנשים ברחבי העולם באמצעות גישה למים צלולים ונקיים לשתייה ולשימוש יומיומי. עם צוות מנוסה של מומחים, מהנדסים וחוקרים, אקוואפור שואפת להוביל את דרך החדשנות בטכנולוגיות טיהור מים מתקדמות ולהבטיח נגישות רחבה למים בריאים ובטוחים בכל מקום. מריטל משווקת את מוצרי אקוואפור ישירות מהיבואן - מבטיחה לכם מוצר מקורי במחיר תחרותי ותחת מעטפת השירות המקצועית ומנוסה של מריטל",
+    "subcategory_links": [
+      {
+        "title": "בר מים",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99-%D7%91%D7%A8-%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "title": "מיני בר מים על השיש",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "title": "בר מים תת כיורי (חם/קר)",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%AA%D7%AA_%D7%9B%D7%99%D7%95%D7%A8%D7%99"
+      },
+      {
+        "title": "פילטרים",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D"
+      },
+      {
+        "title": "KalyxX",
+        "url": "https://www.merital.co.il/c/KalyxX"
+      },
+      {
+        "title": "Noga Water",
+        "url": "https://www.merital.co.il/c/Noga_Water"
+      },
+      {
+        "title": "Omnipure",
+        "url": "https://www.merital.co.il/c/Omnipure"
+      },
+      {
+        "title": "Microfilter",
+        "url": "https://www.merital.co.il/c/microfilter_water"
+      },
+      {
+        "title": "Everpure",
+        "url": "https://www.merital.co.il/c/Everpure"
+      },
+      {
+        "title": "SmartFilter",
+        "url": "https://www.merital.co.il/c/SmartFilter"
+      },
+      {
+        "title": "Sanyo Aqua Fresh",
+        "url": "https://www.merital.co.il/c/Sanyo_Aqua_Fresh"
+      },
+      {
+        "title": "BRITA",
+        "url": "https://www.merital.co.il/c/BRITA"
+      },
+      {
+        "title": "Bestmax",
+        "url": "https://www.merital.co.il/c/Bestmax"
+      },
+      {
+        "title": "עמיעד פתרונות אבנית",
+        "url": "https://www.merital.co.il/c/%D7%A2%D7%9E%D7%99%D7%A2%D7%93_%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA_%D7%90%D7%91%D7%A0%D7%99%D7%AA"
+      },
+      {
+        "title": "צלול",
+        "url": "https://www.merital.co.il/c/%D7%A6%D7%9C%D7%95%D7%9C"
+      },
+      {
+        "title": "Purely",
+        "url": "https://www.merital.co.il/c/Purely"
+      },
+      {
+        "title": "Aqualink",
+        "url": "https://www.merital.co.il/c/Aqualink"
+      },
+      {
+        "title": "פילטרים לתמי4",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99-%D7%91%D7%A8-%D7%95%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "title": "סינון מתחת לכיור",
+        "url": "https://www.merital.co.il/c/%D7%A1%D7%99%D7%A0%D7%95%D7%9F_%D7%AA%D7%AA_%D7%9B%D7%99%D7%95%D7%A8%D7%99"
+      },
+      {
+        "title": "פילטר קו",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%A7%D7%95"
+      },
+      {
+        "title": "מסננים לאוסמוזה הפוכה",
+        "url": "https://www.merital.co.il/c/%D7%A2%D7%A8%D7%9B%D7%AA_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%9C%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94"
+      },
+      {
+        "title": "מסננים למיני בר",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8"
+      },
+      {
+        "title": "סט החלפה עמיעד",
+        "url": "https://www.merital.co.il/c/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%A2%D7%9E%D7%99%D7%A2%D7%93_65X9R"
+      },
+      {
+        "title": "פילטרים לאלקטרה בר",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%94_%D7%91%D7%A8_HD5TZ"
+      },
+      {
+        "title": "פילטר אבנית בכניסה לבית",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%91%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%9C%D7%91%D7%99%D7%AA__%D7%90%D7%97%D7%A8%D7%99_%D7%94%D7%A9%D7%A2%D7%95%D7%9F"
+      },
+      {
+        "title": "פילטרים למקרר",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A7%D7%A8%D7%A8_TR3GW"
+      },
+      {
+        "title": "פילטרים למכונות קפה",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%9B%D7%95%D7%A0%D7%95%D7%AA_%D7%A7%D7%A4%D7%94"
+      },
+      {
+        "title": "מציאון",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%9F"
+      },
+      {
+        "title": "ברזים ואביזרים",
+        "url": "https://www.merital.co.il/c/%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D_%D7%95%D7%97%D7%9C%D7%A4%D7%99%D7%9D_%D7%9C%D7%9E%D7%98%D7%94%D7%A8%D7%99_%D7%9E%D7%99%D7%9D_%D7%95%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "title": "מותגים",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%95%D7%AA%D7%92%D7%99%D7%9D"
+      }
+    ],
+    "product_links": [
+      {
+        "title": "משאבת הגברה Aquaphor Pressure Boosting",
+        "url": "https://www.merital.co.il/p/משאבת_הגברה_Aquaphor_Pressure_Boosting"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%A9%D7%90%D7%91%D7%AA_%D7%94%D7%92%D7%91%D7%A8%D7%94_Aquaphor_Pressure_Boosting"
+      },
+      {
+        "title": "סט החלפה Aquaphor Crystal Soft",
+        "url": "https://www.merital.co.il/p/סט_החלפה_Aquaphor_Crystal_Soft"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_Aquaphor_Crystal_Soft"
+      },
+      {
+        "title": "למכונות קפה Aquaphor Crystal Soft",
+        "url": "https://www.merital.co.il/p/למכונות_קפה_Aquaphor_Crystal_Soft"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9C%D7%9E%D7%9B%D7%95%D7%A0%D7%95%D7%AA_%D7%A7%D7%A4%D7%94_Aquaphor_Crystal_Soft"
+      },
+      {
+        "title": "Aquaphor Morion RO-101S + ברז משולב ללא חור בשיש",
+        "url": "https://www.merital.co.il/p/Aquaphor_Morion_RO-101S___ברז_משולב_ללא_חור_בשיש?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/Aquaphor_Morion_RO-101S___%D7%91%D7%A8%D7%96_%D7%9E%D7%A9%D7%95%D7%9C%D7%91_%D7%9C%D7%9C%D7%90_%D7%97%D7%95%D7%A8_%D7%91%D7%A9%D7%99%D7%A9?refc=107672"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/AQUAPHOR_SMILE_A5_Mg"
+      },
+      {
+        "title": "אוסמוזה הפוכה  Aquaphor Morion RO-101S + התקנה חינם",
+        "url": "https://www.merital.co.il/p/אוסמוזה_הפוכה__Aquaphor_Morion_RO-101S___התקנה_חינם?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94__Aquaphor_Morion_RO-101S___%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%97%D7%99%D7%A0%D7%9D?refc=107672"
+      },
+      {
+        "title": "אוסמוזה הפוכה 50 Aquaphor OSMO PRO",
+        "url": "https://www.merital.co.il/p/אוסמוזה_הפוכה_50_Aquaphor_OSMO_PRO?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94_50_Aquaphor_OSMO_PRO?refc=107672"
+      },
+      {
+        "title": "אוסמוזה הפוכה 100 Aquaphor OSMO PRO",
+        "url": "https://www.merital.co.il/p/אוסמוזה_הפוכה_100_Aquaphor_OSMO_PRO?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94_100_Aquaphor_OSMO_PRO?refc=107672"
+      },
+      {
+        "title": "מערכת תלת שלבית Aquaphor Crystal A",
+        "url": "https://www.merital.co.il/p/Crystal-A"
+      },
+      {
+        "title": "אוסמוזה הפוכה קטנה בעולם Aquaphor RO-70S",
+        "url": "https://www.merital.co.il/p/אוסמוזה_הפוכה_קטנה_בעולם_Aquaphor_RO-70S?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94_%D7%A7%D7%98%D7%A0%D7%94_%D7%91%D7%A2%D7%95%D7%9C%D7%9D_Aquaphor_RO-70S?refc=107672"
+      },
+      {
+        "title": "אוסמוזה הפוכה RO-312S Aquaphor עם כד מזיגה ובלי חור בשיש",
+        "url": "https://www.merital.co.il/p/RO-312S?refc=107672"
+      },
+      {
+        "title": "מערכת Aquaphor Crystal A עם ברז משולב לדירות שכורות",
+        "url": "https://www.merital.co.il/p/מערכת_תלת_שלבית_Aquaphor_Crystal_A_עם_ברז_משולב_לדירות_שכורות"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%AA%D7%9C%D7%AA_%D7%A9%D7%9C%D7%91%D7%99%D7%AA_Aquaphor_Crystal_A_%D7%A2%D7%9D_%D7%91%D7%A8%D7%96_%D7%9E%D7%A9%D7%95%D7%9C%D7%91_%D7%9C%D7%93%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9B%D7%95%D7%A8%D7%95%D7%AA"
+      },
+      {
+        "title": "אוסמוזה הפוכה 50 Aquaphor OSMO PRO - ברז משולב ללא חור בשיש",
+        "url": "https://www.merital.co.il/p/אוסמוזה_הפוכה_50_Aquaphor_OSMO_PRO_-_ברז_משולב_ללא_חור_בשיש?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94_50_Aquaphor_OSMO_PRO_-_%D7%91%D7%A8%D7%96_%D7%9E%D7%A9%D7%95%D7%9C%D7%91_%D7%9C%D7%9C%D7%90_%D7%97%D7%95%D7%A8_%D7%91%D7%A9%D7%99%D7%A9?refc=107672"
+      },
+      {
+        "title": "מסנן חלקיקים Aquaphor Aquaeffect",
+        "url": "https://www.merital.co.il/p/Aquaeffect?refc=107672"
+      },
+      {
+        "title": "מסנן חלקיקים Aquaphor Aquaeffect משולב טיפול אבנית",
+        "url": "https://www.merital.co.il/p/Aquaphor_Aquaeffect_אבנית?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/Aquaphor_Aquaeffect_%D7%90%D7%91%D7%A0%D7%99%D7%AA?refc=107672"
+      },
+      {
+        "title": "ברז מטבח משולב טיהור מים Aquaphor C126",
+        "url": "https://www.merital.co.il/p/ברז_מטבח_משולב_טיהור_מים_Aquaphor_C126?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9E%D7%98%D7%91%D7%97_%D7%9E%D7%A9%D7%95%D7%9C%D7%91_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_Aquaphor_C126?refc=107672"
+      },
+      {
+        "title": "ברז מטבח משולב טיהור מים Aquaphor C125",
+        "url": "https://www.merital.co.il/p/ברז_מטבח_משולב_טיהור_מים_Aquaphor_C125?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%91%D7%A8%D7%96_%D7%9E%D7%98%D7%91%D7%97_%D7%9E%D7%A9%D7%95%D7%9C%D7%91_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_Aquaphor_C125?refc=107672"
+      },
+      {
+        "title": "סט שנתי למערכת Aquaphor Aquaeffect",
+        "url": "https://www.merital.co.il/p/סט_שנתי_למערכת_Aquaphor_Aquaeffect"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%A9%D7%A0%D7%AA%D7%99_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Aquaphor_Aquaeffect"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/פילטר_למערכת_Aquaphor_Aquaeffect"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Aquaphor_Aquaeffect"
+      },
+      {
+        "title": "סט פילטרים וממברנה ל Morion RO-102S",
+        "url": "https://www.merital.co.il/p/סט_פילטרים_וממברנה_ל_Morion_RO-102S"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%9E%D7%91%D7%A8%D7%A0%D7%94_%D7%9C_Morion_RO-102S"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/זוג_סננים_AQUAPHOR_A5_Mg"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%96%D7%95%D7%92_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_AQUAPHOR_A5_Mg"
+      },
+      {
+        "title": "אוסמוזה הפוכה  Aquaphor RO-101S + עמיעד קומפקט",
+        "url": "https://www.merital.co.il/p/אוסמוזה_הפוכה__Aquaphor_RO-101S_עמיעד_קומפקט?refc=107672"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94__Aquaphor_RO-101S_%D7%A2%D7%9E%D7%99%D7%A2%D7%93_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98?refc=107672"
+      },
+      {
+        "title": "קנקן AQUAPHOR Provence עם שלושה מסננים A5 Mg",
+        "url": "https://www.merital.co.il/p/AQUAPHOR_Provence_A5Mg"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/סנן_Aquaphor_K7M"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%A0%D7%9F_Aquaphor_K7M"
+      }
+    ],
+    "product_count": 43
+  },
+  "error": null
+}

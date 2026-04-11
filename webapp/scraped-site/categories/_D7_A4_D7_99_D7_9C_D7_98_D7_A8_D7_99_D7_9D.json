@@ -1,0 +1,306 @@
+{
+  "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D",
+  "type": "category",
+  "slug": "_D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D",
+  "scraped_at": "2026-04-11T19:41:58.881Z",
+  "status": 200,
+  "title": "פילטרים - מריטל טיהור מים",
+  "data": {
+    "name": "פילטרים",
+    "description_text": "ערכת החלפה לטיהור מים מגוון רחב של ערכות החלפה המתאימות למערכות הטיהור הנפוצות בשוק, כגון אוסמוזה הפוכה, מערכת מתחת לכיור, מיני בר, סיליפוס למניעת אבנית ועוד. ניתן להחליף את הפילטרים לבד - מספר טלפון של טכנאי לשאלות מצורף לכל הזמנה. ברוב המערכות, יש להחליף מסננים אחת לשנה, ואחת לחצי שנה בבר מים. מתלבטים? לא מוצאים את הערכה המתאימה? בכל שאלה או במידה ולא מצאתם את המוצר המתאים, אנחנו זמינים - בטלפון: 072-2358877 , נייד: 054-4515652 אימייל: [email protected] או טופס יצירת קשר",
+    "subcategory_links": [
+      {
+        "title": "בר מים",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99-%D7%91%D7%A8-%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "title": "מיני בר מים על השיש",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "title": "בר מים תת כיורי (חם/קר)",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%AA%D7%AA_%D7%9B%D7%99%D7%95%D7%A8%D7%99"
+      },
+      {
+        "title": "KalyxX",
+        "url": "https://www.merital.co.il/c/KalyxX"
+      },
+      {
+        "title": "Aquaphor",
+        "url": "https://www.merital.co.il/c/Aquaphor"
+      },
+      {
+        "title": "Noga Water",
+        "url": "https://www.merital.co.il/c/Noga_Water"
+      },
+      {
+        "title": "Omnipure",
+        "url": "https://www.merital.co.il/c/Omnipure"
+      },
+      {
+        "title": "Microfilter",
+        "url": "https://www.merital.co.il/c/microfilter_water"
+      },
+      {
+        "title": "Everpure",
+        "url": "https://www.merital.co.il/c/Everpure"
+      },
+      {
+        "title": "SmartFilter",
+        "url": "https://www.merital.co.il/c/SmartFilter"
+      },
+      {
+        "title": "Sanyo Aqua Fresh",
+        "url": "https://www.merital.co.il/c/Sanyo_Aqua_Fresh"
+      },
+      {
+        "title": "BRITA",
+        "url": "https://www.merital.co.il/c/BRITA"
+      },
+      {
+        "title": "Bestmax",
+        "url": "https://www.merital.co.il/c/Bestmax"
+      },
+      {
+        "title": "עמיעד פתרונות אבנית",
+        "url": "https://www.merital.co.il/c/%D7%A2%D7%9E%D7%99%D7%A2%D7%93_%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA_%D7%90%D7%91%D7%A0%D7%99%D7%AA"
+      },
+      {
+        "title": "צלול",
+        "url": "https://www.merital.co.il/c/%D7%A6%D7%9C%D7%95%D7%9C"
+      },
+      {
+        "title": "Purely",
+        "url": "https://www.merital.co.il/c/Purely"
+      },
+      {
+        "title": "Aqualink",
+        "url": "https://www.merital.co.il/c/Aqualink"
+      },
+      {
+        "title": "פילטרים לתמי4",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%99%D7%A0%D7%99-%D7%91%D7%A8-%D7%95%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "title": "סינון מתחת לכיור",
+        "url": "https://www.merital.co.il/c/%D7%A1%D7%99%D7%A0%D7%95%D7%9F_%D7%AA%D7%AA_%D7%9B%D7%99%D7%95%D7%A8%D7%99"
+      },
+      {
+        "title": "פילטר קו",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%A7%D7%95"
+      },
+      {
+        "title": "מסננים לאוסמוזה הפוכה",
+        "url": "https://www.merital.co.il/c/%D7%A2%D7%A8%D7%9B%D7%AA_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%9C%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94"
+      },
+      {
+        "title": "מסננים למיני בר",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8"
+      },
+      {
+        "title": "סט החלפה עמיעד",
+        "url": "https://www.merital.co.il/c/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%A2%D7%9E%D7%99%D7%A2%D7%93_65X9R"
+      },
+      {
+        "title": "פילטרים לאלקטרה בר",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%94_%D7%91%D7%A8_HD5TZ"
+      },
+      {
+        "title": "פילטר אבנית בכניסה לבית",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%91%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%9C%D7%91%D7%99%D7%AA__%D7%90%D7%97%D7%A8%D7%99_%D7%94%D7%A9%D7%A2%D7%95%D7%9F"
+      },
+      {
+        "title": "פילטרים למקרר",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A7%D7%A8%D7%A8_TR3GW"
+      },
+      {
+        "title": "פילטרים למכונות קפה",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%9B%D7%95%D7%A0%D7%95%D7%AA_%D7%A7%D7%A4%D7%94"
+      },
+      {
+        "title": "מציאון",
+        "url": "https://www.merital.co.il/c/%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%9F"
+      },
+      {
+        "title": "ברזים ואביזרים",
+        "url": "https://www.merital.co.il/c/%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D_%D7%95%D7%97%D7%9C%D7%A4%D7%99%D7%9D_%D7%9C%D7%9E%D7%98%D7%94%D7%A8%D7%99_%D7%9E%D7%99%D7%9D_%D7%95%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "title": "ברירת מחדל",
+        "url": "https://www.merital.co.il/c/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D?"
+      }
+    ],
+    "product_links": [
+      {
+        "title": "מסנן קרמי",
+        "url": "https://www.merital.co.il/p/מסנן_קרמי?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%A1%D7%A0%D7%9F_%D7%A7%D7%A8%D7%9E%D7%99?refc=40481"
+      },
+      {
+        "title": "סט החלפה 3 סננים  Noga TRF",
+        "url": "https://www.merital.co.il/p/סט_החלפה_3_סננים__Noga_TRF?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_3_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D__Noga_TRF?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/סנן_מיקרוני_NOGA_Water?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%A0%D7%9F_%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A0%D7%99_NOGA_Water?refc=40481"
+      },
+      {
+        "title": "SmartFilter תואם תמי 4 - דגם חדש",
+        "url": "https://www.merital.co.il/p/SmartFilter_תואם_תמי_4_-_דגם_חדש?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/SmartFilter_%D7%AA%D7%95%D7%90%D7%9D_%D7%AA%D7%9E%D7%99_4_-_%D7%93%D7%92%D7%9D_%D7%97%D7%93%D7%A9?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/TXF004?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/מסננים_להחלפה_אוסמוזה_Noga_TXF?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_Noga_TXF?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/מנורת_UV_לתמי4_Edge?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%A0%D7%95%D7%A8%D7%AA_UV_%D7%9C%D7%AA%D7%9E%D7%994_Edge?refc=40481"
+      },
+      {
+        "title": "בלוק פחם 0.5 OMB934 Lead לסילוק עופרת, כספית, מתכות כבדות תוצרת ארה״ב",
+        "url": "https://www.merital.co.il/p/OMB934-Lead?refc=40481"
+      },
+      {
+        "title": "מסנן פחם גרגירי פעיל OCB934-T/36 OMNIPURE",
+        "url": "https://www.merital.co.il/p/עותק_של_בלוק_פחם_0_5_מיקרון_אומניפיור_OMB934_Omnipure_USA?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A2%D7%95%D7%AA%D7%A7_%D7%A9%D7%9C_%D7%91%D7%9C%D7%95%D7%A7_%D7%A4%D7%97%D7%9D_0_5_%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%9F_%D7%90%D7%95%D7%9E%D7%A0%D7%99%D7%A4%D7%99%D7%95%D7%A8_OMB934_Omnipure_USA?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/ג_סננים_למערכת_2_Noga_Ultra?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%92_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_2_Noga_Ultra?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/שלושה_סננים_למערכת_Noga_Ultra?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A9%D7%9C%D7%95%D7%A9%D7%94_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Noga_Ultra?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/סט_סננים_למכשיר_מים_SPIRIT_ספיריט?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%9E%D7%9B%D7%A9%D7%99%D7%A8_%D7%9E%D7%99%D7%9D_SPIRIT_%D7%A1%D7%A4%D7%99%D7%A8%D7%99%D7%98?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/ממברנה_NOGA_ULTRA_UF?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%9E%D7%91%D7%A8%D7%A0%D7%94_NOGA_ULTRA_UF?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/סט_החלפה_מקורי_4_שלבים_למערכת_Noga_Ultra_UF?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%9E%D7%A7%D7%95%D7%A8%D7%99_4_%D7%A9%D7%9C%D7%91%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Noga_Ultra_UF?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/שלישיה_של_פילטר_אדום_Noga_TXF003?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%94_%D7%A9%D7%9C_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%90%D7%93%D7%95%D7%9D_Noga_TXF003?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/זוג_סננים_למערכת_2_Noga_TX?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%96%D7%95%D7%92_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_2_Noga_TX?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/K5566?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/מסנן_Noga_TRF002_-_פחם?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%9E%D7%A1%D7%A0%D7%9F_Noga_TRF002_-_%D7%A4%D7%97%D7%9D?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/סט_החלפה_2_סננים_Noga_TR?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_2_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_Noga_TR?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/סט_החלפה_3_סנני-ם_Noga_TR?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_3_%D7%A1%D7%A0%D7%A0%D7%99-%D7%9D_Noga_TR?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/TXF001?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/TXF002?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/Noga_TXF?refc=40481"
+      },
+      {
+        "title": "קנו יותר - שלמו פחות",
+        "url": "https://www.merital.co.il/p/סט_החלפה_למערכת_2_Noga_TXF?refc=40481"
+      },
+      {
+        "title": "לפרטים ורכישה >>",
+        "url": "https://www.merital.co.il/p/%D7%A1%D7%98_%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_2_Noga_TXF?refc=40481"
+      }
+    ],
+    "product_count": 42
+  },
+  "error": null
+}

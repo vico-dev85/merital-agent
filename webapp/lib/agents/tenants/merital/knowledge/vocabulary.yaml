@@ -491,6 +491,204 @@ aliases:
     canonical: "תקלה 2 תמי 4"
     category: "troubleshooting_tami4"
 
+  # ===== ADDITIONS FROM PRODUCT DESCRIPTION MINING (Round 3 brain upgrade) =====
+  # Source: vocabulary-additions.yaml — aliases mined from 472 merital product
+  # descriptions. Each phrase was verified verbatim in a product description_text.
+  # Category mapping: water_purifier/ro_system/undersink → main_unit,
+  # carbon_filter/replacement_cart → replacement_part.
+
+  טיהור מים:
+    canonical: "מערכת טיהור מים"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "generic Hebrew for 'water purification' — maps to main unit category"
+
+  סינון מים:
+    canonical: "מערכת סינון מים"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "generic under-sink purification language"
+
+  סינון כלור:
+    canonical: "מסנן פחם פעיל"
+    category: "replacement_part"
+    brands_to_surface: []
+    search_hint: "chlorine filtration — route to carbon filter"
+
+  מערכת אוסמוזה הפוכה:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "main_unit"
+    brands_to_surface: ["Aquaphor Morion", "ROP DOMO", "Aquaphor"]
+    search_hint: "alt phrasing for RO system — matches 34 product descriptions"
+
+  סט פילטרים:
+    canonical: "סט פילטרים תואם"
+    category: "replacement_part"
+    brands_to_surface: []
+    search_hint: "annual replacement set — dominant phrasing"
+
+  טיהור תת כיורי:
+    canonical: "מערכת תת כיורית"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "under-sink purification systems"
+
+  קידוח בשיש:
+    canonical: "התקנה הדורשת קידוח"
+    category: "install_note"
+    brands_to_surface: []
+    search_hint: "explicit install signal — needs counter drilling"
+
+  תת כיורית:
+    canonical: "מערכת תת כיורית"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "under-sink shorthand (feminine)"
+
+  מערכת טיהור תת כיורית:
+    canonical: "מערכת תת כיורית"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "explicit under-sink systems — 24+ products"
+
+  מסנן קו:
+    canonical: "מסנן קו"
+    category: "inline_filter"
+    brands_to_surface: ["Omnipure"]
+    search_hint: "inline filter — common for ice-makers, fridges, mini bars"
+
+  מנורת UV:
+    canonical: "נורת UV"
+    category: "uv_lamp"
+    brands_to_surface: []
+    search_hint: "alternate spelling מנורת vs נורת"
+
+  מערכת טיהור מים:
+    canonical: "מערכת טיהור מים"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "full phrase used across all USA-made systems"
+
+  מסנן פוליפרופילן:
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    brands_to_surface: []
+    search_hint: "polypropylene sediment filter — common replacement part term"
+
+  סינון פחם:
+    canonical: "מסנן פחם פעיל"
+    category: "replacement_part"
+    brands_to_surface: []
+    search_hint: "carbon filtration phrasing"
+
+  סינון ראשוני:
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    brands_to_surface: ["Noga Water"]
+    search_hint: "primary/first-stage filtration — sediment"
+
+  מערכת טיהור וסינון:
+    canonical: "מערכת טיהור מים"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "marketing variant on main purification systems"
+
+  מסנן כלור:
+    canonical: "מסנן פחם פעיל"
+    category: "replacement_part"
+    brands_to_surface: ["Omnipure"]
+    search_hint: "chlorine filter — carbon block / Omnipure K2586 territory"
+
+  מסנן חלקיקים:
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    brands_to_surface: ["Aquaphor"]
+    search_hint: "particle/sediment filter alt spelling"
+
+  מונע הצטברות אבנית:
+    canonical: "מונע אבנית"
+    category: "scale"
+    brands_to_surface: []
+    search_hint: "anti-scale language variant — adds to existing scale aliases"
+
+  מערכת סינון מים:
+    canonical: "מערכת סינון מים"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "generic filter systems"
+
+  ממברנת אוסמוזה:
+    canonical: "ממברנת אוסמוזה"
+    category: "ro_part"
+    brands_to_surface: ["Aquaphor"]
+    search_hint: "RO membrane — parts search"
+
+  מסנן הפחם:
+    canonical: "מסנן פחם פעיל"
+    category: "replacement_part"
+    brands_to_surface: ["Noga Water"]
+    search_hint: "common alt to פחם פעיל"
+
+  מסנן מקדים:
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    brands_to_surface: []
+    search_hint: "pre-filter — ask stage if unclear"
+
+  סט שנתי:
+    canonical: "סט שנתי תואם"
+    category: "replacement_part"
+    brands_to_surface: ["Tami4"]
+    search_hint: "yearly kit — distinguishing feature between replacement options"
+
+  פילטר פנימי:
+    canonical: "פילטר פנימי תואם"
+    category: "replacement_part"
+    brands_to_surface: ["Tami4"]
+    search_hint: "internal filter for Tami4 etc"
+
+  פחם דחוס:
+    canonical: "מסנן פחם בלוק"
+    category: "replacement_part"
+    brands_to_surface: ["Tami4"]
+    search_hint: "carbon block vs GAC"
+
+  ברז חשמלי:
+    canonical: "ברז חשמלי להחלפה"
+    category: "accessory"
+    brands_to_surface: ["Tami4"]
+    search_hint: "electric faucet replacement — Tami4 parts"
+
+  ללא קידוח:
+    canonical: "התקנה ללא קידוח"
+    category: "install_note"
+    brands_to_surface: ["Aquaphor Morion"]
+    search_hint: "no-drill install — customer preference signal"
+
+  פיקוד שבת:
+    canonical: "בר מים כשר לשבת"
+    category: "water_bar_shabbat"
+    brands_to_surface: []
+    search_hint: "Shabbat controller — confirms Shabbat-cert variant"
+
+  פחם גרגירים:
+    canonical: "מסנן פחם פעיל (גרגירי)"
+    category: "replacement_part"
+    brands_to_surface: ["MicroFilter"]
+    search_hint: "granular activated carbon — GAC"
+
+  מערכת תת כיורית:
+    canonical: "מערכת תת כיורית"
+    category: "main_unit"
+    brands_to_surface: []
+    search_hint: "under-sink system (canonical phrase)"
+
+  תרמיל סינון:
+    canonical: "מחסנית פילטר"
+    category: "replacement_part"
+    brands_to_surface: ["Everpure"]
+    search_hint: "'cartridge/capsule' alt — appears in Omnipure/Everpure products"
+
 # ===== BRAND SPELLINGS =====
 # Hebrew <-> English variants the catalog / customers mix.
 # Run a brand-normalization pass on queries before embedding.

@@ -1,0 +1,893 @@
+{
+  "scraped_at": "2026-04-11T20:10:36.916Z",
+  "total_urls": 110,
+  "by_type": {
+    "product": 494,
+    "category": 96,
+    "page": 110,
+    "other": 1
+  },
+  "errors": 0,
+  "entries": [
+    {
+      "url": "https://www.merital.co.il/page/%D7%90%D7%95%D7%93%D7%95%D7%AA%D7%99%D7%A0%D7%95",
+      "type": "page",
+      "slug": "_D7_90_D7_95_D7_93_D7_95_D7_AA_D7_99_D7_A0_D7_95",
+      "status": 200,
+      "title": "אודות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%A6%D7%A8%D7%95_%D7%A7%D7%A9%D7%A8",
+      "type": "page",
+      "slug": "_D7_A6_D7_A8_D7_95__D7_A7_D7_A9_D7_A8",
+      "status": 200,
+      "title": "צרו קשר",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/Ru",
+      "type": "page",
+      "slug": "Ru",
+      "status": 200,
+      "title": "Pусский",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA-%D7%98%D7%99%D7%94%D7%95%D7%A8-%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_AA_D7_A7_D7_9C_D7_95_D7_AA-_D7_98_D7_99_D7_94_D7_95_D7_A8-_D7_9E_D7_99_D7_9D",
+      "status": 200,
+      "title": "טיפול ראשוני בנזילות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%90%D7%9E%D7%95%D7%9F-%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8",
+      "type": "page",
+      "slug": "_D7_90_D7_9E_D7_95_D7_9F-_D7_94_D7_A6_D7_99_D7_91_D7_95_D7_A8",
+      "status": 200,
+      "title": "אמון הציבור",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%A9%D7%A8%D7%95%D7%AA%D7%99_%D7%9E%D7%A2%D7%91%D7%93%D7%94_%D7%95%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_A9_D7_A8_D7_95_D7_AA_D7_99__D7_9E_D7_A2_D7_91_D7_93_D7_94__D7_95_D7_AA_D7_99_D7_A7_D7_95_D7_A0_D7_99_D7_9D",
+      "status": 200,
+      "title": "שרות טכנאי למערכת טיהור מים ומיני בר - פרטים ומדריכים באתר",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%A8%D7%99%D7%98%D7%9C_-_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_-_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%9D_-_%D7%A1%D7%95%D7%92%D7%99_%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_9E_D7_A8_D7_99_D7_98_D7_9C_-__D7_98_D7_99_D7_94_D7_95_D7_A8__D7_9E_D7_99_D7_9D_-__D7_98_D7_99_D7_94_D7_95_D7_A8__D7_",
+      "status": 200,
+      "title": "מריטל - טיהור מים - טיהור פילטר מים - סוגי מערכות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%90%D7%99%D7%9A%20%D7%9C%D7%9E%D7%A0%D7%95%D7%A2%20%D7%90%D7%91%D7%A0%D7%99%D7%AA",
+      "type": "page",
+      "slug": "_D7_90_D7_99_D7_9A_20_D7_9C_D7_9E_D7_A0_D7_95_D7_A2_20_D7_90_D7_91_D7_A0_D7_99_D7_AA",
+      "status": 200,
+      "title": "אבנית – מהי, ואיך אפשר לפתור את הבעיה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%98%D7%99%D7%94%D7%95%D7%A8%20%D7%9E%D7%99%D7%9D%20%D7%9C%D7%9E%D7%94%20%D7%96%D7%94%20%D7%97%D7%A9%D7%95%D7%91",
+      "type": "page",
+      "slug": "_D7_98_D7_99_D7_94_D7_95_D7_A8_20_D7_9E_D7_99_D7_9D_20_D7_9C_D7_9E_D7_94_20_D7_96_D7_94_20_D7_97_D7_A9_D7_95_D7_91",
+      "status": 200,
+      "title": "טיהור מים למה זה חשוב",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9C%D7%9E%D7%94%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%9C%D7%A9%D7%AA%D7%95%D7%AA%20%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_9C_D7_9E_D7_94_20_D7_A6_D7_A8_D7_99_D7_9A_20_D7_9C_D7_A9_D7_AA_D7_95_D7_AA_20_D7_9E_D7_99_D7_9D",
+      "status": 200,
+      "title": "למה צריך לשתות מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94%20%D7%94%D7%A4%D7%95%D7%9B%D7%94%20-%20%D7%9E%D7%99%D7%93%D7%A2%20%D7%A0%D7%95%D7%A1%D7%A3",
+      "type": "page",
+      "slug": "_D7_90_D7_95_D7_A1_D7_9E_D7_95_D7_96_D7_94_20_D7_94_D7_A4_D7_95_D7_9B_D7_94_20-_20_D7_9E_D7_99_D7_93_D7_A2_20_D7_A0_D7_9",
+      "status": 200,
+      "title": "מאמר אוסמוזה הפוכה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%9C%D7%A7%D7%A0%D7%99%D7%99%D7%94%20%D7%9C%D7%9E%D7%AA%D7%A7%D7%A0%D7%99%20%D7%9E%D7%99%D7%9D%20%D7%91%D7%99%D7%AA%D7%99%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_94_D7_9E_D7_93_D7_A8_D7_99_D7_9A_20_D7_9C_D7_A7_D7_A0_D7_99_D7_99_D7_94_20_D7_9C_D7_9E_D7_AA_D7_A7_D7_A0_D7_99_20_D7",
+      "status": 200,
+      "title": "המדריך לקנייה למתקני מים ביתיים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D-%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9E%D7%99%D7%9D-%D7%AA%D7%AA-%D7%9B%D7%99%D7%95%D7%A8%D7%99%D7%AA",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A-_D7_94_D7_97_D7_9C_D7_A4_D7_AA-_D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D-_D7_9C_D7_9E_D7",
+      "status": 200,
+      "title": "מדריך החלפת פילטרים למערכת מים תת כיורית",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%A4%D7%AA%D7%A8%D7%95%D7%9F%20%D7%91%D7%A2%D7%99%D7%95%D7%AA%20%D7%95%D7%AA%D7%A7%D7%9C%D7%95%D7%AA%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8",
+      "type": "page",
+      "slug": "_D7_A4_D7_AA_D7_A8_D7_95_D7_9F_20_D7_91_D7_A2_D7_99_D7_95_D7_AA_20_D7_95_D7_AA_D7_A7_D7_9C_D7_95_D7_AA_20_D7_9C_D7_9E_D7",
+      "status": 200,
+      "title": "פתרון בעיות ותקלות למיני בר",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%90%D7%99%D7%9A_%D7%9C%D7%94%D7%97%D7%9C%D7%99%D7%A3_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_90_D7_99_D7_9A__D7_9C_D7_94_D7_97_D7_9C_D7_99_D7_A3__D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D__D7_91_D7_9E_D7_A2_D7",
+      "status": 200,
+      "title": "איך להחליף פילטרים במערכת טיהור מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D__D7_9C_D7_9E_D7",
+      "status": 200,
+      "title": "מדריך החלפת פילטרים למערכת אוסמוזה הפוכה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D_%D7%95%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%A9%D7%99%D7%9E%D7%95%D7%A9",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9B_D7_99_D7_9D__D7_95_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_A9_D7_99_D7_9E_D7_95_D7_A9",
+      "status": 200,
+      "title": "הוראות שימוש ומדריכים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%93%D7%95_%D7%A9%D7%9C%D7%91%D7%99%D7%AA",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_A4_D7_99_D7_9C_D7",
+      "status": 200,
+      "title": "הוראות התקנת מערכת טיהור תת כיורית",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%91%D7%9C%D7%95%D7%92",
+      "type": "page",
+      "slug": "_D7_91_D7_9C_D7_95_D7_92",
+      "status": 200,
+      "title": "בלוג",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%97%D7%9C%D7%95%D7%A4%D7%99_%D7%9C%D7%AA%D7%9E%D7%99_4_%D7%9B%D7%95%D7%9C%D7%9C_%D7%9E%D7%A2%D7%A7%D7%A3_%D7%95%D7%A4%D7%99%D7%9C%D7%98%D7%A8",
+      "type": "page",
+      "slug": "_D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8__D7_97_D7_9C_D7_95_D7_A4_D7_99__D7_9C_D7_AA_D7_9E_D7_99_4_",
+      "status": 200,
+      "title": "התקנת פילטר חלופי לתמי 4 כולל מעקף ופילטר - מדריך מלא כולל וידאו",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%9E%D7%99%D7%9D_%D7%A9%D7%9C_%D7%94%D7%A9%D7%99%D7%A9",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_94__D7_9C_D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_9E_D7_99_D7",
+      "status": 200,
+      "title": "הוראות התקנה למערכת מים של השיש",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/warranty",
+      "type": "page",
+      "slug": "warranty",
+      "status": 200,
+      "title": "אחריות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%97%D7%A9%D7%99%D7%91%D7%95%D7%AA_%D7%A9%D7%AA%D7%99%D7%99%D7%AA_%D7%9E%D7%99%D7%9D_%D7%91%D7%A7%D7%99%D7%A5",
+      "type": "page",
+      "slug": "_D7_97_D7_A9_D7_99_D7_91_D7_95_D7_AA__D7_A9_D7_AA_D7_99_D7_99_D7_AA__D7_9E_D7_99_D7_9D__D7_91_D7_A7_D7_99_D7_A5",
+      "status": 200,
+      "title": "חשיבות שתיית מים בקיץ",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%94%D7%99_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%94%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%94%D7%A4%D7%95%D7%9B%D7%94",
+      "type": "page",
+      "slug": "_D7_9E_D7_94_D7_99__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_94_D7_90_D7_95_D7_A1_D7_9E_D7_95_D7_96_D7_94__D7_94_D7_94_D7_A4_D7",
+      "status": 200,
+      "title": "מהי מערכת האוסמוזה ההפוכה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%97%D7%91%D7%A8_%D7%9E%D7%91%D7%99%D7%90_%D7%97%D7%91%D7%A8",
+      "type": "page",
+      "slug": "_D7_97_D7_91_D7_A8__D7_9E_D7_91_D7_99_D7_90__D7_97_D7_91_D7_A8",
+      "status": 200,
+      "title": "חבר מביא חבר",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F",
+      "type": "page",
+      "slug": "_D7_AA_D7_A7_D7_A0_D7_95_D7_9F",
+      "status": 200,
+      "title": "תקנון",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_94__D7_9C_D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_90_D7_95_D7",
+      "status": 200,
+      "title": "הוראות התקנה למערכת אוסמוזה הפוכה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%A9%D7%9C%D7%95%D7%97%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_9E_D7_A9_D7_9C_D7_95_D7_97_D7_99_D7_9D",
+      "status": 200,
+      "title": "משלוחים והחזרות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A0%D7%95%D7%A8%D7%94_%D7%91%D7%AA%D7%9E%D7%994",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A0_D7_95_D7_A8_D7_94__D7_91_D7_AA_D7_9E_D7_994",
+      "status": 200,
+      "title": "החלפת נורה בתמי4",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94_%D7%A1%D7%A4%D7%99%D7%A8_%D7%90%D7%9C%D7%A4%D7%90",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_AA_D7_97_D7_96_D7_95_D7_A7_D7_94__D7_A1_D7_A4_D7_99_D7_A8__D7_90_D7_9C_D7_A4_D7",
+      "status": 200,
+      "title": "הוראות התקנה ואחזקה מסנן מים דגם",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%A9%D7%99%D7%9E%D7%95%D7%A9",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_A9_D7_99_D7_9E_D7_95_D7_A9",
+      "status": 200,
+      "title": "הוראות שימוש",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_9E_D7_99_D7_9D",
+      "status": 200,
+      "title": "התקנת מערכת מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%96%D7%A8%D7%9D_%D7%97%D7%9C%D7%A9_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94",
+      "type": "page",
+      "slug": "_D7_96_D7_A8_D7_9D__D7_97_D7_9C_D7_A9__D7_90_D7_95_D7_A1_D7_9E_D7_95_D7_96_D7_94__D7_94_D7_A4_D7_95_D7_9B_D7_94",
+      "status": 200,
+      "title": "זרם חלש אוסמוזה הפוכה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA_%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA_%D7%91%D7%AA%D7%9E%D7%99_4_%D7%95%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_AA_D7_A7_D7_9C_D7_95_D7_AA__D7_A0_D7_A4_D7_95_D7_A6_D7_95_D7_AA__D7_91_D7_AA_D7_9E_D7_99_4__D7_95_D7_A4_D7_AA_D7_A8_",
+      "status": 200,
+      "title": "תקלות נפוצות בתמי 4 ופתרונות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A0%D7%95%D7%A8%D7%AA_UV_%D7%9C%D7%AA%D7%9E%D7%99_4_%D7%9E%D7%AA%D7%97%D7%AA_%D7%9C%D7%9B%D7%99%D7%95%D7%A8",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A0_D7_95_D7_A8_D7_AA_UV__D7_9C_D7_AA_D7_9E_D7_99",
+      "status": 200,
+      "title": "הוראות החלפת נורת UV לתמי 4 מתחת לכיור",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%97%D7%99%D7%91%D7%95%D7%A8_%D7%9E%D7%A1%D7%A0%D7%9F_%D7%A7%D7%95",
+      "type": "page",
+      "slug": "_D7_97_D7_99_D7_91_D7_95_D7_A8__D7_9E_D7_A1_D7_A0_D7_9F__D7_A7_D7_95",
+      "status": 200,
+      "title": "חיבור מסנן קו",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%92%D7%95%D7%9E%D7%99%D7%94_%D7%9C%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%A2%D7%9E%D7%99%D7%A2%D7%93",
+      "type": "page",
+      "slug": "_D7_92_D7_95_D7_9E_D7_99_D7_94__D7_9C_D7_A4_D7_99_D7_9C_D7_98_D7_A8__D7_A2_D7_9E_D7_99_D7_A2_D7_93",
+      "status": 200,
+      "title": "גומיה לפילטר עמיעד",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA_20_D7_A4_D7_99_D7_9C_D7_98_D7_A8_20_D7_A7_D7_95_20_D7_9C_D7_9E_D7_99_D7_A0_D7_99_20_D7_91",
+      "status": 200,
+      "title": "החלפת פילטר קו למיני בר",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%9E%D7%99%D7%9B%D7%9C_%D7%9E%D7%99%D7%9D_%D7%97%D7%9E%D7%99%D7%9D_%D7%AA%D7%9E%D7%99_4_%D7%A4%D7%9E%D7%9C%D7%99",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_9E_D7_99_D7_9B_D7_9C__D7_9E_D7_99_D7_9D__D7_97_D7_9E_D7_99_D7_9D__D7_AA_D7_9E_D7_99_4",
+      "status": 200,
+      "title": "החלפת מיכל מים חמים תמי 4 פמלי",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%9E%D7%99%D7%9B%D7%9C_%D7%9E%D7%99%D7%9D_%D7%97%D7%9E%D7%99%D7%9D_%D7%AA%D7%9E%D7%99_4_%D7%A4%D7%9E%D7%9C%D7%99_9MAH",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_9E_D7_99_D7_9B_D7_9C__D7_9E_D7_99_D7_9D__D7_97_D7_9E_D7_99_D7_9D__D7_AA_D7_9E_D7_99_4",
+      "status": 200,
+      "title": "החלפת מיכל מים חמים תמי 4 פרימו",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%99%D7%A7%D7%95%D7%9F_%D7%9E%D7%9B%D7%A9%D7%99%D7%A8_%D7%AA%D7%9E%D7%99_4",
+      "type": "page",
+      "slug": "_D7_AA_D7_99_D7_A7_D7_95_D7_9F__D7_9E_D7_9B_D7_A9_D7_99_D7_A8__D7_AA_D7_9E_D7_99_4",
+      "status": 200,
+      "title": "תיקון מכשיר תמי 4 - עשה זאת בעצמך",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%A7%D7%9C%D7%95%D7%AA_%D7%91%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98_-_%D7%9E%D7%99%D7%A4%D7%95%D7%99_%D7%A7%D7%95%D7%93_%D7%A9%D7%92%D7%99%D7%90%D7%94",
+      "type": "page",
+      "slug": "_D7_AA_D7_A7_D7_9C_D7_95_D7_AA__D7_91_D7_9E_D7_99_D7_A0_D7_99__D7_91_D7_A8__D7_A7_D7_95_D7_9E_D7_A4_D7_A7_D7_98_-__D7_9E",
+      "status": 200,
+      "title": "תקלות במיני בר קומפקט - מיפוי קוד שגיאה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8__D7_9E_D7_99_D7_A0_D7_99__D7_91_D7_A8__D7_A7_D7_95_D7_9E_D",
+      "status": 200,
+      "title": "החלפת פילטר מיני בר קומפקט",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%90%D7%99%D7%96%D7%94_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%AA%D7%90%D7%99%D7%9D_%D7%9C%D7%99",
+      "type": "page",
+      "slug": "_D7_90_D7_99_D7_96_D7_94__D7_A4_D7_99_D7_9C_D7_98_D7_A8__D7_9E_D7_AA_D7_90_D7_99_D7_9D__D7_9C_D7_99",
+      "status": 200,
+      "title": "איזה פילטר מתאים לי",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D_%D7%9E%D7%AA%D7%97%D7%AA_%D7%9C%D7%9B%D7%99%D7%95%D7%A8",
+      "type": "page",
+      "slug": "_D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_98_D7_99_D7_94_D7_95_D7_A8__D7_9E_D7_99_D7_9D__D7_9E_D7_AA_D7_97_D7_AA__D7_9C_D7_9B_D",
+      "status": 200,
+      "title": "מערכת טיהור מים מתחת לכיור",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%A2%D7%A1%D7%A7%D7%94",
+      "type": "page",
+      "slug": "_D7_91_D7_99_D7_98_D7_95_D7_9C__D7_A2_D7_A1_D7_A7_D7_94",
+      "status": 200,
+      "title": "ביטול עסקה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A4%D7%A0%D7%99%D7%9E%D7%99%20%D7%AA%D7%95%D7%90%D7%9D%20%D7%91%D7%AA%D7%9E%D7%994",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA_20_D7_A4_D7_99_D7_9C_D7_98_D7_A8_20_D7_A4_D7_A0_D7_99_D7_9E_D7_99_20_D7_AA_D7_95_D7_90_D7",
+      "status": 200,
+      "title": "החלפת פילטר פנימי תואם בתמי4",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%95%D7%A0%D7%95%D7%A8%D7%94%20%D7%AA%D7%9E%D7%994%20%D7%9E%D7%AA%D7%97%D7%AA%20%D7%9C%D7%9B%D7%99%D7%95%D7%A8",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA_20_D7_A4_D7_99_D7_9C_D7_98_D7_A8_20_D7_95_D7_A0_D7_95_D7_A8_D7_94_20_D7_AA_D7_9E_D7_994_2",
+      "status": 200,
+      "title": "החלפת פילטר ונורה תמי4 מתחת לכיור",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%A2%D7%A7%D7%91_%D7%94%D7%96%D7%9E%D7%A0%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_9E_D7_A2_D7_A7_D7_91__D7_94_D7_96_D7_9E_D7_A0_D7_95_D7_AA",
+      "status": 200,
+      "title": "מעקב הזמנות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%A6%D7%99%D7%90%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%9E%D7%99%D7%9D%20%D7%9C%D7%94%D7%97%D7%9C%D7%A4%D7%94",
+      "type": "page",
+      "slug": "_D7_9E_D7_A6_D7_99_D7_90_D7_AA_20_D7_A4_D7_99_D7_9C_D7_98_D7_A8_20_D7_9E_D7_99_D7_9D_20_D7_9C_D7_94_D7_97_D7_9C_D7_A4_D7",
+      "status": 200,
+      "title": "התאמת פילטר למערכת טיהור מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%91%D7%99%D7%AA",
+      "type": "page",
+      "slug": "_D7_91_D7_99_D7_AA",
+      "status": 200,
+      "title": "ראשי",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/pure-water",
+      "type": "page",
+      "slug": "pure-water",
+      "status": 200,
+      "title": "פתרונות טיהור מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94",
+      "type": "page",
+      "slug": "_D7_90_D7_95_D7_A1_D7_9E_D7_95_D7_96_D7_94__D7_94_D7_A4_D7_95_D7_9B_D7_94",
+      "status": 200,
+      "title": "טיהור מים בשיטת האוסמוזה ההפוכה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%90%D7%91%D7%A0%D7%99%D7%AA",
+      "type": "page",
+      "slug": "_D7_9E_D7_A0_D7_99_D7_A2_D7_AA__D7_90_D7_91_D7_A0_D7_99_D7_AA",
+      "status": 200,
+      "title": "פתרונות מניעת אבנית לכל הבית",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D_%D7%A0%D7%9C%D7%95%D7%95%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_9E_D7_95_D7_A6_D7_A8_D7_99_D7_9D__D7_A0_D7_9C_D7_95_D7_95_D7_99_D7_9D",
+      "status": 200,
+      "title": "מוצרים נלווים וחלקי חילוף לטיהור מים, תמי4 ומניעת אבנית",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%AA%D7%9E%D7%994",
+      "type": "page",
+      "slug": "_D7_94_D7_AA_D7_A7_D7_A0_D7_94__D7_A2_D7_A6_D7_9E_D7_99_D7_AA__D7_A9_D7_9C__D7_AA_D7_9E_D7_994",
+      "status": 200,
+      "title": "התקנה עצמית של תמי4",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%A7%D7%95%D7%93%D7%99_%D7%AA%D7%A7%D7%9C%D7%94_%D7%A9%D7%9C_%D7%AA%D7%9E%D7%994",
+      "type": "page",
+      "slug": "_D7_A7_D7_95_D7_93_D7_99__D7_AA_D7_A7_D7_9C_D7_94__D7_A9_D7_9C__D7_AA_D7_9E_D7_994",
+      "status": 200,
+      "title": "קודי תקלה של תמי4",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/bitpaymentdone",
+      "type": "page",
+      "slug": "bitpaymentdone",
+      "status": 200,
+      "title": "תשלום בביט התקבל בהצלחה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/bitpaymentfailed",
+      "type": "page",
+      "slug": "bitpaymentfailed",
+      "status": 200,
+      "title": "תשלום בביט נכשל",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%90%D7%9E%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_94_D7_AA_D7_90_D7_9E_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8__D7_9C_D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_98_D7_99_D7_94_D7",
+      "status": 200,
+      "title": "התאמת פילטר למערכת טיהור מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/OrderClosed",
+      "type": "page",
+      "slug": "OrderClosed",
+      "status": 200,
+      "title": "הזמנה נסגרה בהצלחה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%A7%D7%9C%D7%94_4_%D7%AA%D7%9E%D7%99_4_%D7%A4%D7%A8%D7%99%D7%9E%D7%95___%D7%A4%D7%9E%D7%9C%D7%99",
+      "type": "page",
+      "slug": "_D7_AA_D7_A7_D7_9C_D7_94_4__D7_AA_D7_9E_D7_99_4__D7_A4_D7_A8_D7_99_D7_9E_D7_95____D7_A4_D7_9E_D7_9C_D7_99",
+      "status": 200,
+      "title": "תקלה 4 תמי 4 פרימו / פמלי",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%A2%D7%9E%D7%99%D7%A2%D7%93",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_94__D7_A2_D7_9E_D7_99_D7_A2_D7_93",
+      "status": 200,
+      "title": "הוראות החלפת מחסנית עמיעד",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%90%D7%91%D7%A0%D7%99%D7%AA_%D7%91%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%9C%D7%91%D7%99%D7%AA",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8__D7_90_D7_91_D7_A0_D7_99_D7_AA__D7_91_D7_9B_D7_A0_D7_99_D7",
+      "status": 200,
+      "title": "החלפת פילטר אבנית בכניסה לבית",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/Boxit",
+      "type": "page",
+      "slug": "Boxit",
+      "status": 200,
+      "title": "בחירת נקודת איסוף Boxit",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/Boxit-Done",
+      "type": "page",
+      "slug": "Boxit-Done",
+      "status": 200,
+      "title": "נקודת איסוף נבחרה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/Boxit-Error",
+      "type": "page",
+      "slug": "Boxit-Error",
+      "status": 200,
+      "title": "Boxit-Error",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%91%D7%99%D7%AA_YHBK",
+      "type": "page",
+      "slug": "_D7_91_D7_99_D7_AA_YHBK",
+      "status": 200,
+      "title": "[COPY]ראשי",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A1%D7%A0%D7%9F_%D7%91%D7%91%D7%A8_%D7%9E%D7%99%D7%9D_%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%94_%D7%91%D7%A8_%D7%93%D7%92%D7%9D_ECP1000",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A1_D7_A0_D7_9F__D7_91_D7_91_D7_A8__D7_9E_D7_99_D7_9D__D7_90_D7_9C_D7_A7_D7_98_D7_A8_D",
+      "status": 200,
+      "title": "החלפת סנן בבר מים אלקטרה בר דגם ECP1000",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%A9%D7%90%D7%9C%D7%95%D7%AA_%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_A9_D7_90_D7_9C_D7_95_D7_AA__D7_A0_D7_A4_D7_95_D7_A6_D7_95_D7_AA",
+      "status": 200,
+      "title": "שאלות נפוצות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%94_%D7%AA%D7%9E%D7%994_%D7%A4%D7%9E%D7%9C%D7%99",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_94__D7_AA_D7_9E_D7_994__D7_A4_D7_9E_D7_9C_D7_99",
+      "status": 200,
+      "title": "החלפת פיה תמי4 פמלי",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%97%D7%99%D7%93%D7%95%D7%A9_%D7%AA%D7%9E%D7%994",
+      "type": "page",
+      "slug": "_D7_97_D7_99_D7_93_D7_95_D7_A9__D7_AA_D7_9E_D7_994",
+      "status": 200,
+      "title": "חידוש תמי4",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A4%D7%99%D7%9C%D7%98%D7%A8_Microfiler_M9",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D__D7_9C_D7_9E_D7",
+      "status": 200,
+      "title": "מדריך החלפת פילטרים למערכת מיקרופילטר Microfiler M9",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A8%D7%92%D7%A9_%D7%A7%D7%95%D7%A8_%D7%AA%D7%9E%D7%99_4_%D7%A4%D7%9E%D7%9C%D7%99",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A8_D7_92_D7_A9__D7_A7_D7_95_D7_A8__D7_AA_D7_9E_D",
+      "status": 200,
+      "title": "הוראות החלפת רגש קור תמי 4 - כל הדגמים - כולל וידאו",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A1%D7%98_%D7%A1%D7%A0%D7%A0%D7%99%D7%9D_%D7%A1%D7%A4%D7%99%D7%A8%D7%99%D7%98_%D7%98%D7%90%D7%A5",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A1_D7_98__D7_A1_D7_A0_D7_A0_D7_99_D7_9D__D7_A1_D7_A4_D7_99_D7_A8_D7_99_D7_98__D7_98_D",
+      "status": 200,
+      "title": "החלפת סט סננים ספיריט טאץ",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A4%D7%99%D7%9C%D7%98%D7%A8_Microfiler_U1",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D__D7_9C_D7_9E_D7",
+      "status": 200,
+      "title": "מדריך החלפת פילטרים למערכת מיקרופילטר Microfiler U1",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%A6%D7%94%D7%A8%D7%AA_%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_94_D7_A6_D7_94_D7_A8_D7_AA__D7_A0_D7_92_D7_99_D7_A9_D7_95_D7_AA",
+      "status": 200,
+      "title": "הצהרת נגישות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%9E%D7%92%D7%A9_%D7%9B%D7%95%D7%A1%D7%95%D7%AA_%D7%A4%D7%9E%D7%9C%D7%99",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_9E_D7_92_D7_A9__D7_9B_D7_95_D7_A1_D7_95_D7_AA__D7_A4_D7_9E_D7_9C_D7_99",
+      "status": 200,
+      "title": "החלפת מגש כוסות פמלי",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_Aquaphor_Crystal_A",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_94_Aquaphor_Crystal_A",
+      "status": 200,
+      "title": "הוראות התקנת מערכת Aquaphor Crystal A",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Aquaphor_Morion_RO-101S",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA_Aquaphor_Morion_RO-10",
+      "status": 200,
+      "title": "הוראות התקנת מערכת Aquaphor Morion RO-101S",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-312S",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__Aquaphor_RO-312S",
+      "status": 200,
+      "title": "הוראות התקנת מערכת  Aquaphor RO-312S",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%AA%D7%AA_%D7%9B%D7%99%D7%95%D7%A8%D7%99_%D7%90%D7%95_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94_-_%D7%99%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA_%D7%95%D7%97%D7%A1%D7%A8%D7%95%D7%A0%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_98_D7_99_D7_94_D7_95_D7_A8__D7_AA_D7_AA__D7_9B_D7_99_D7_95_D7_A8_D7_99__D7_90_D7_95__D7_90_D7_95_D7_A1_D7_9E_D7_95_D",
+      "status": 200,
+      "title": "טיהור תת כיורי או אוסמוזה הפוכה - יתרונות וחסרונות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/BitResent",
+      "type": "page",
+      "slug": "BitResent",
+      "status": 200,
+      "title": "קישור תשלום חדש בביט נשלח",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/BIT",
+      "type": "page",
+      "slug": "BIT",
+      "status": 200,
+      "title": "תשלום בביט",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/Payment",
+      "type": "page",
+      "slug": "Payment",
+      "status": 200,
+      "title": "סיום תשלום הזמנה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/CancelOrder",
+      "type": "page",
+      "slug": "CancelOrder",
+      "status": 200,
+      "title": "ביטול הזמנה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A8%D7%92%D7%A9_%D7%A7%D7%95%D7%A8_%D7%AA%D7%9E%D7%99_4_Edge",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A8_D7_92_D7_A9__D7_A7_D7_95_D7_A8__D7_AA_D7_9E_D",
+      "status": 200,
+      "title": "הוראות החלפת רגש קור תמי 4 Edge",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/Feedback",
+      "type": "page",
+      "slug": "Feedback",
+      "status": 200,
+      "title": "משוב על משלוח הזמנה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94Everpure_H-104",
+      "type": "page",
+      "slug": "_D7_AA_D7_97_D7_96_D7_95_D7_A7_D7_94Everpure_H-104",
+      "status": 200,
+      "title": "התקנה ותחזוקה מערכת סנן מים Everpure H-104 אוורפיור",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Noga_Water",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D__D7_9C_D7_9E_D7",
+      "status": 200,
+      "title": "מדריך החלפת פילטרים למערכת Noga Water",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/feedback2",
+      "type": "page",
+      "slug": "feedback2",
+      "status": 200,
+      "title": "המשוב התקבל",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_QUICK_7000",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_A4_D7_99_D7_9C_D7_98_D7_A8_D7_99_D7_9D__D7_9C_D7_9E_D7",
+      "status": 200,
+      "title": "מדריך החלפת פילטרים למערכת QUICK 7000",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/Orders",
+      "type": "page",
+      "slug": "Orders",
+      "status": 200,
+      "title": "מעקב הזמנה",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%A9%D7%95%D7%95%D7%94_%D7%91%D7%99%D7%9F_%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA_Aquaphor",
+      "type": "page",
+      "slug": "_D7_94_D7_A9_D7_95_D7_95_D7_94__D7_91_D7_99_D7_9F__D7_9E_D7_A2_D7_A8_D7_9B_D7_95_D7_AA_Aquaphor",
+      "status": 200,
+      "title": "השווה בין מערכות Aquaphor",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-70S",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__Aquaphor_RO-70S",
+      "status": 200,
+      "title": "הוראות התקנת מערכת  Aquaphor RO-70S",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_9E_D7_99_D7_A0_D7_99__D7_91_D7_A8__D7_9E_D7_99_D",
+      "status": 200,
+      "title": "הוראות התקנת מיני בר מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_99_D7_A0_D7_99_D7_95_D7_AA__D7_A4_D7_A8_D7_98_D7_99_D7_95_D7_AA",
+      "status": 200,
+      "title": "מדיניות פרטיות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%A7%D7%A0%D7%99%D7%99%D7%94_%D7%9E%D7%A7%D7%99%D7%A3__%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94_%D7%9C%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_A7_D7_A0_D7_99_D7_99_D7_94__D7_9E_D7_A7_D7_99_D7_A3___D7_9E_D7_A2_D7_A8_D7_9B_D7_95_D",
+      "status": 200,
+      "title": "מדריך קנייה מקיף: מערכות אוסמוזה הפוכה לטיהור מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%91%D7%93%D7%99%D7%A7%D7%95%D7%AA",
+      "type": "page",
+      "slug": "_D7_91_D7_93_D7_99_D7_A7_D7_95_D7_AA",
+      "status": 200,
+      "title": "בדיקות",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%91%D7%99%D7%AA_%D7%94%D7%97%D7%93%D7%A9__%D7%94%D7%93%D7%A8%D7%9A_%D7%A9%D7%9C%D7%9B%D7%9D_%D7%9C%D7%9E%D7%99%D7%9D_%D7%A0%D7%A7%D7%99%D7%99%D7%9D_%D7%95%D7%91%D7%A8%D7%99%D7%90%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_94_D7_91_D7_99_D7_AA__D7_94_D7_97_D7_93_D7_A9___D7_94_D7_93_D7_A8_D7_9A__D7_A9_D7_9C_",
+      "status": 200,
+      "title": "מדריך הבית החדש: הדרך שלכם למים נקיים ובריאים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%9C%D7%91%D7%97%D7%99%D7%A8%D7%AA_%D7%9E%D7%A4%D7%A6%D7%9C_%D7%9C%D7%97%D7%99%D7%91%D7%95%D7%A8_%D7%9E%D7%9B%D7%A9%D7%99%D7%A8_%D7%9E%D7%99%D7%9D__%D7%AA%D7%9E%D7%994__%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%95%D7%9B%D7%95",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_9C_D7_91_D7_97_D7_99_D7_A8_D7_AA__D7_9E_D7_A4_D7_A6_D7_9C__D7_9C_D7_97_D7_99_D7_91_D7",
+      "status": 200,
+      "title": "מדריך לבחירת מפצל לחיבור מכשיר מים (תמי4, מערכת טיהור וכו)",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%95%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94__%D7%91%D7%A8%D7%96_%D7%9E%D7%98%D7%91%D7%97_3_%D7%9E%D7%A6%D7%91%D7%99%D7%9D_Aquaphor",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_94__D7_95_D7_AA_D7_97_D7_96_D7_95_D7_A7_D7_94___D7_91_D",
+      "status": 200,
+      "title": "הוראות התקנה ותחזוקה: ברז מטבח 3 מצבים Aquaphor",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%A9%D7%90%D7%9C%D7%95%D7%9F_%D7%94%D7%AA%D7%90%D7%9E%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%98%D7%99%D7%94%D7%95%D7%A8_%D7%9E%D7%99%D7%9D",
+      "type": "page",
+      "slug": "_D7_A9_D7_90_D7_9C_D7_95_D7_9F__D7_94_D7_AA_D7_90_D7_9E_D7_AA__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__D7_98_D7_99_D7_94_D7_95_D7",
+      "status": 200,
+      "title": "שאלון התאמת מערכת טיהור מים",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%A4%D7%99%D7%94_%D7%AA%D7%9E%D7%994_%D7%A4%D7%A8%D7%99%D7%9E%D7%95",
+      "type": "page",
+      "slug": "_D7_94_D7_97_D7_9C_D7_A4_D7_94__D7_A4_D7_99_D7_94__D7_AA_D7_9E_D7_994__D7_A4_D7_A8_D7_99_D7_9E_D7_95",
+      "status": 200,
+      "title": "החלפה פיה תמי4 פרימו",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-70S_XN8P",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_AA__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA__Aquaphor_RO-70S_XN8P",
+      "status": 200,
+      "title": "תחזוקה והחלפת מסננים Aquaphor RO-70S",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_Aquaphor_OSMO_Pro",
+      "type": "page",
+      "slug": "_D7_9E_D7_93_D7_A8_D7_99_D7_9A__D7_94_D7_AA_D7_A7_D7_A0_D7_94_Aquaphor_OSMO_Pro",
+      "status": 200,
+      "title": "מדריך התקנה Aquaphor OSMO Pro",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94__%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%9E%D7%A1%D7%A0%D7%A0%D7%99_OSMO_Pro",
+      "type": "page",
+      "slug": "_D7_AA_D7_97_D7_96_D7_95_D7_A7_D7_94___D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_9E_D7_A1_D7_A0_D7_A0_D7_99_OSMO_Pro",
+      "status": 200,
+      "title": "תחזוקה: החלפת מסנני OSMO Pro",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94__%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%9E%D7%A1%D7%A0%D7%A0%D7%99_RO-312S_PRO",
+      "type": "page",
+      "slug": "_D7_AA_D7_97_D7_96_D7_95_D7_A7_D7_94___D7_94_D7_97_D7_9C_D7_A4_D7_AA__D7_9E_D7_A1_D7_A0_D7_A0_D7_99_RO-312S_PRO",
+      "status": 200,
+      "title": "תחזוקה: החלפת מסנני RO-312S PRO",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_M9_%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A4%D7%99%D7%9C%D7%98%D7%A8",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_94__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA_M9__D7_9E_D7_99_D7_A7",
+      "status": 200,
+      "title": "הוראות התקנה מערכת M9 מיקרופילטר",
+      "error": null
+    },
+    {
+      "url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_M9_%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A4%D7%99%D7%9C%D7%98%D7%A8_TUNP",
+      "type": "page",
+      "slug": "_D7_94_D7_95_D7_A8_D7_90_D7_95_D7_AA__D7_94_D7_AA_D7_A7_D7_A0_D7_94__D7_9E_D7_A2_D7_A8_D7_9B_D7_AA_M9__D7_9E_D7_99_D7_A7",
+      "status": 200,
+      "title": "הוראות התקנה מערכת Noga Water",
+      "error": null
+    }
+  ]
+}

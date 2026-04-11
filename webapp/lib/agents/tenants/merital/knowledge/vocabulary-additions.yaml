@@ -1,0 +1,288 @@
+# New vocabulary aliases mined from merital product descriptions (472 products)
+# These are HUMAN-FILTERED candidates — only true category/product-type phrases.
+# Noise phrases (instructional text like 'the new filter', 'the system has not been used')
+# were dropped. Each entry below was verified to appear verbatim in at least one
+# product description_text.
+#
+# Fields:
+#   phrase         – Hebrew phrase found in description
+#   canonical      – suggested canonical term (matches vocabulary.yaml conventions)
+#   category       – category tag (same vocabulary as existing aliases)
+#   frequency      – number of product descriptions containing this phrase
+#   source_sku     – one SKU where phrase appears
+#   source_snippet – context around the phrase in that product
+#   search_hint    – (optional) how the agent should use this alias
+
+new_aliases:
+  - phrase: "טיהור מים"
+    canonical: "מערכת טיהור מים"
+    category: "main_unit"
+    frequency: 57
+    source_sku: "meritop3uvusa"
+    source_snippet: "ידקים ועד 3 שנים אחריות מערכת טיהור מים תת כיורית מתקדמת בארבע שלבי סינון המספקת מים נקיים ובריאים"
+    search_hint: "generic Hebrew for 'water purification' — maps to main unit category"
+
+  - phrase: "סינון מים"
+    canonical: "מערכת סינון מים"
+    category: "water_purifier"
+    frequency: 49
+    source_sku: "meri3"
+    source_snippet: "מערכת טיהור וסינון מים המותקנת מתחת לכיור המטבח נהנה ממים צלולים, נקיים ובריאים בל"
+
+  - phrase: "סינון כלור"
+    canonical: "מסנן פחם פעיל"
+    category: "carbon_filter"
+    frequency: 42
+    source_sku: "37FR248"
+    source_snippet: "ם בקלות ובמהירות. פילטר חום – סינון כלור וטעמים ומניעת אבנית הפילטר החום מבוסס על פחם גרגירים דחוס מ"
+    search_hint: "chlorine filtration — route to carbon filter"
+
+  - phrase: "מערכת אוסמוזה הפוכה"
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "ro_system"
+    frequency: 34
+    source_sku: "VPJM42QNWJ"
+    source_snippet: "4 שלבים ללא קידוח בשיש רוצים מערכת אוסמוזה הפוכה שלא תחייב קידוח חור נוסף בשיש המטבח? חבילת Morion RO-101S ע"
+    search_hint: "alt phrasing for RO system — matches 34 product descriptions"
+
+  - phrase: "סט פילטרים"
+    canonical: "סט פילטרים תואם"
+    category: "replacement_cart"
+    frequency: 33
+    source_sku: "meritop3uvusa"
+    source_snippet: "סנן וחיבורים) בית מנורה ושנאי סט פילטרים מנורת UV ברז מים מידות המערכת גובה: 45 ס\"מ רוחב: 30 ס\"מ עומ"
+    search_hint: "annual replacement set — dominant phrasing"
+
+  - phrase: "טיהור תת כיורי"
+    canonical: "מערכת תת כיורית"
+    category: "undersink"
+    frequency: 32
+    source_sku: "meri4usa"
+    source_snippet: "י zap) שם: Karen​ מוצר: מערכת טיהור תת כיורית אמריקאית​ ציון: תיאור חווית הקנייה: שבוע שעבר קנינו מערכת"
+
+  - phrase: "קידוח בשיש"
+    canonical: "התקנה הדורשת קידוח"
+    category: "install_note"
+    frequency: 31
+    source_sku: "meritop3uvusa"
+    source_snippet: "חת לכיור, התקנת ברז הזנת מים, קידוח בשיש/משטח העבודה והתקנת ברז מזיגה על השיש. תחזוקה: את כל הפילטרי"
+    search_hint: "explicit install signal — needs counter drilling"
+
+  - phrase: "תת כיורית"
+    canonical: "מערכת תת כיורית"
+    category: "undersink"
+    frequency: 30
+    source_sku: "meritop3uvusa"
+    source_snippet: "3 שנים אחריות מערכת טיהור מים תת כיורית מתקדמת בארבע שלבי סינון המספקת מים נקיים ובריאים לשתייה ללא"
+
+  - phrase: "מסנן משקעים"
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    frequency: 26
+    source_sku: "N64EP30K3Q"
+    source_snippet: "ן התקנים הישראלי. תכולת הערכה מסנן משקעים – כחול (1 יחידה): שלב ראשון – סינון חול, חלודה ומוצקים. קיב"
+    search_hint: "canonical — already in vocabulary but not in key list"
+
+  - phrase: "מערכת טיהור תת כיורית"
+    canonical: "מערכת תת כיורית"
+    category: "undersink"
+    frequency: 24
+    source_sku: "meri4usa"
+    source_snippet: "מתת ע\"י zap) שם: Karen​ מוצר: מערכת טיהור תת כיורית אמריקאית​ ציון: תיאור חווית הקנייה: שבוע שעבר קנינו מערכת ט"
+    search_hint: "explicit under-sink systems — 26+ products"
+
+  - phrase: "מסנן קו"
+    canonical: "מסנן קו"
+    category: "inline_filter"
+    frequency: 24
+    source_sku: "meritop3uvusa"
+    source_snippet: "Omnipure OMB934​​ שלב שלישי - מסנן קו - מטפל בטעם וריח רע במים ומקטין את היווצרות האבנית במים. דג"
+    search_hint: "inline filter — common for ice-makers, fridges, mini bars"
+
+  - phrase: "מנורת UV"
+    canonical: "נורת UV"
+    category: "uv_lamp"
+    frequency: 24
+    source_sku: "meritop3uvusa"
+    source_snippet: "עם מסננים תוצרת ארה\"ב בשילוב מנורת UV לטיפול בחיידקים ועד 3 שנים אחריות מערכת טיהור מים תת כיורית"
+    search_hint: "alternate spelling נורת vs מנורת"
+
+  - phrase: "מערכת טיהור מים"
+    canonical: "מערכת טיהור מים"
+    category: "main_unit"
+    frequency: 23
+    source_sku: "meritop3uvusa"
+    source_snippet: "ול בחיידקים ועד 3 שנים אחריות מערכת טיהור מים תת כיורית מתקדמת בארבע שלבי סינון המספקת מים נקיים ובריאים"
+    search_hint: "full phrase used across all USA-made systems"
+
+  - phrase: "מסנן פוליפרופילן"
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    frequency: 22
+    source_sku: "3Z1671ZH7A"
+    source_snippet: "ן צורך בטכנאי. יתרונות הסינון מסנן פוליפרופילן: סינון משקעים, חול וחלקיקים – מונע סתימות ומאריך את חיי המס"
+    search_hint: "polypropylene sediment filter — common replacement part term"
+
+  - phrase: "סינון פחם"
+    canonical: "מסנן פחם פעיל"
+    category: "carbon_filter"
+    frequency: 21
+    source_sku: "N64EP30K3Q"
+    source_snippet: ", טעמי לוואי וריחות. שני שלבי סינון פחם מבטיחים ניקוי יסודי ומשפרים את טעם המים. יתרונות מרכזיים תק"
+
+  - phrase: "סינון ראשוני"
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    frequency: 20
+    source_sku: "TRF001"
+    source_snippet: "מסנן חלקיקים Noga TRF001 – סינון ראשוני גס למערכות טיהור מסנן Noga TRF001 מבצע סינון ראשוני גס של ח"
+    search_hint: "primary/first-stage filtration — sediment"
+
+  - phrase: "מיכל אגירה"
+    canonical: "מיכל אגירה RO"
+    category: "ro_part"
+    frequency: 20
+    source_sku: "VPJM42QNWJ"
+    source_snippet: "חשמל גם מלחץ נמוך של 2 בר, עם מיכל אגירה מובנה של 5 ליטר בטכנולוגיית Water-on-Water החוסכת מקום. מיו"
+
+  - phrase: "מערכת טיהור וסינון"
+    canonical: "מערכת טיהור מים"
+    category: "main_unit"
+    frequency: 19
+    source_sku: "meritop3uvusa"
+    source_snippet: "מערכת טיהור וסינון המותקנת מתחת לכיור המטבח עם מסננים תוצרת ארה\"ב בשילוב מנורת"
+    search_hint: "marketing variant on main purification systems"
+
+  - phrase: "מסנן כלור"
+    canonical: "מסנן פחם פעיל"
+    category: "carbon_filter"
+    frequency: 18
+    source_sku: "meri3usa"
+    source_snippet: "OMB934 - סנן פחם פעיל הסופג ומסנן כלור, חומרים אורגניים ומזהמים מהמים. סנן קו דגם Omnipure K2586 -"
+
+  - phrase: "מסנן חלקיקים"
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    frequency: 12
+    source_sku: "Aquaeffect"
+    source_snippet: "מסנן חלקיקים גס Aquaphor Gross 10\" (Aquaeffect) מסנן ה־Pre-Filter של Aqu"
+    search_hint: "particle/sediment filter alt spelling"
+
+  - phrase: "מונע הצטברות אבנית"
+    canonical: "מונע אבנית"
+    category: "scale"
+    frequency: 12
+    source_sku: "FS22100A"
+    source_snippet: "המוצר: סינון יעיל ב-5 שלבים: מונע הצטברות אבנית ומסלק חלקיקים, כלור וטעמי לוואי מהמים. תפעול פשוט: ראש מסנן"
+    search_hint: "anti-scale language variant — adds to existing scale aliases"
+
+  - phrase: "מערכת סינון מים"
+    canonical: "מערכת סינון מים"
+    category: "water_purifier"
+    frequency: 11
+    source_sku: "4BQNBY7BTT"
+    source_snippet: "הספק: 1500W טמפרטורה: 95-98°C מערכת סינון מים PUREAL ה-Pureal Hybrid Home PPF-1000 הוא מסנן מים תת-כיורי"
+    search_hint: "generic filter systems"
+
+  - phrase: "ממברנת אוסמוזה"
+    canonical: "ממברנת אוסמוזה"
+    category: "ro_part"
+    frequency: 10
+    source_sku: "VPJM42QNWJ"
+    source_snippet: "ות כבדות. שלב שלישי – RO-50S (ממברנת אוסמוזה הפוכה, 0.0001 מיקרון, 50 GPD): מסלקת 99.9% מחיידקים, וירוסי"
+
+  - phrase: "מסנן הפחם"
+    canonical: "מסנן פחם פעיל"
+    category: "carbon_filter"
+    frequency: 9
+    source_sku: "filter_3"
+    source_snippet: "ם. סנן פחם Noga Water CTO 10 -מסנן הפחם של בלוק מיועד להסרת כלור וטעמים וריחות לוואי מהמים. זהו מסנ"
+    search_hint: "common alt to פחם פעיל"
+
+  - phrase: "מסנן מקדים"
+    canonical: "מסנן משקעים"
+    category: "sediment_filter"
+    frequency: 8
+    source_sku: "PA6JL4TQDT"
+    source_snippet: "ם: מפרט המסננים 1 סינון מקדים מסנן מקדים לוכד את החלקיקים הגסים. 2 הפחתת קשיות פחמתית רכיבי המסנן מפ"
+    search_hint: "pre-filter — ask stage if unclear"
+
+  - phrase: "סט שנתי"
+    canonical: "סט שנתי תואם"
+    category: "replacement_cart"
+    frequency: 6
+    source_sku: "QULITC6H6P"
+    source_snippet: "סט שנתי – זוג מסנני FPB ומנורת UV לתמי4 כל מה שצריכים לשנה שלמה של"
+    search_hint: "yearly kit — distinguishing feature between replacement options"
+
+  - phrase: "פילטר פנימי"
+    canonical: "פילטר פנימי תואם"
+    category: "replacement_cart"
+    frequency: 6
+    source_sku: "37TM400"
+    source_snippet: "מסנן פילטר פנימי תואם תמי4 פילטר פנימי תואם לכל דגמי תמי4 (פרימו, פמילי, באב"
+    search_hint: "internal filter for Tami4 etc"
+
+  - phrase: "פחם דחוס"
+    canonical: "מסנן פחם בלוק"
+    category: "carbon_filter"
+    frequency: 4
+    source_sku: "BU672RRHTO"
+    source_snippet: "ורי תמי 4 נתוני מסנן פחם מסנן פחם דחוס עם הברגה. מרחיק לא פחות מ 50% כלור קבוצה 2 תדירות החלפה 6 ח"
+    search_hint: "carbon block vs GAC"
+
+  - phrase: "ברז חשמלי"
+    canonical: "ברז חשמלי להחלפה"
+    category: "accessory"
+    frequency: 4
+    source_sku: "E79HC5L8KO"
+    source_snippet: "מ\"מ - מתח הפעלה: 12VDC התקנת ברז חשמלי מבטיחה פעולה תקינה לאורך זמן. . מתאים לדגמים: פמילי פרימו ה"
+    search_hint: "electric faucet replacement — Tami4 parts"
+
+  - phrase: "ללא קידוח"
+    canonical: "התקנה ללא קידוח"
+    category: "install_note"
+    frequency: 4
+    source_sku: "VPJM42QNWJ"
+    source_snippet: "משולב – אוסמוזה הפוכה 4 שלבים ללא קידוח בשיש רוצים מערכת אוסמוזה הפוכה שלא תחייב קידוח חור נוסף בשי"
+    search_hint: "no-drill install — customer preference signal"
+
+  - phrase: "מונע אבנית"
+    canonical: "מונע אבנית"
+    category: "scale"
+    frequency: 3
+    source_sku: "37FR242A"
+    source_snippet: "ניים למים, משפר טעם, מאזן pH ומונע אבנית. מתאים למערכת טיהור מיקרופילטר M9 לשימוש ביתי ומסחרי, יעיל,"
+    search_hint: "already in vocab, kept for completeness"
+
+  - phrase: "פיקוד שבת"
+    canonical: "בר מים כשר לשבת"
+    category: "water_bar_shabbat"
+    frequency: 3
+    source_sku: "37kb601w"
+    source_snippet: "אופנתיים לבחירה אפשרות להוספת פיקוד שבת באישור מכון צומת (בתוספת תשלום) מפרט טכני חומר: 100% נירוסט"
+    search_hint: "Shabbat controller — confirms Shabbat-cert variant"
+
+  - phrase: "פחם גרגירים"
+    canonical: "מסנן פחם פעיל (גרגירי)"
+    category: "carbon_filter"
+    frequency: 2
+    source_sku: "37FR248"
+    source_snippet: "ן החלפה חום - Microfilter סנן פחם גרגירים חום משולב פוספט קריסטל להסרת כלור, טעמי לוואי וריחות, ומניע"
+    search_hint: "granular activated carbon — GAC"
+
+  - phrase: "מערכת תת כיורית"
+    canonical: "מערכת תת כיורית"
+    category: "undersink"
+    frequency: 2
+    source_sku: "4BQNBY7BTT"
+    source_snippet: "מערכת תת כיורית למים חמים וקרים - NOVEA Series מריטל מציגה בגאווה את סדרת N"
+
+  - phrase: "תרמיל סינון"
+    canonical: "מחסנית פילטר"
+    category: "replacement_cart"
+    frequency: 1
+    source_sku: "V2556KL3L4"
+    source_snippet: "ure ELF-XL תואם Everpure H104 תרמיל סינון אמריקאי איכותי. מעניק סינון מתקדם לכלור, מתכות כבדות, לכלוך"
+    search_hint: "'cartridge/capsule' alt — appears in Omnipure products"
+
