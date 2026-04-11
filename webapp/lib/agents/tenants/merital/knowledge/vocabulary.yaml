@@ -439,6 +439,71 @@ aliases:
     category: "troubleshooting"
     search_hint: "usually time to replace carbon."
 
+  # Taste improvement for NEW customers without existing system.
+  # Default is RO (ROP DOMO / Aquaphor Morion). Pitcher only if customer says no-install.
+  לשפר טעם מים:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "ro"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion"]
+    search_hint: "new customer wants tastier drinking water — RO is best. Avoid pitcher unless no-install signal."
+
+  מים טעימים יותר:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "ro"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion"]
+
+  מים לא טעימים:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "ro"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion"]
+
+  # No-drill / renter scenarios — prefer RO with combined faucet (ברז משולב)
+  # over pitchers. The combined-faucet RO is a premium option we were missing.
+  בלי קידוח:
+    canonical: "אוסמוזה הפוכה עם ברז משולב"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+    search_hint: "no-drill customer — point to RO with combined faucet (ברז משולב). Premium option, not just pitcher."
+
+  ללא קידוח בשיש:
+    canonical: "אוסמוזה הפוכה עם ברז משולב"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+
+  לא רוצה לקדוח:
+    canonical: "אוסמוזה הפוכה עם ברז משולב"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+
+  ברז משולב:
+    canonical: "ברז משולב ללא קידוח"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+    search_hint: "combined-faucet RO — no drilling needed, premium renter option."
+
+  # Whole-house scale — must route to Avnitron/Amiad family, NEVER DEMIKAL
+  # (DEMIKAL is espresso-machine sized, wrong for whole-house).
+  כל הבית אבנית:
+    canonical: "מערכת נגד אבנית בכניסה לבית"
+    category: "scale"
+    brands_to_surface: ["אבניתון פלוס", "Amiad Sapir", "Amiad"]
+    search_hint: "whole-house scale → avnitondual / sapir-alpha / ZGEKMEWD23. NEVER DEMIKAL (espresso-only)."
+
+  אבנית בכל הבית:
+    canonical: "מערכת נגד אבנית בכניסה לבית"
+    category: "scale"
+    brands_to_surface: ["אבניתון פלוס", "Amiad Sapir"]
+
+  מערכת לכניסה לבית:
+    canonical: "מערכת נגד אבנית בכניסה לבית"
+    category: "scale"
+    brands_to_surface: ["אבניתון פלוס", "Amiad Sapir"]
+
+  אבנית בצנרת:
+    canonical: "מערכת נגד אבנית בכניסה לבית"
+    category: "scale"
+    brands_to_surface: ["אבניתון פלוס", "Amiad Sapir"]
+
   ריח במים:
     canonical: "בעיית ריח"
     category: "troubleshooting"

@@ -83,7 +83,7 @@ const CATEGORY_SIGNALS: Array<{ patterns: RegExp[]; category: string }> = [
     category: 'pitcher',
   },
   {
-    patterns: [/נגד\s*אבנית/, /מניעת\s*אבנית/, /ריכוך\s*מים/, /מרכך\s*מים/],
+    patterns: [/נגד\s*אבנית/, /מניעת\s*אבנית/, /ריכוך\s*מים/, /מרכך\s*מים/, /מים\s*קשים/, /אבנית\s*ב(?:מקלחת|בית|צנרת|קומקום|דוד|בוילר)/],
     category: 'scale',
   },
   {
@@ -91,6 +91,15 @@ const CATEGORY_SIGNALS: Array<{ patterns: RegExp[]; category: string }> = [
     category: 'replacement_part',
   },
 ];
+
+// Additional override: when the customer explicitly asks for "systems" (מערכות),
+// force the search to return only main_unit products regardless of vocabulary mapping.
+// This fixes the bug where "איזה מערכות פילטר פחם יש לכם?" returned replacement filters.
+const SYSTEMS_KEYWORDS = /\b(מערכות|מערכת|מכשיר|systems?|סט\s*שלם)\b/;
+
+function isSystemsQuery(query: string): boolean {
+  return SYSTEMS_KEYWORDS.test(normalizeHebrew(query)) || SYSTEMS_KEYWORDS.test(query);
+}
 
 function inferCategoryFromSignals(query: string): string | null {
   const normalized = normalizeHebrew(query);
@@ -144,7 +153,16 @@ export function buildSearchProductsTool(
         category !== 'any'
           ? category
           : (vocabCategory ?? signalCategory ?? 'any');
-      const productType = CATEGORY_TO_PRODUCT_TYPE[effectiveCategory] ?? null;
+      let productType = CATEGORY_TO_PRODUCT_TYPE[effectiveCategory] ?? null;
+
+      // Layer 4: "systems" override — when customer explicitly says מערכות,
+      // force main_unit regardless of other signals. This fixes the case where
+      // "איזה מערכות פילטר פחם יש לכם?" returned replacement filters instead
+      // of actual carbon filter systems.
+      if (isSystemsQuery(query)) {
+        productType = 'main_unit';
+        console.log(`[search_products] systems-query override → force main_unit`);
+      }
 
       if (effectiveCategory !== category && effectiveCategory !== 'any') {
         console.log(

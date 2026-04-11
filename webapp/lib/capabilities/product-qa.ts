@@ -11,16 +11,23 @@ import type { RetrievedProduct, EscalationReason } from '../rag/types';
 const CAPABILITY_NAME = 'productQA';
 const DEFAULT_TENANT_ID = 'merital';
 
-// Hebrew phrases that mean "send me the link"
+// Hebrew phrases that mean "send me the link". Must be VERB-context — user
+// ASKING for a link, not just mentioning the word "link" in a sentence.
+// Previous version had /לינק/ which false-triggered on feedback like
+// "Why did you send a link with that message?" — that bug caused the bot to
+// force-inject cards on complaint turns.
 const EXPLICIT_LINK_REQUEST_PATTERNS = [
   /שלח\s*(?:לי)?\s*(?:את)?\s*ה?(?:קישור|לינק|כתובת)/,
   /תן\s*(?:לי)?\s*(?:את)?\s*ה?(?:קישור|לינק|כתובת)/,
-  /לינק/,
   /איפה\s*(?:ה)?(?:קישור|לינק)/,
-  /אפשר\s*(?:את)?\s*ה?(?:קישור|לינק)/,
+  /אפשר\s*(?:את)?\s*ה?(?:קישור|לינק)\s*$/,
   /תשלח.*?(?:קישור|לינק|כתובת)/,
-  /\blink\b/i,
-  /\burl\b/i,
+  /תראה\s*(?:לי)?\s*(?:את)?\s*ה?(?:קישור|לינק)/,
+  /^\s*לינק\s*\??\s*$/,           // "לינק?" alone
+  /^\s*קישור\s*\??\s*$/,          // "קישור?" alone
+  /רוצה\s+(?:את\s+)?ה?(?:קישור|לינק)/,
+  /\bsend\s+(?:me\s+)?(?:the\s+)?link\b/i,
+  /\bgive\s+(?:me\s+)?(?:the\s+)?link\b/i,
 ];
 
 function isExplicitLinkRequest(message: string): boolean {
