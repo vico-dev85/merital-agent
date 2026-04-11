@@ -85,6 +85,7 @@ export type SearchProductResult = {
   id: string;
   title_he: string;
   price_ils: number | null;
+  url: string;
   one_line_he: string;
   score: number;
 };

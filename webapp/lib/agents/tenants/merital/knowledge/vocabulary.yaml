@@ -5,6 +5,45 @@
 
 aliases:
 
+  # ===== NO INSTALLATION / RENTER (Round 3 manual test failure) =====
+  # Customer says "dira skura" / "lo rotze lehatkin" — they need portable solutions,
+  # NOT inline filters, fridge filters, or coffee machine filters.
+  # Correct products: BRITA/Aquaphor pitchers (already defined under PITCHER FILTERS below)
+  בלי התקנה:
+    canonical: "קנקן סינון מים"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor", "Dafi"]
+    search_hint: "no-install customer wants portable filter jug, not under-sink or inline"
+
+  ללא התקנה:
+    canonical: "קנקן סינון מים"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor"]
+    search_hint: "no-install → portable jug"
+
+  בדירה שכורה:
+    canonical: "קנקן סינון מים נייד"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor"]
+    search_hint: "renter needs portable, zero modification solution"
+
+  דירה שכורה:
+    canonical: "קנקן סינון מים נייד"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor"]
+    search_hint: "renter needs portable"
+
+  לא רוצה להתקין:
+    canonical: "קנקן סינון מים"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor"]
+    search_hint: "explicit no-install → pitcher / filter jug"
+
+  שכירות:
+    canonical: "קנקן סינון מים"
+    category: "pitcher"
+    brands_to_surface: ["BRITA", "Aquaphor"]
+
   # ===== SCALE / SOFTENING (CRITICAL — biggest test failure, journey 3) =====
   # Israeli customers say "ריכוך מים" but usually mean anti-scale, not true ion-exchange.
   ריכוך מים:

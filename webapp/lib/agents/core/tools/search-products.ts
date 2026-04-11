@@ -163,10 +163,10 @@ export function buildSearchProductsTool(
           if (!c) return null;
           const price = c.sell_price ?? c.retail_price;
           return {
-            // DO NOT return url — forces agent to use [[PRODUCT:sku]] tokens
             id: c.sku,
             title_he: c.title,
             price_ils: price ? Number(price) : null,
+            url: c.permalink_url ? `https://www.${config.domain}/p/${c.permalink_url}` : '',
             one_line_he: c.one_line_he ?? c.short_description ?? '',
             score: Number(score.toFixed(3)),
           };

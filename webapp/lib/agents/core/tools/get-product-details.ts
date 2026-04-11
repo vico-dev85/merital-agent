@@ -25,9 +25,14 @@ function formatTags(tags: Record<string, string[]> | null): string {
 export function buildGetProductDetailsTool(config: StoreConfig) {
   return tool({
     description: [
-      `Get full details for a single product by SKU. Use this AFTER search_products to dig into a specific match,`,
-      `especially when comparing two products already in the conversation (call this on each SKU instead of searching again).`,
-      `Returns: title, full description (capped), tags, category, price, URL.`,
+      `Get full details (price, description, specs, stock, URL) for a product by SKU.`,
+      `**CRITICAL — use this tool, NOT search_products, whenever:**`,
+      `(1) the user asks a follow-up about a product already shown in the current conversation,`,
+      `(2) the user asks for a price/spec of a product mentioned earlier,`,
+      `(3) the user asks to compare two products already in the conversation.`,
+      `Look at <current_context> in the system prompt for the SKUs of products you already showed.`,
+      `Use the user's word/acronym to match against those titles — e.g. user says "FPB" and you already showed "סט מסנן FPB ומנורה" → call get_product_details with THAT SKU.`,
+      `Do NOT call search_products for follow-ups on already-shown products — it wastes a search and often fails because the user's reference is a short fragment, not a searchable term.`,
     ].join(' '),
     inputSchema: DetailsParams,
     execute: async ({ sku }: DetailsArgs) => {
@@ -52,7 +57,6 @@ export function buildGetProductDetailsTool(config: StoreConfig) {
       return {
         ok: true,
         data: {
-          // DO NOT return url — forces agent to use [[PRODUCT:sku]] tokens instead of markdown links
           sku: data.sku,
           title_he: data.title,
           one_line_he: data.one_line_he ?? '',
@@ -64,6 +68,7 @@ export function buildGetProductDetailsTool(config: StoreConfig) {
           product_type: data.product_type ?? 'unknown',
           price_ils: price ? Number(price) : null,
           stock: data.stock ?? null,
+          url: data.permalink_url ? `https://www.${config.domain}/p/${data.permalink_url}` : '',
         },
       };
     },

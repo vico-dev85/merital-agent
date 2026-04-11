@@ -78,6 +78,23 @@ async function fetchProductsBySkus(skus: string[]): Promise<RetrievedProduct[]> 
   return skus.map((sku) => bySku.get(sku)).filter((p): p is RetrievedProduct => p !== undefined);
 }
 
+async function resolvePermalinksToSkus(permalinks: string[]): Promise<string[]> {
+  if (permalinks.length === 0) return [];
+  const unique = [...new Set(permalinks)];
+  const supabase = createServiceClient();
+  const { data, error } = await supabase
+    .from(TABLES.products)
+    .select('sku, permalink_url')
+    .in('permalink_url', unique)
+    .eq('is_active', true);
+  if (error || !data) {
+    console.warn('[productQA] resolvePermalinksToSkus error:', error);
+    return [];
+  }
+  const byPermalink = new Map(data.map((r) => [r.permalink_url, r.sku]));
+  return unique.map((p) => byPermalink.get(p)).filter((s): s is string => !!s);
+}
+
 export async function productQA(
   message: string,
   context: ConversationContext
@@ -96,10 +113,10 @@ export async function productQA(
       ? (context.active_context.linked_product_skus as string[])
       : [];
 
-    // Fetch active product title + price for system prompt context
+    // Fetch active product + all linked products with price for system prompt context
     let activeProductTitle: string | null = null;
     let activeProductPrice: number | null = null;
-    let linkedProductTitles: string[] = [];
+    const linkedProducts: Array<{ sku: string; title: string; price: number | null }> = [];
     if (storedActiveSku || storedLinkedSkus.length > 0) {
       const allNeeded = [...new Set([storedActiveSku, ...storedLinkedSkus].filter((s): s is string => !!s))];
       const fetched = await fetchProductsBySkus(allNeeded);
@@ -109,9 +126,16 @@ export async function productQA(
         activeProductTitle = active?.title ?? null;
         activeProductPrice = active?.sell_price ?? active?.retail_price ?? null;
       }
-      linkedProductTitles = storedLinkedSkus
-        .map((sku) => bySku.get(sku)?.title)
-        .filter((t): t is string => !!t);
+      for (const sku of storedLinkedSkus) {
+        const p = bySku.get(sku);
+        if (p) {
+          linkedProducts.push({
+            sku: p.sku,
+            title: p.title,
+            price: p.sell_price ?? p.retail_price ?? null,
+          });
+        }
+      }
     }
 
     const systemPrompt = buildSystemPrompt(config, {
@@ -119,7 +143,7 @@ export async function productQA(
       activeProductTitle,
       activeProductPrice,
       linkedProductSkus: storedLinkedSkus,
-      linkedProductTitles,
+      linkedProducts,
       queriesTriedThisTurn: [],
     });
 
@@ -133,10 +157,15 @@ export async function productQA(
     });
 
     // Parse link tokens from agent's natural text
-    const { cleanedText, skus: tokenSkus } = parseLinkTokens(result.text);
+    const { cleanedText, skus: tokenSkus, permalinks } = parseLinkTokens(result.text);
+
+    // Resolve any merital URLs (markdown or bare) to SKUs via DB lookup.
+    // This lets newer models write natural markdown links while still attaching cards.
+    const urlResolvedSkus = await resolvePermalinksToSkus(permalinks);
 
     // Guardrail 1: SKU validation — drop hallucinated SKUs via DB lookup
-    const validated = await fetchProductsBySkus(tokenSkus);
+    const allSkuCandidates = [...tokenSkus, ...urlResolvedSkus];
+    const validated = await fetchProductsBySkus(allSkuCandidates);
     const validSkus = validated.map((p) => p.sku);
     const droppedSkus = tokenSkus.filter((s) => !validSkus.includes(s));
     if (droppedSkus.length > 0) {
