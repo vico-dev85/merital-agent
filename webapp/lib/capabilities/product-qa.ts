@@ -96,14 +96,19 @@ export async function productQA(
       ? (context.active_context.linked_product_skus as string[])
       : [];
 
-    // Fetch active product title for system prompt context
+    // Fetch active product title + price for system prompt context
     let activeProductTitle: string | null = null;
+    let activeProductPrice: number | null = null;
     let linkedProductTitles: string[] = [];
     if (storedActiveSku || storedLinkedSkus.length > 0) {
       const allNeeded = [...new Set([storedActiveSku, ...storedLinkedSkus].filter((s): s is string => !!s))];
       const fetched = await fetchProductsBySkus(allNeeded);
       const bySku = new Map(fetched.map((p) => [p.sku, p]));
-      activeProductTitle = storedActiveSku ? bySku.get(storedActiveSku)?.title ?? null : null;
+      if (storedActiveSku) {
+        const active = bySku.get(storedActiveSku);
+        activeProductTitle = active?.title ?? null;
+        activeProductPrice = active?.sell_price ?? active?.retail_price ?? null;
+      }
       linkedProductTitles = storedLinkedSkus
         .map((sku) => bySku.get(sku)?.title)
         .filter((t): t is string => !!t);
@@ -112,6 +117,7 @@ export async function productQA(
     const systemPrompt = buildSystemPrompt(config, {
       activeProductSku: storedActiveSku,
       activeProductTitle,
+      activeProductPrice,
       linkedProductSkus: storedLinkedSkus,
       linkedProductTitles,
       queriesTriedThisTurn: [],

@@ -32,14 +32,18 @@ const CATEGORY_TO_PRODUCT_TYPE: Record<string, string | null> = {
 function rewriteQueryWithVocabulary(
   query: string,
   vocabAliases: Record<string, VocabularyAlias>
-): { rewritten: string; category?: string } {
+): { rewritten: string; category?: string; matched?: string } {
   const normalized = normalizeHebrew(query);
   for (const [phrase, alias] of Object.entries(vocabAliases)) {
     const normPhrase = normalizeHebrew(phrase);
     if (normalized.includes(normPhrase)) {
+      // REPLACE (not append). Adding the original query + English brand names
+      // pollutes the embedding and hurts recall. Pure canonical terms give the
+      // best vector similarity to the correct product titles.
       return {
-        rewritten: `${query} ${alias.canonical} ${alias.brandsToSurface.join(' ')}`.trim(),
+        rewritten: alias.canonical,
         category: alias.category,
+        matched: phrase,
       };
     }
   }
@@ -159,10 +163,10 @@ export function buildSearchProductsTool(
           if (!c) return null;
           const price = c.sell_price ?? c.retail_price;
           return {
+            // DO NOT return url — forces agent to use [[PRODUCT:sku]] tokens
             id: c.sku,
             title_he: c.title,
             price_ils: price ? Number(price) : null,
-            url: c.permalink_url ? `https://www.${config.domain}/p/${c.permalink_url}` : '',
             one_line_he: c.one_line_he ?? c.short_description ?? '',
             score: Number(score.toFixed(3)),
           };

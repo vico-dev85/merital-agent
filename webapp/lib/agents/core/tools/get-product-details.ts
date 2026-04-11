@@ -52,6 +52,7 @@ export function buildGetProductDetailsTool(config: StoreConfig) {
       return {
         ok: true,
         data: {
+          // DO NOT return url — forces agent to use [[PRODUCT:sku]] tokens instead of markdown links
           sku: data.sku,
           title_he: data.title,
           one_line_he: data.one_line_he ?? '',
@@ -63,7 +64,6 @@ export function buildGetProductDetailsTool(config: StoreConfig) {
           product_type: data.product_type ?? 'unknown',
           price_ils: price ? Number(price) : null,
           stock: data.stock ?? null,
-          url: data.permalink_url ? `https://www.${config.domain}/p/${data.permalink_url}` : '',
         },
       };
     },

@@ -21,10 +21,13 @@ type EscalateArgs = z.infer<typeof EscalateParams>;
 export function buildEscalateToHumanTool(config: StoreConfig) {
   return tool({
     description: [
-      `Escalate to ${config.owner.name} (the store owner) for situations the agent cannot handle:`,
-      `price negotiation / discount requests, order status questions, damaged goods, refunds, complaints,`,
-      `or any question you genuinely cannot answer after searching. This ends the conversation turn.`,
-      `Always provide a short Hebrew summary of what the user needs.`,
+      `CALL THIS TOOL to escalate to ${config.owner.name} (the store owner).`,
+      `IMPORTANT: Escalation happens ONLY when you call this tool. Writing text like "I'm passing this to Yaakov" without calling the tool does NOT escalate — it's just words.`,
+      `You MUST call this tool for: price negotiation / discount requests ("יש הנחה?"), order status ("איפה ההזמנה שלי?"),`,
+      `damaged goods ("קיבלתי X שבור"), refund/return requests, complaints, or any question you genuinely cannot answer after searching.`,
+      `After calling this tool, write a SHORT natural Hebrew message to the user ("רגע, אני מעביר את זה ליעקב" or similar).`,
+      `Parameters: reason (enum) + summary (one Hebrew sentence so the owner sees what the customer needs without reading full scrollback).`,
+      `Do NOT call this tool for: regular price questions ("כמה עולה?" — use prices from search_products/history), product info, or anything get_shop_facts can answer.`,
     ].join(' '),
     inputSchema: EscalateParams,
     execute: async ({ reason, summary }: EscalateArgs) => {
