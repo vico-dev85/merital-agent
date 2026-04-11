@@ -105,8 +105,16 @@ export async function saveConversationTurn(
       linked_product_skus: mergedLinked,
       last_retrieval_count: result.products.length,
     };
+  } else if (result.action === 'answer' && result.provisionalActiveProductSku) {
+    // Provisional: agent searched successfully but didn't emit a card.
+    // Update active_product_sku ONLY (not linked_product_skus) so follow-up
+    // turns can recall the product without treating it as "already shown".
+    updatedContext = {
+      ...updatedContext,
+      active_product_sku: result.provisionalActiveProductSku,
+    };
   }
-  // For answer-without-products, clarify, or escalate — leave active_context untouched.
+  // For answer-without-products-and-without-provisional, clarify, or escalate — leave active_context untouched.
 
   const now = new Date();
   const escalated_at_str =

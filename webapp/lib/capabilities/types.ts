@@ -8,6 +8,12 @@ export type CapabilityResult =
       action: 'answer';
       text: string;
       products: RetrievedProduct[];
+      // Provisional active product — set when the agent searched successfully but
+      // didn't emit an explicit link token (e.g., asked a narrowing question instead
+      // of committing). Used by state.ts to populate active_product_sku so that
+      // follow-up turns ("how much?") can still recall the product.
+      // Does NOT appear as a rendered card in the UI.
+      provisionalActiveProductSku?: string | null;
       capability: string;
       metadata?: Record<string, unknown>;
     }

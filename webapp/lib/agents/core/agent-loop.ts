@@ -64,6 +64,7 @@ export async function runAgent(params: {
 
   const steps = extractSteps(result);
   const escalationInfo = findEscalation(result);
+  const topSearchResultSku = findTopSearchResult(result);
   const trace: AgentTrace = {
     steps,
     totalTokens: result.usage?.totalTokens ?? 0,
@@ -97,7 +98,27 @@ export async function runAgent(params: {
     escalated: !!escalationInfo,
     escalationReason: escalationInfo?.reason,
     escalationSummary: escalationInfo?.summary,
+    topSearchResultSku,
   };
+}
+
+function findTopSearchResult(
+  result: Awaited<ReturnType<typeof generateText>>
+): string | null {
+  // Find the latest successful search_products call with a top result.
+  // Used to set "provisional active product" even if the agent didn't emit a link token.
+  for (const step of (result.steps ?? []).slice().reverse()) {
+    const toolCalls = (step as { toolCalls?: Array<{ toolName?: string }> }).toolCalls ?? [];
+    const toolResults = (step as { toolResults?: Array<{ result?: unknown }> }).toolResults ?? [];
+    for (let i = 0; i < toolCalls.length; i++) {
+      if (toolCalls[i].toolName !== 'search_products') continue;
+      const res = toolResults[i]?.result as { status?: string; results?: Array<{ id: string; score?: number }> } | undefined;
+      if (res?.status !== 'ok' || !res.results || res.results.length === 0) continue;
+      // Return the highest-scored result (results are already sorted by rerank score)
+      return res.results[0].id;
+    }
+  }
+  return null;
 }
 
 function extractSteps(result: Awaited<ReturnType<typeof generateText>>): AgentStep[] {

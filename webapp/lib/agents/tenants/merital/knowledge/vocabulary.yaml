@@ -44,6 +44,44 @@ aliases:
     category: "pitcher"
     brands_to_surface: ["BRITA", "Aquaphor"]
 
+  # ===== SMELL / ODOR (bad smell in water — sulfur, rotten eggs, chlorine) =====
+  # Bad smell → RO system is the reliable fix (deep filtration).
+  # Activated carbon filters help with chlorine smell specifically.
+  # Generic fridge filters like ICE33ST are NOT the right answer for sulfur.
+  ריח ביצים:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "main_unit"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion", "Aquaphor"]
+    search_hint: "sulfur/rotten egg smell → needs deep filtration RO, not generic carbon filter"
+
+  ריח גופרית:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "main_unit"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion"]
+    search_hint: "sulfur smell = dissolved H2S, only RO or specialized sulfur filter removes it"
+
+  ריח רע במים:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "main_unit"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion"]
+    search_hint: "bad smell general — RO is most reliable. Ask if sulfur (eggs) or chlorine/metallic"
+
+  מים מסריחים:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "main_unit"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion"]
+
+  ריח כלור:
+    canonical: "מסנן פחם פעיל"
+    category: "replacement_part"
+    brands_to_surface: ["Aquaphor", "Noga Water"]
+    search_hint: "chlorine smell → activated carbon filter (any inline carbon will work)"
+
+  מים עם ריח:
+    canonical: "מערכת אוסמוזה הפוכה"
+    category: "main_unit"
+    brands_to_surface: ["ROP DOMO", "Aquaphor Morion"]
+
   # ===== SCALE / SOFTENING (CRITICAL — biggest test failure, journey 3) =====
   # Israeli customers say "ריכוך מים" but usually mean anti-scale, not true ion-exchange.
   ריכוך מים:

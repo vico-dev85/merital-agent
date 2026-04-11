@@ -146,6 +146,7 @@ export type RunAgentResult = {
   escalated: boolean;
   escalationReason?: string;
   escalationSummary?: string;
+  topSearchResultSku?: string | null;
 };
 
 export type CapabilityResult = {

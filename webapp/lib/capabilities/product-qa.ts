@@ -178,19 +178,42 @@ export async function productQA(
       (p, i) => validated.findIndex((x) => x.sku === p.sku) === i
     );
 
-    // Guardrail 3: explicit link request failsafe
+    // Guardrail 3: strip already-linked products UNLESS user explicitly asked for a link.
+    // Prevents the "bot re-links the same product every turn it gets mentioned" bug.
+    // The agent's text still names the product naturally — we just don't re-render the card.
+    const userAskedForLink = isExplicitLinkRequest(message);
+    const strippedAlreadyLinked: string[] = [];
+    if (!userAskedForLink && storedLinkedSkus.length > 0) {
+      const beforeCount = finalProducts.length;
+      finalProducts = finalProducts.filter((p) => {
+        if (storedLinkedSkus.includes(p.sku)) {
+          strippedAlreadyLinked.push(p.sku);
+          return false;
+        }
+        return true;
+      });
+      const afterCount = finalProducts.length;
+      if (beforeCount !== afterCount) {
+        console.log(
+          `[productQA] stripped ${beforeCount - afterCount} already-linked products:`,
+          strippedAlreadyLinked
+        );
+      }
+    }
+
+    // Guardrail 4: explicit link request failsafe
     // If user explicitly asked for a link AND active product exists AND agent
     // didn't emit a token for it, force-inject the active product card.
     let forceInjected = false;
+    const finalSkus = finalProducts.map((p) => p.sku);
     if (
-      isExplicitLinkRequest(message) &&
+      userAskedForLink &&
       storedActiveSku &&
-      !uniqueSkus.includes(storedActiveSku)
+      !finalSkus.includes(storedActiveSku)
     ) {
       const active = await fetchProductsBySkus([storedActiveSku]);
       if (active.length > 0) {
         finalProducts = [active[0], ...finalProducts];
-        uniqueSkus.unshift(storedActiveSku);
         forceInjected = true;
         console.log('[productQA] force-injected link for active product on explicit request');
       }
@@ -204,6 +227,7 @@ export async function productQA(
       agent_trace: result.trace,
       invalid_skus_dropped: droppedSkus,
       force_link_injected: forceInjected,
+      stripped_already_linked: strippedAlreadyLinked,
       total_ms: totalMs,
     };
 
@@ -217,12 +241,26 @@ export async function productQA(
       };
     }
 
+    // Provisional active product: if the agent searched successfully but didn't
+    // emit a link token (e.g., asked a narrowing question), we still want to
+    // remember the top search result so follow-up turns ("how much?") can recall it.
+    // Only set this when finalProducts is empty — otherwise the first product
+    // in finalProducts will become active_product_sku via state.ts.
+    const provisionalActiveProductSku =
+      finalProducts.length === 0 && result.topSearchResultSku
+        ? result.topSearchResultSku
+        : null;
+
     return {
       action: 'answer',
       text: cleanedText,
       products: finalProducts,
+      provisionalActiveProductSku,
       capability: CAPABILITY_NAME,
-      metadata,
+      metadata: {
+        ...metadata,
+        provisional_active_product: provisionalActiveProductSku,
+      },
     };
   } catch (err) {
     console.error('[productQA] error:', err);
