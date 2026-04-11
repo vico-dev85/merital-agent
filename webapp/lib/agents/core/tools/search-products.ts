@@ -21,11 +21,23 @@ type SearchArgs = z.infer<typeof SearchParams>;
 const CATEGORY_TO_PRODUCT_TYPE: Record<string, string | null> = {
   ro: 'main_unit',
   bar: 'main_unit',
+  water_bar: 'main_unit',         // vocab uses this
+  water_bar_floor: 'main_unit',   // vocab uses this
   scale: 'main_unit',
+  pitcher: 'accessory',           // filter pitchers like Aquaphor Provence / Brita
   main_unit: 'main_unit',
   replacement_part: 'replacement_part',
   accessory: 'accessory',
   filter: 'replacement_part',
+  install_note: null,
+  softener_ion_exchange: 'main_unit',
+  ro_part: 'replacement_part',
+  sediment_filter: 'replacement_part',
+  uv_lamp: 'replacement_part',
+  water_bar_shabbat: 'main_unit',
+  inline_filter: 'replacement_part',
+  troubleshooting: null,
+  troubleshooting_tami4: null,
   any: null,
 };
 
@@ -48,6 +60,46 @@ function rewriteQueryWithVocabulary(
     }
   }
   return { rewritten: query };
+}
+
+// Hard-coded category signals: when the query contains any of these phrases,
+// force the corresponding category filter. Runs as a safety net AFTER vocabulary
+// rewrite — catches queries that don't match an alias but clearly indicate a
+// category (e.g., "מיניбар" without space, English "mini bar", etc.).
+// This is critical because Cohere Rerank has a bias toward AQUAPHOR Provence
+// (a portable pitcher) on generic queries, which gave wrong products repeatedly
+// until we force category filters.
+const CATEGORY_SIGNALS: Array<{ patterns: RegExp[]; category: string }> = [
+  {
+    patterns: [/מיני\s*בר/, /מיניבר/, /miniбar/i, /\bmini\s*bar\b/i, /בר\s*מים/, /מכשיר\s*מים\s*חמים/],
+    category: 'water_bar',
+  },
+  {
+    patterns: [/אוסמוזה/, /osmoz/i, /\bro\b/i, /ממברנ/, /reverse\s*osmosis/i],
+    category: 'ro',
+  },
+  {
+    patterns: [/קנקן/, /בריטה/, /\bbrita\b/i, /provence/i, /pitcher/i],
+    category: 'pitcher',
+  },
+  {
+    patterns: [/נגד\s*אבנית/, /מניעת\s*אבנית/, /ריכוך\s*מים/, /מרכך\s*מים/],
+    category: 'scale',
+  },
+  {
+    patterns: [/סט\s*שנתי/, /פילטר\s*להחלפה/, /מסנן\s*להחלפה/, /סט\s*פילטרים/, /החלפת\s*פילטרים/],
+    category: 'replacement_part',
+  },
+];
+
+function inferCategoryFromSignals(query: string): string | null {
+  const normalized = normalizeHebrew(query);
+  for (const { patterns, category } of CATEGORY_SIGNALS) {
+    if (patterns.some((p) => p.test(normalized) || p.test(query))) {
+      return category;
+    }
+  }
+  return null;
 }
 
 function cosineSimilarity(a: number[], b: number[]): number {
@@ -79,13 +131,28 @@ export function buildSearchProductsTool(
     execute: async (args: SearchArgs): Promise<SearchProductsToolReturn> => {
       const { query, category, limit } = args;
 
-      const { rewritten, category: inferredCategory } = rewriteQueryWithVocabulary(
+      const { rewritten, category: vocabCategory } = rewriteQueryWithVocabulary(
         query,
         config.knowledgeBase.vocabulary.aliases
       );
 
-      const effectiveCategory = category !== 'any' ? category : (inferredCategory ?? 'any');
+      // Layer 1: agent's explicit category wins (if not 'any')
+      // Layer 2: vocabulary alias category (from rewriteQueryWithVocabulary)
+      // Layer 3: hard-coded signal patterns (safety net for missing aliases)
+      const signalCategory = inferCategoryFromSignals(query);
+      const effectiveCategory =
+        category !== 'any'
+          ? category
+          : (vocabCategory ?? signalCategory ?? 'any');
       const productType = CATEGORY_TO_PRODUCT_TYPE[effectiveCategory] ?? null;
+
+      if (effectiveCategory !== category && effectiveCategory !== 'any') {
+        console.log(
+          `[search_products] auto-category: "${query}" → ${effectiveCategory} (${
+            vocabCategory ? 'vocab' : 'signal'
+          })`
+        );
+      }
 
       const queryEmbedding = await embedSingleQuery(rewritten);
 
