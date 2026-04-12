@@ -21,28 +21,18 @@ aliases:
     brands_to_surface: ["BRITA", "Aquaphor"]
     search_hint: "no-install → portable jug"
 
-  בדירה שכורה:
-    canonical: "קנקן סינון מים נייד"
-    category: "pitcher"
-    brands_to_surface: ["BRITA", "Aquaphor"]
-    search_hint: "renter needs portable, zero modification solution"
-
-  דירה שכורה:
-    canonical: "קנקן סינון מים נייד"
-    category: "pitcher"
-    brands_to_surface: ["BRITA", "Aquaphor"]
-    search_hint: "renter needs portable"
+  # REMOVED (Pass A.2): "בדירה שכורה", "דירה שכורה", "שכירות" → pitcher.
+  # These over-eager aliases blocked the correct routing for queries like
+  # "דירה שכורה ולא יכול לקדוח בשיש" — they matched pitcher before the
+  # more specific no-drill signals could route to combined-faucet RO.
+  # Let CATEGORY_SIGNALS regex handle renter+no-drill cases. Pure "דירה שכורה"
+  # with no install-signal is genuinely ambiguous — fall back to search.
 
   לא רוצה להתקין:
     canonical: "קנקן סינון מים"
     category: "pitcher"
     brands_to_surface: ["BRITA", "Aquaphor"]
-    search_hint: "explicit no-install → pitcher / filter jug"
-
-  שכירות:
-    canonical: "קנקן סינון מים"
-    category: "pitcher"
-    brands_to_surface: ["BRITA", "Aquaphor"]
+    search_hint: "explicit no-install → pitcher / filter jug. Kept because this is unambiguous."
 
   # ===== SMELL / ODOR (bad smell in water — sulfur, rotten eggs, chlorine) =====
   # Bad smell → RO system is the reliable fix (deep filtration).
@@ -471,6 +461,29 @@ aliases:
     brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
 
   לא רוצה לקדוח:
+    canonical: "אוסמוזה הפוכה עם ברז משולב"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+
+  # Hebrew morphology variants — "לקדוח" (infinitive verb) does NOT token-match
+  # "קידוח" (noun). Adding multiple forms because token-matcher is exact-token.
+  לא יכול לקדוח:
+    canonical: "אוסמוזה הפוכה עם ברז משולב"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+
+  אסור לקדוח:
+    canonical: "אוסמוזה הפוכה עם ברז משולב"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+
+  לקדוח בשיש:
+    canonical: "אוסמוזה הפוכה עם ברז משולב"
+    category: "ro"
+    brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]
+    search_hint: "any drilling-in-marble context routes to combined-faucet RO"
+
+  בלי לקדוח:
     canonical: "אוסמוזה הפוכה עם ברז משולב"
     category: "ro"
     brands_to_surface: ["Aquaphor Morion RO-101S", "Aquaphor RO-312S"]

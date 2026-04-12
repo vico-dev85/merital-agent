@@ -34,6 +34,42 @@ function isExplicitLinkRequest(message: string): boolean {
   return EXPLICIT_LINK_REQUEST_PATTERNS.some((p) => p.test(message));
 }
 
+// Pass A.2 Fix 3: detect complaint signals in user message. When active, inject
+// a strong instruction into the system prompt telling the agent NOT to re-search
+// and instead re-explain the previous recommendation. Prevents the "panic spiral"
+// where a complaint triggers random re-searches that make things worse.
+const COMPLAINT_PATTERNS = [
+  /זה\s*לא\s*(?:מה|נכון|מתאים|טוב)/,
+  /לא\s*ביקשתי/,
+  /שגוי/,
+  /טעות/,
+  /למה\s*(?:נתת|שלחת|אמרת|זה)/,
+  /לא\s*אהבתי/,
+  /לא\s*מה\s*ש/,
+  /שוב\s*אותו\s*דבר/,
+  /שוב\s*לא/,
+  /פעם\s*אחרי\s*פעם/,
+  /חוזר\s*על\s*אותה/,
+  /אתה\s*טועה/,
+  /לא\s*זה\s*מה\s*ש/,
+  /\bwrong\b/i,
+  /not\s*what\s*i/i,
+];
+
+function detectComplaint(message: string): boolean {
+  return COMPLAINT_PATTERNS.some((p) => p.test(message));
+}
+
+// Pass A.2 Fix 4: post-processing for common Hebrew word-order bugs.
+// gpt-4o-mini repeatedly writes "איסוף נקודת" (wrong) instead of "נקודת איסוף"
+// (correct) even when the prompt forbids it. Fix it deterministically in output.
+function fixHebrewWordOrder(text: string): string {
+  return text
+    .replace(/איסוף\s*נקודת/g, 'נקודת איסוף')
+    .replace(/נקודת\s*איסוף\s*UPS/g, 'נקודת איסוף UPS')
+    .replace(/משלוחים\s*חינם\s*מעל/g, 'משלוח חינם בהזמנות מעל');
+}
+
 function mapEscalationReason(reason: string): EscalationReason {
   switch (reason) {
     case 'order_status': return 'order_status';
@@ -128,10 +164,13 @@ export async function productQA(
       const allNeeded = [...new Set([storedActiveSku, ...storedLinkedSkus].filter((s): s is string => !!s))];
       const fetched = await fetchProductsBySkus(allNeeded);
       const bySku = new Map(fetched.map((p) => [p.sku, p]));
+      // Use || instead of ?? — sell_price=0 (which 0?? returns as 0) should
+      // fall back to retail_price. Hundreds of DB rows have sell_price=0 and
+      // the real price is in retail_price. Previous code hid all those prices.
       if (storedActiveSku) {
         const active = bySku.get(storedActiveSku);
         activeProductTitle = active?.title ?? null;
-        activeProductPrice = active?.sell_price ?? active?.retail_price ?? null;
+        activeProductPrice = (active?.sell_price || active?.retail_price) ?? null;
       }
       for (const sku of storedLinkedSkus) {
         const p = bySku.get(sku);
@@ -139,13 +178,13 @@ export async function productQA(
           linkedProducts.push({
             sku: p.sku,
             title: p.title,
-            price: p.sell_price ?? p.retail_price ?? null,
+            price: (p.sell_price || p.retail_price) ?? null,
           });
         }
       }
     }
 
-    const systemPrompt = buildSystemPrompt(config, {
+    let systemPrompt = buildSystemPrompt(config, {
       activeProductSku: storedActiveSku,
       activeProductTitle,
       activeProductPrice,
@@ -153,6 +192,31 @@ export async function productQA(
       linkedProducts,
       queriesTriedThisTurn: [],
     });
+
+    // Pass A.2 Fix 3: Dynamic panic-on-complaint injection. If the user's
+    // current message contains complaint signals AND there was a previous
+    // recommendation, append a high-priority instruction telling the agent
+    // NOT to re-search. This prevents the "apology cascade" where the bot
+    // re-searches and returns progressively worse results with each complaint.
+    const userComplaining = detectComplaint(message);
+    if (userComplaining && storedLinkedSkus.length > 0) {
+      systemPrompt += `
+
+---
+
+**🚨 PANIC OVERRIDE — USER JUST COMPLAINED ABOUT YOUR PREVIOUS RECOMMENDATION 🚨**
+
+הלקוח הביע אי-שביעות רצון מההמלצה הקודמת שלך. **אסור לך לקרוא ל-search_products בתור הזה.** חיפוש חוזר ייצור תוצאות אקראיות שיעשו את המצב גרוע יותר.
+
+במקום זאת:
+1. תסתכל על המוצרים שכבר הצגת בשיחה (מופיעים ב-current_context)
+2. תשאל שאלה אחת קצרה וממוקדת כדי להבין מה הלקוח חושב שגוי: "מה בדיוק לא מתאים? המחיר, הסוג, התקנה, או משהו אחר?"
+3. אם הלקוח כבר הבהיר מה הבעיה — תסביר מחדש את ההמלצה הקודמת באופן אחר, או תציע אלטרנטיבה ספציפית אחת שמתייחסת לבעיה.
+4. **אסור לחזור על אותם מוצרים, אסור לצפצף "נראה שאין לי כרגע X במלאי", ואסור לחפש מוצר חדש על דעת עצמך**.
+
+זו טעות ראינו במבחנים — הבוט עבר מ"יש האולימפי" ל"אין מיני ברים במלאי" תוך 3 תורים. זה אסור לקרות.`;
+      console.log('[productQA] complaint detected — injecting panic-override');
+    }
 
     const result = await runAgent({
       message,
@@ -163,8 +227,12 @@ export async function productQA(
       systemPrompt,
     });
 
-    // Parse link tokens from agent's natural text
-    const { cleanedText, skus: tokenSkus, permalinks } = parseLinkTokens(result.text);
+    // Parse link tokens from agent's natural text.
+    // Pass A.2 Fix 4: apply Hebrew word-order corrections BEFORE parsing, so
+    // common grammar bugs ("איסוף נקודת" → "נקודת איסוף") are fixed in the
+    // customer-visible text without relying on the model to self-correct.
+    const correctedText = fixHebrewWordOrder(result.text);
+    const { cleanedText, skus: tokenSkus, permalinks } = parseLinkTokens(correctedText);
 
     // Resolve any merital URLs (markdown or bare) to SKUs via DB lookup.
     // This lets newer models write natural markdown links while still attaching cards.

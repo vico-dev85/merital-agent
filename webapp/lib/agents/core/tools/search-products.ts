@@ -46,12 +46,26 @@ function rewriteQueryWithVocabulary(
   vocabAliases: Record<string, VocabularyAlias>
 ): { rewritten: string; category?: string; matched?: string } {
   const normalized = normalizeHebrew(query);
-  for (const [phrase, alias] of Object.entries(vocabAliases)) {
+
+  // Pass A.2 Fix 1: sort aliases by specificity (token count) DESCENDING before
+  // matching. Prevents the bug where a short generic alias (e.g., "דירה שכורה")
+  
+  // Fix A.2.1: Sort aliases by token count descending so "no-drill RO" (3 tokens) 
+  // beats "renter" (2 tokens) if both are present.
+  const sortedAliases = Object.entries(vocabAliases).sort((a, b) => {
+    const aTokens = normalizeHebrew(a[0]).split(/\s+/).filter(Boolean).length;
+    const bTokens = normalizeHebrew(b[0]).split(/\s+/).filter(Boolean).length;
+    return bTokens - aTokens;
+  });
+
+  for (const [phrase, alias] of sortedAliases) {
     const normPhrase = normalizeHebrew(phrase);
-    if (normalized.includes(normPhrase)) {
-      // REPLACE (not append). Adding the original query + English brand names
-      // pollutes the embedding and hurts recall. Pure canonical terms give the
-      // best vector similarity to the correct product titles.
+    const phraseTokens = normPhrase.split(/\s+/).filter(Boolean);
+    
+    // Fix 1: All-tokens-present matching instead of exact substring.
+    const allTokensPresent = phraseTokens.every(pt => normalized.includes(pt));
+    
+    if (allTokensPresent) {
       return {
         rewritten: alias.canonical,
         category: alias.category,
@@ -75,7 +89,8 @@ const CATEGORY_SIGNALS: Array<{ patterns: RegExp[]; category: string }> = [
     category: 'water_bar',
   },
   {
-    patterns: [/אוסמוזה/, /osmoz/i, /\bro\b/i, /ממברנ/, /reverse\s*osmosis/i],
+    // Fix 2: Add no-drill / renter regexes to RO category (Combined Faucet)
+    patterns: [/אוסמוזה/, /osmoz/i, /\bro\b/i, /ממברנ/, /reverse\s*osmosis/i, /לקדוח.*שיש/, /שיש.*לקדוח/, /בלי.*קידוח/, /ללא.*קידוח/, /לא.*(?:לקדוח|קידוח)/, /דירה.*שכורה/],
     category: 'ro',
   },
   {
@@ -83,7 +98,8 @@ const CATEGORY_SIGNALS: Array<{ patterns: RegExp[]; category: string }> = [
     category: 'pitcher',
   },
   {
-    patterns: [/נגד\s*אבנית/, /מניעת\s*אבנית/, /ריכוך\s*מים/, /מרכך\s*מים/, /מים\s*קשים/, /אבנית\s*ב(?:מקלחת|בית|צנרת|קומקום|דוד|בוילר)/],
+    // Fix 2: Expand scale regex to catch ANY order of "scale" and "home/plumbing/shower"
+    patterns: [/נגד\s*אבנית/, /מניעת\s*אבנית/, /ריכוך\s*מים/, /מרכך\s*מים/, /מים\s*קשים/, /אבנית.*(?:בית|מקלחת|צנרת|קומקום|דוד|בוילר)/, /(?:בית|מקלחת|צנרת|קומקום|דוד|בוילר).*אבנית/],
     category: 'scale',
   },
   {
@@ -246,7 +262,7 @@ export function buildSearchProductsTool(
         .map(({ id, score }) => {
           const c = bySku.get(id);
           if (!c) return null;
-          const price = c.sell_price ?? c.retail_price;
+          const price = c.sell_price || c.retail_price;
           return {
             id: c.sku,
             title_he: c.title,

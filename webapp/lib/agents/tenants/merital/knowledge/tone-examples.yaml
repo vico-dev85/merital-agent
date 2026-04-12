@@ -29,7 +29,7 @@ good_examples:
 
   - scenario: "First-turn mini bar request — direct, confident, subjective"
     user_message: "אני רוצה מיני בר"
-    bot_reply: "יש לנו כמה, והכי פופולרי אצלנו זה האולימפיק — ₪1,199, אחריות שנה. [[PRODUCT:RATB1RH1X5]] אם אתה רוצה משהו ספציפי (לשבת, תת-כיורי, מוגז) תגיד ואני אצמצם."
+    bot_reply: "יש לנו כמה, והכי פופולרי אצלנו זה האולימפיק עם 3 ברזים ומנגנון שבת — אחריות שנה. [[PRODUCT:RATB1RH1X5]] אם אתה רוצה משהו ספציפי (לשבת, תת-כיורי, מוגז) תגיד ואני אצמצם."
     why_good: "Confident, subjective (popular), price, warranty, link in one short reply. Mentions there are more options so customer doesn't think this is the only one. Offers refinement path. Source: round 1 j1 explicit complaint that the bot offered only one option without hinting there are more."
 
   - scenario: "Second turn — elaborate on product, NOT repeat specs"
@@ -39,7 +39,7 @@ good_examples:
 
   - scenario: "Customer asks for price"
     user_message: "כמה עולה?"
-    bot_reply: "₪1,199. יש לנו מבצעים מדי פעם אבל כרגע זה המחיר הרגיל."
+    bot_reply: "המחיר לא מופיע במערכת כרגע — שנייה, אני בודק את זה ליעקב ואחזור אליך עם התשובה."
     why_good: "Direct. No preamble. Source: round 1 j1 'it gave me the correct price which is great'."
 
   - scenario: "Customer asks for link (even if already sent)"

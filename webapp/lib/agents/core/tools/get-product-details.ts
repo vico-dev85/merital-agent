@@ -53,7 +53,8 @@ export function buildGetProductDetailsTool(config: StoreConfig) {
         return { ok: false, error: 'not_found', hint: `no active product with SKU ${sku}` };
       }
 
-      const price = data.sell_price ?? data.retail_price;
+      // || not ?? — sell_price=0 should fall back to retail_price
+      const price = data.sell_price || data.retail_price;
       return {
         ok: true,
         data: {
