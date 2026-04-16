@@ -101,7 +101,10 @@ export async function saveConversationTurn(
 
     updatedContext = {
       ...updatedContext,
+      // active_product_sku kept for backward-compat (analytics, Langfuse metadata)
       active_product_sku: result.products[0].sku,
+      // candidate_product_sku = probabilistic LLM inference result (medium trust)
+      candidate_product_sku: result.products[0].sku,
       linked_product_skus: mergedLinked,
       last_retrieval_count: result.products.length,
     };
@@ -115,6 +118,46 @@ export async function saveConversationTurn(
     };
   }
   // For answer-without-products-and-without-provisional, clarify, or escalate — leave active_context untouched.
+
+  // Persist conversation lane (family + slot + use_case + guide) from productQA metadata
+  if (result.action !== 'silent' && result.metadata) {
+    if (result.metadata.active_family_id !== undefined) {
+      updatedContext.active_family_id = result.metadata.active_family_id;
+    }
+    if (result.metadata.active_slot !== undefined) {
+      updatedContext.active_slot = result.metadata.active_slot;
+    }
+    // Persist use_case so budget follow-ups stay in the same lane (e.g. coffee_machine RAG)
+    const dec = result.metadata.decision as { use_case?: string } | undefined;
+    if (dec?.use_case && dec.use_case !== 'unknown') {
+      updatedContext.active_use_case = dec.use_case;
+    }
+    // Persist guide_id so confirmation follow-ups can reaffirm the exact guide
+    if (result.metadata.guide_id) {
+      updatedContext.active_guide_id = result.metadata.guide_id;
+    }
+    // Persist confirmed install constraint and home type when explicitly stated by customer.
+    // These are set by product-new-handler and override slot extractor inference on future turns.
+    // No schema migration needed — active_context is a flat JSONB blob.
+    if (result.metadata.confirmed_install_constraint) {
+      updatedContext.confirmed_install_constraint = result.metadata.confirmed_install_constraint;
+    }
+    if (result.metadata.confirmed_home_type) {
+      updatedContext.confirmed_home_type = result.metadata.confirmed_home_type;
+    }
+    if (result.metadata.constraint_question_asked) {
+      updatedContext.constraint_question_asked = true;
+    }
+    // Fix B: promote candidate → confirmed on explicit customer affirm.
+    // confirmed_product_sku has higher trust than candidate_product_sku and is
+    // preferred by product-followup-handler for all subsequent link/affirm/price turns.
+    if (result.metadata.followup_pattern === 'affirm') {
+      const candidateSku = (updatedContext.candidate_product_sku ?? updatedContext.active_product_sku) as string | undefined;
+      if (candidateSku) {
+        updatedContext.confirmed_product_sku = candidateSku;
+      }
+    }
+  }
 
   const now = new Date();
   const escalated_at_str =

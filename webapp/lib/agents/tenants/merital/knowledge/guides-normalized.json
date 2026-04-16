@@ -1,0 +1,2767 @@
+[
+  {
+    "sku": "IGCQZBPGWZ",
+    "product_family": "מריטל 2 — מערכת 2 שלבים",
+    "product_display_name": "מריטל 2 שלבים",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 2 — מערכת 2 שלבים מריטל 2 שלבים מריטל 2 שלבים טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "IGCQZBPGWZ",
+      "טיהור מים תת כיורי",
+      "מריטל 2 שלבים",
+      "מריטל 2 — מערכת 2 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri2usa",
+    "product_family": "מריטל 2 — מערכת 2 שלבים",
+    "product_display_name": "מריטל 2 שלבים USA",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 2 — מערכת 2 שלבים מריטל 2 שלבים usa מריטל 2 שלבים usa טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri2usa",
+      "טיהור מים תת כיורי",
+      "מריטל 2 שלבים USA",
+      "מריטל 2 — מערכת 2 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri3",
+    "product_family": "מריטל 3 — מערכת 3 שלבים",
+    "product_display_name": "מריטל 3 שלבים",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 3 — מערכת 3 שלבים מריטל 3 שלבים מריטל 3 שלבים טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri3",
+      "טיהור מים תת כיורי",
+      "מריטל 3 שלבים",
+      "מריטל 3 — מערכת 3 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri3usas",
+    "product_family": "מריטל 3 — מערכת 3 שלבים",
+    "product_display_name": "מריטל 3 שלבים USA",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 3 — מערכת 3 שלבים מריטל 3 שלבים usa מריטל 3 שלבים usa טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri3usas",
+      "טיהור מים תת כיורי",
+      "מריטל 3 שלבים USA",
+      "מריטל 3 — מערכת 3 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri3usa",
+    "product_family": "מריטל 2+1 — מערכת 3 שלבים",
+    "product_display_name": "מריטל 2+1 USA",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 2+1 — מערכת 3 שלבים מריטל 2+1 usa מריטל 2+1 usa טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri3usa",
+      "טיהור מים תת כיורי",
+      "מריטל 2+1 USA",
+      "מריטל 2+1 — מערכת 3 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri4usa",
+    "product_family": "מריטל 3+1 — מערכת 4 שלבים",
+    "product_display_name": "מריטל 3+1 USA",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 3+1 — מערכת 4 שלבים מריטל 3+1 usa מריטל 3+1 usa טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri4usa",
+      "טיהור מים תת כיורי",
+      "מריטל 3+1 USA",
+      "מריטל 3+1 — מערכת 4 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri4",
+    "product_family": "מריטל 4 — מערכת 4 שלבים",
+    "product_display_name": "מריטל 4 שלבים",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 4 — מערכת 4 שלבים מריטל 4 שלבים מריטל 4 שלבים טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri4",
+      "טיהור מים תת כיורי",
+      "מריטל 4 שלבים",
+      "מריטל 4 — מערכת 4 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "88",
+    "product_family": "מריטל 5 — מערכת 5 שלבים",
+    "product_display_name": "מריטל 5 שלבים",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 5 — מערכת 5 שלבים מריטל 5 שלבים מריטל 5 שלבים טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "88",
+      "טיהור מים תת כיורי",
+      "מריטל 5 שלבים",
+      "מריטל 5 — מערכת 5 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri5usa",
+    "product_family": "מריטל 2+3 — מערכת 5 שלבים",
+    "product_display_name": "מריטל 2+3 USA",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 2+3 — מערכת 5 שלבים מריטל 2+3 usa מריטל 2+3 usa טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri5usa",
+      "טיהור מים תת כיורי",
+      "מריטל 2+3 USA",
+      "מריטל 2+3 — מערכת 5 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "7U4W80OBPC",
+    "product_family": "מריטל KDF — אנטי בקטריאלית",
+    "product_display_name": "מריטל KDF 3 שלבים",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל kdf — אנטי בקטריאלית מריטל kdf 3 שלבים מריטל kdf 3 שלבים טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "7U4W80OBPC",
+      "טיהור מים תת כיורי",
+      "מריטל KDF 3 שלבים",
+      "מריטל KDF — אנטי בקטריאלית"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri4uv",
+    "product_family": "מריטל UV — 4 שלבים + נורת UV",
+    "product_display_name": "מריטל UV 4 שלבים",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל uv — 4 שלבים + נורת uv מריטל uv 4 שלבים מריטל uv 4 שלבים טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri4uv",
+      "טיהור מים תת כיורי",
+      "מריטל UV 4 שלבים",
+      "מריטל UV — 4 שלבים + נורת UV"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meritop3uvusa",
+    "product_family": "מריטל UV — 4 שלבים + נורת UV",
+    "product_display_name": "מריטל UV 4 שלבים USA",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל uv — 4 שלבים + נורת uv מריטל uv 4 שלבים usa מריטל uv 4 שלבים usa טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך-החלפת-פילטרים-למערכת-מים-תת-כיורית",
+      "install": "הוראות_התקנת_מערכת_פילטרים_דו_שלבית",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meritop3uvusa",
+      "טיהור מים תת כיורי",
+      "מריטל UV 4 שלבים USA",
+      "מריטל UV — 4 שלבים + נורת UV"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri_top",
+    "product_family": "מריטל על השיש — ללא חור",
+    "product_display_name": "מערכת על השיש",
+    "category": "מערכות מריטל",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל על השיש — ללא חור מערכת על השיש מערכת על השיש טיהור מים תת כיורי מערכות מריטל",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_התקנה_למערכת_מים_של_השיש",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_למערכת_מים_של_השיש",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_התקנה_למערכת_מים_של_השיש",
+      "install": "הוראות_התקנה_למערכת_מים_של_השיש",
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri_top",
+      "טיהור מים תת כיורי",
+      "מערכת על השיש",
+      "מריטל על השיש — ללא חור"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "AF0BLDIQ3B",
+    "product_family": "Aquaphor Crystal A",
+    "product_display_name": "Aquaphor Crystal A",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor crystal a aquaphor crystal a aquaphor crystal a טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_התקנה_Aquaphor_Crystal_A",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_Aquaphor_Crystal_A"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_התקנה_Aquaphor_Crystal_A",
+      "install": "הוראות_התקנה_Aquaphor_Crystal_A"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "AF0BLDIQ3B",
+      "Aquaphor Crystal A",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "18VQ80X3IR",
+    "product_family": "Aquaphor Crystal A — ברז משולב",
+    "product_display_name": "Crystal A + ברז משולב",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor crystal a — ברז משולב crystal a + ברז משולב crystal a + ברז משולב טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_התקנה_Aquaphor_Crystal_A",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_Aquaphor_Crystal_A"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_התקנה_Aquaphor_Crystal_A",
+      "install": "הוראות_התקנה_Aquaphor_Crystal_A"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "18VQ80X3IR",
+      "Aquaphor Crystal A — ברז משולב",
+      "Crystal A + ברז משולב",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "22VN9ARUUX",
+    "product_family": "Aquaphor Morion RO-101S",
+    "product_display_name": "Morion RO-101S",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor morion ro-101s morion ro-101s morion ro-101s טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S",
+      "install": "הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "22VN9ARUUX",
+      "Aquaphor Morion RO-101S",
+      "Morion RO-101S",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "VPJM42QNWJ",
+    "product_family": "Aquaphor Morion RO-101S",
+    "product_display_name": "Morion RO-101S + ברז משולב",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor morion ro-101s morion ro-101s + ברז משולב morion ro-101s + ברז משולב טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S",
+      "install": "הוראות_התקנת_מערכת_Aquaphor_Morion_RO-101S"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Aquaphor Morion RO-101S",
+      "Morion RO-101S + ברז משולב",
+      "VPJM42QNWJ",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "DMFWBPKMF6",
+    "product_family": "Aquaphor RO-70S",
+    "product_display_name": "Aquaphor RO-70S",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor ro-70s aquaphor ro-70s aquaphor ro-70s טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת__Aquaphor_RO-70S"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P",
+      "install": "הוראות_התקנת_מערכת__Aquaphor_RO-70S"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Aquaphor RO-70S",
+      "DMFWBPKMF6",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "Z8S5SMPSMB",
+    "product_family": "Aquaphor OSMO PRO 50",
+    "product_display_name": "OSMO PRO 50",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor osmo pro 50 osmo pro 50 osmo pro 50 טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/תחזוקה__החלפת_מסנני_OSMO_Pro",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P_MTOL"
+    },
+    "guide_slug_hints": {
+      "replace": "תחזוקה__החלפת_מסנני_OSMO_Pro",
+      "install": "הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P_MTOL"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Aquaphor OSMO PRO 50",
+      "OSMO PRO 50",
+      "Z8S5SMPSMB",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "Q8R5FPX4FD",
+    "product_family": "Aquaphor OSMO PRO 50",
+    "product_display_name": "OSMO PRO 50 + ברז משולב",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor osmo pro 50 osmo pro 50 + ברז משולב osmo pro 50 + ברז משולב טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/תחזוקה__החלפת_מסנני_OSMO_Pro",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P_MTOL"
+    },
+    "guide_slug_hints": {
+      "replace": "תחזוקה__החלפת_מסנני_OSMO_Pro",
+      "install": "הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P_MTOL"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Aquaphor OSMO PRO 50",
+      "OSMO PRO 50 + ברז משולב",
+      "Q8R5FPX4FD",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "4RW23P61K4",
+    "product_family": "Aquaphor OSMO PRO 100",
+    "product_display_name": "OSMO PRO 100",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor osmo pro 100 osmo pro 100 osmo pro 100 טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/תחזוקה__החלפת_מסנני_OSMO_Pro",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P_MTOL"
+    },
+    "guide_slug_hints": {
+      "replace": "תחזוקה__החלפת_מסנני_OSMO_Pro",
+      "install": "הוראות_התקנת_מערכת__Aquaphor_RO-70S_XN8P_MTOL"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "4RW23P61K4",
+      "Aquaphor OSMO PRO 100",
+      "OSMO PRO 100",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "RO-312S",
+    "product_family": "Aquaphor RO-312S",
+    "product_display_name": "RO-312S",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "aquaphor ro-312s ro-312s ro-312s טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/תחזוקה__החלפת_מסנני_RO-312S_PRO",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מערכת__Aquaphor_RO-312S"
+    },
+    "guide_slug_hints": {
+      "replace": "תחזוקה__החלפת_מסנני_RO-312S_PRO",
+      "install": "הוראות_התקנת_מערכת__Aquaphor_RO-312S"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Aquaphor RO-312S",
+      "RO-312S",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "Aquaphor_C126",
+    "product_family": "ברז מטבח 3 מצבים Aquaphor",
+    "product_display_name": "ברז מטבח Aquaphor C126",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "ברז מטבח 3 מצבים aquaphor ברז מטבח aquaphor c126 ברז מטבח aquaphor c126 טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_ותחזוקה__ברז_מטבח_3_מצבים_Aquaphor"
+    },
+    "guide_slug_hints": {
+      "install": "הוראות_התקנה_ותחזוקה__ברז_מטבח_3_מצבים_Aquaphor"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/ברז_מטבח_משולב_טיהור_מים_Aquaphor_C126"
+    ],
+    "matching_aliases": [
+      "Aquaphor_C126",
+      "ברז מטבח 3 מצבים Aquaphor",
+      "ברז מטבח Aquaphor C126",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "Aquaphor_C125",
+    "product_family": "ברז מטבח 3 מצבים Aquaphor",
+    "product_display_name": "ברז מטבח Aquaphor C125",
+    "category": "Aquaphor",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "ברז מטבח 3 מצבים aquaphor ברז מטבח aquaphor c125 ברז מטבח aquaphor c125 טיהור מים תת כיורי aquaphor",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_ותחזוקה__ברז_מטבח_3_מצבים_Aquaphor"
+    },
+    "guide_slug_hints": {
+      "install": "הוראות_התקנה_ותחזוקה__ברז_מטבח_3_מצבים_Aquaphor"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/ברז_מטבח_משולב_טיהור_מים_Aquaphor_C125"
+    ],
+    "matching_aliases": [
+      "Aquaphor_C125",
+      "ברז מטבח 3 מצבים Aquaphor",
+      "ברז מטבח Aquaphor C125",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "6SVXDITEHP",
+    "product_family": "מערכת MicroFilter M9 — בחר דגם",
+    "product_display_name": "M9-F1 — שלב אחד",
+    "category": "MicroFilter M9",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מערכת microfilter m9 — בחר דגם m9-f1 — שלב אחד m9-f1 — שלב אחד טיהור מים תת כיורי microfilter m9",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "6SVXDITEHP",
+      "M9-F1 — שלב אחד",
+      "טיהור מים תת כיורי",
+      "מערכת MicroFilter M9 — בחר דגם"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "G3ARWDIH46",
+    "product_family": "מערכת MicroFilter M9 — בחר דגם",
+    "product_display_name": "M9-F2 — דו שלבית",
+    "category": "MicroFilter M9",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מערכת microfilter m9 — בחר דגם m9-f2 — דו שלבית m9-f2 — דו שלבית טיהור מים תת כיורי microfilter m9",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "G3ARWDIH46",
+      "M9-F2 — דו שלבית",
+      "טיהור מים תת כיורי",
+      "מערכת MicroFilter M9 — בחר דגם"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "MicroFilter-M9-F3",
+    "product_family": "מערכת MicroFilter M9 — בחר דגם",
+    "product_display_name": "M9-F3 — תלת שלבית",
+    "category": "MicroFilter M9",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מערכת microfilter m9 — בחר דגם m9-f3 — תלת שלבית m9-f3 — תלת שלבית טיהור מים תת כיורי microfilter m9",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/MicroFilter%D6%B9%D6%B9_M9_3"
+    ],
+    "matching_aliases": [
+      "M9-F3 — תלת שלבית",
+      "MicroFilter-M9-F3",
+      "טיהור מים תת כיורי",
+      "מערכת MicroFilter M9 — בחר דגם"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "144UF7OVFN",
+    "product_family": "מערכת MicroFilter M9 — בחר דגם",
+    "product_display_name": "M9-MF3Mg — תלת שלבית + מגנזיום",
+    "category": "MicroFilter M9",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מערכת microfilter m9 — בחר דגם m9-mf3mg — תלת שלבית + מגנזיום m9-mf3mg — תלת שלבית + מגנזיום טיהור מים תת כיורי microfilter m9",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "144UF7OVFN",
+      "M9-MF3Mg — תלת שלבית + מגנזיום",
+      "טיהור מים תת כיורי",
+      "מערכת MicroFilter M9 — בחר דגם"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "37FR240",
+    "product_family": "MicroFilter M9 — ערכות החלפה",
+    "product_display_name": "M9 — ערכת 3 סננים F3",
+    "category": "MicroFilter M9",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "microfilter m9 — ערכות החלפה m9 — ערכת 3 סננים f3 m9 — ערכת 3 סננים f3 טיהור מים תת כיורי microfilter m9",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "37FR240",
+      "M9 — ערכת 3 סננים F3",
+      "MicroFilter M9 — ערכות החלפה",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "ES52GXJE2O",
+    "product_family": "MicroFilter M9 — ערכות החלפה",
+    "product_display_name": "M9 — ערכת 2 סננים F2",
+    "category": "MicroFilter M9",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "microfilter m9 — ערכות החלפה m9 — ערכת 2 סננים f2 m9 — ערכת 2 סננים f2 טיהור מים תת כיורי microfilter m9",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "ES52GXJE2O",
+      "M9 — ערכת 2 סננים F2",
+      "MicroFilter M9 — ערכות החלפה",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "XSX3IFM23F",
+    "product_family": "MicroFilter M9 — ערכות החלפה",
+    "product_display_name": "M9 — ערכת 3 סננים + מגנזיום",
+    "category": "MicroFilter M9",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "microfilter m9 — ערכות החלפה m9 — ערכת 3 סננים + מגנזיום m9 — ערכת 3 סננים + מגנזיום טיהור מים תת כיורי microfilter m9",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_M9",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "M9 — ערכת 3 סננים + מגנזיום",
+      "MicroFilter M9 — ערכות החלפה",
+      "XSX3IFM23F",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "Q0IDQ53ZBW",
+    "product_family": "מערכת MicroFilter U1 — בחר דגם",
+    "product_display_name": "U1 — מערכת תלת שלבית עם תקן ישראלי",
+    "category": "MicroFilter U1",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מערכת microfilter u1 — בחר דגם u1 — מערכת תלת שלבית עם תקן ישראלי u1 — מערכת תלת שלבית עם תקן ישראלי טיהור מים תת כיורי microfilter u1",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_U1",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_U1",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Q0IDQ53ZBW",
+      "U1 — מערכת תלת שלבית עם תקן ישראלי",
+      "טיהור מים תת כיורי",
+      "מערכת MicroFilter U1 — בחר דגם"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "HNI3ERYO4V",
+    "product_family": "מערכת MicroFilter U1 — בחר דגם",
+    "product_display_name": "U1 — אוסמוזה הפוכה",
+    "category": "MicroFilter U1",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מערכת microfilter u1 — בחר דגם u1 — אוסמוזה הפוכה u1 — אוסמוזה הפוכה טיהור מים תת כיורי microfilter u1",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_U1",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_U1",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "HNI3ERYO4V",
+      "U1 — אוסמוזה הפוכה",
+      "טיהור מים תת כיורי",
+      "מערכת MicroFilter U1 — בחר דגם"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "HNI3ERYO4V",
+    "product_family": "MicroFilter U1 — ערכות החלפה",
+    "product_display_name": "MicroFilter U1 אוסמוזה",
+    "category": "MicroFilter U1",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "microfilter u1 — ערכות החלפה microfilter u1 אוסמוזה microfilter u1 אוסמוזה טיהור מים תת כיורי microfilter u1",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_U1",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_מיקרופילטר_Microfiler_U1",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "HNI3ERYO4V",
+      "MicroFilter U1 אוסמוזה",
+      "MicroFilter U1 — ערכות החלפה",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "PDEVKDBQM2",
+    "product_family": "Everpure H-104",
+    "product_display_name": "Everpure H-104 — דגם חדש",
+    "category": "Everpure",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "everpure h-104 everpure h-104 — דגם חדש everpure h-104 — דגם חדש טיהור מים תת כיורי everpure",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/תחזוקהEverpure_H-104",
+      "install": "https://www.merital.co.il/page/תחזוקהEverpure_H-104"
+    },
+    "guide_slug_hints": {
+      "replace": "תחזוקהEverpure_H-104",
+      "install": "תחזוקהEverpure_H-104"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Everpure H-104",
+      "Everpure H-104 — דגם חדש",
+      "PDEVKDBQM2",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "H104",
+    "product_family": "Everpure H-104",
+    "product_display_name": "Everpure H-104 — קלאסי",
+    "category": "Everpure",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "everpure h-104 everpure h-104 — קלאסי everpure h-104 — קלאסי טיהור מים תת כיורי everpure",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/תחזוקהEverpure_H-104",
+      "install": "https://www.merital.co.il/page/תחזוקהEverpure_H-104"
+    },
+    "guide_slug_hints": {
+      "replace": "תחזוקהEverpure_H-104",
+      "install": "תחזוקהEverpure_H-104"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Everpure H-104",
+      "Everpure H-104 — קלאסי",
+      "H104",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "TXF003",
+    "product_family": "Noga TXF — מערכת שלב אחד",
+    "product_display_name": "Noga TXF שלב אחד",
+    "category": "Noga Water",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "noga txf — מערכת שלב אחד noga txf שלב אחד noga txf שלב אחד טיהור מים תת כיורי noga water",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_Noga_Water",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר_TUNP"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_Noga_Water",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר_TUNP"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Noga TXF שלב אחד",
+      "Noga TXF — מערכת שלב אחד",
+      "TXF003",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "OAFGAXG55N",
+    "product_family": "Noga TXF — מערכת 2 שלבים",
+    "product_display_name": "Noga TXF 2 שלבים",
+    "category": "Noga Water",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "noga txf — מערכת 2 שלבים noga txf 2 שלבים noga txf 2 שלבים טיהור מים תת כיורי noga water",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_Noga_Water",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר_TUNP"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_Noga_Water",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר_TUNP"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Noga TXF 2 שלבים",
+      "Noga TXF — מערכת 2 שלבים",
+      "OAFGAXG55N",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "OMF615X6HO",
+    "product_family": "Noga TXF — מערכת 3 שלבים",
+    "product_display_name": "Noga TXF 3 שלבים",
+    "category": "Noga Water",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "noga txf — מערכת 3 שלבים noga txf 3 שלבים noga txf 3 שלבים טיהור מים תת כיורי noga water",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_Noga_Water",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_מערכת_M9_מיקרופילטר_TUNP"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_Noga_Water",
+      "install": "הוראות_התקנה_מערכת_M9_מיקרופילטר_TUNP"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Noga TXF 3 שלבים",
+      "Noga TXF — מערכת 3 שלבים",
+      "OMF615X6HO",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "osmo5",
+    "product_family": "מריטל 5 — אוסמוזה 5 שלבים",
+    "product_display_name": "מריטל 5 — 5 שלבים",
+    "category": "אוסמוזה הפוכה",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 5 — אוסמוזה 5 שלבים מריטל 5 — 5 שלבים מריטל 5 — 5 שלבים טיהור מים תת כיורי אוסמוזה הפוכה",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "https://www.merital.co.il/page/זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "osmo5",
+      "טיהור מים תת כיורי",
+      "מריטל 5 — 5 שלבים",
+      "מריטל 5 — אוסמוזה 5 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "osmo5usa",
+    "product_family": "מריטל 5 — אוסמוזה 5 שלבים",
+    "product_display_name": "מריטל 5 USA",
+    "category": "אוסמוזה הפוכה",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 5 — אוסמוזה 5 שלבים מריטל 5 usa מריטל 5 usa טיהור מים תת כיורי אוסמוזה הפוכה",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "https://www.merital.co.il/page/זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "osmo5usa",
+      "טיהור מים תת כיורי",
+      "מריטל 5 USA",
+      "מריטל 5 — אוסמוזה 5 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "osmo6",
+    "product_family": "מריטל 6 — אוסמוזה 6 שלבים",
+    "product_display_name": "מריטל 6 — 6 שלבים",
+    "category": "אוסמוזה הפוכה",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 6 — אוסמוזה 6 שלבים מריטל 6 — 6 שלבים מריטל 6 — 6 שלבים טיהור מים תת כיורי אוסמוזה הפוכה",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "https://www.merital.co.il/page/זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "osmo6",
+      "טיהור מים תת כיורי",
+      "מריטל 6 — 6 שלבים",
+      "מריטל 6 — אוסמוזה 6 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "osmo6usa",
+    "product_family": "מריטל 6 — אוסמוזה 6 שלבים",
+    "product_display_name": "מריטל 6 USA",
+    "category": "אוסמוזה הפוכה",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מריטל 6 — אוסמוזה 6 שלבים מריטל 6 usa מריטל 6 usa טיהור מים תת כיורי אוסמוזה הפוכה",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "https://www.merital.co.il/page/הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "https://www.merital.co.il/page/זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "guide_slug_hints": {
+      "replace": "מדריך_החלפת_פילטרים_למערכת_אוסמוזה_הפוכה",
+      "install": "הוראות_התקנה_למערכת_אוסמוזה_הפוכה",
+      "troubleshoot": "זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "osmo6usa",
+      "טיהור מים תת כיורי",
+      "מריטל 6 USA",
+      "מריטל 6 — אוסמוזה 6 שלבים"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "WAEG1ZN45U",
+    "product_family": "קול & קלין — מים קרים + סינון",
+    "product_display_name": "קול & קלין",
+    "category": "בר מים קר",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "קול & קלין — מים קרים + סינון קול & קלין קול & קלין טיהור מים תת כיורי בר מים קר",
+    "available_guide_types": [],
+    "guide_urls": {},
+    "guide_slug_hints": {},
+    "purchase_urls": [],
+    "matching_aliases": [
+      "WAEG1ZN45U",
+      "טיהור מים תת כיורי",
+      "קול & קלין",
+      "קול & קלין — מים קרים + סינון"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "37kb601w",
+    "product_family": "Klearbar Cooler — קירור תת-כיורי",
+    "product_display_name": "Klearbar Cooler",
+    "category": "בר מים קר",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "klearbar cooler — קירור תת-כיורי klearbar cooler klearbar cooler טיהור מים תת כיורי בר מים קר",
+    "available_guide_types": [],
+    "guide_urls": {},
+    "guide_slug_hints": {},
+    "purchase_urls": [],
+    "matching_aliases": [
+      "37kb601w",
+      "Klearbar Cooler",
+      "Klearbar Cooler — קירור תת-כיורי",
+      "טיהור מים תת כיורי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "MKXBBEA100",
+    "product_family": "Klearbar Cooler — קירור תת-כיורי",
+    "product_display_name": "מערכת קירור תת-כיורית",
+    "category": "בר מים קר",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "klearbar cooler — קירור תת-כיורי מערכת קירור תת-כיורית מערכת קירור תת-כיורית טיהור מים תת כיורי בר מים קר",
+    "available_guide_types": [],
+    "guide_urls": {},
+    "guide_slug_hints": {},
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Klearbar Cooler — קירור תת-כיורי",
+      "MKXBBEA100",
+      "טיהור מים תת כיורי",
+      "מערכת קירור תת-כיורית"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "NYUA0Y8QEE",
+    "product_family": "קירור תת-כיורי — מאושר לשבת",
+    "product_display_name": "קירור תת-כיורי כשר לשבת",
+    "category": "בר מים קר",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "קירור תת-כיורי — מאושר לשבת קירור תת-כיורי כשר לשבת קירור תת-כיורי כשר לשבת טיהור מים תת כיורי בר מים קר",
+    "available_guide_types": [],
+    "guide_urls": {},
+    "guide_slug_hints": {},
+    "purchase_urls": [],
+    "matching_aliases": [
+      "NYUA0Y8QEE",
+      "טיהור מים תת כיורי",
+      "קירור תת-כיורי כשר לשבת",
+      "קירור תת-כיורי — מאושר לשבת"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "HA8HBB8TCV",
+    "product_family": "קירור תת-כיורי + אוסמוזה Aquaphor",
+    "product_display_name": "Klearbar + Aquaphor אוסמוזה",
+    "category": "בר מים קר",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "קירור תת-כיורי + אוסמוזה aquaphor klearbar + aquaphor אוסמוזה klearbar + aquaphor אוסמוזה טיהור מים תת כיורי בר מים קר",
+    "available_guide_types": [],
+    "guide_urls": {},
+    "guide_slug_hints": {},
+    "purchase_urls": [],
+    "matching_aliases": [
+      "HA8HBB8TCV",
+      "Klearbar + Aquaphor אוסמוזה",
+      "טיהור מים תת כיורי",
+      "קירור תת-כיורי + אוסמוזה Aquaphor"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "XKMZV4L6TI",
+    "product_family": "מים קרים לדירות שכורות",
+    "product_display_name": "מים קרים לדירות שכורות",
+    "category": "בר מים קר",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "מים קרים לדירות שכורות מים קרים לדירות שכורות מים קרים לדירות שכורות טיהור מים תת כיורי בר מים קר",
+    "available_guide_types": [],
+    "guide_urls": {},
+    "guide_slug_hints": {},
+    "purchase_urls": [],
+    "matching_aliases": [
+      "XKMZV4L6TI",
+      "טיהור מים תת כיורי",
+      "מים קרים לדירות שכורות"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "slr",
+    "product_family": "עמיעד ספיר קומפקט",
+    "product_display_name": "ספיר קומפקט — מקורי",
+    "category": "עמיעד",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "עמיעד ספיר קומפקט ספיר קומפקט — מקורי ספיר קומפקט — מקורי מניעת אבנית בכניסה לבית עמיעד",
+    "available_guide_types": [
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפה_עמיעד",
+      "troubleshoot": "https://www.merital.co.il/page/גומיה_לפילטר_עמיעד"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפה_עמיעד",
+      "troubleshoot": "גומיה_לפילטר_עמיעד"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "slr",
+      "מניעת אבנית בכניסה לבית",
+      "ספיר קומפקט — מקורי",
+      "עמיעד ספיר קומפקט"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "sapir-alpha",
+    "product_family": "עמיעד ספיר אלפא",
+    "product_display_name": "ספיר אלפא — מקורי",
+    "category": "עמיעד",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "עמיעד ספיר אלפא ספיר אלפא — מקורי ספיר אלפא — מקורי מניעת אבנית בכניסה לבית עמיעד",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_תחזוקה_ספיר_אלפא",
+      "install": "https://www.merital.co.il/page/הוראות_תחזוקה_ספיר_אלפא"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_תחזוקה_ספיר_אלפא",
+      "install": "הוראות_תחזוקה_ספיר_אלפא"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "sapir-alpha",
+      "מניעת אבנית בכניסה לבית",
+      "ספיר אלפא — מקורי",
+      "עמיעד ספיר אלפא"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "TE1903XLQL",
+    "product_family": "עמיעד ספיר אלפא",
+    "product_display_name": "סט שנתי — זוג מחסנית סילגארד לספיר אלפא",
+    "category": "עמיעד",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "עמיעד ספיר אלפא סט שנתי — זוג מחסנית סילגארד לספיר אלפא סט שנתי — זוג מחסנית סילגארד לספיר אלפא מניעת אבנית בכניסה לבית עמיעד",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/הוראות_תחזוקה_ספיר_אלפא",
+      "install": "https://www.merital.co.il/page/הוראות_תחזוקה_ספיר_אלפא"
+    },
+    "guide_slug_hints": {
+      "replace": "הוראות_תחזוקה_ספיר_אלפא",
+      "install": "הוראות_תחזוקה_ספיר_אלפא"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "TE1903XLQL",
+      "מניעת אבנית בכניסה לבית",
+      "סט שנתי — זוג מחסנית סילגארד לספיר אלפא",
+      "עמיעד ספיר אלפא"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "OXAZIF1AN4",
+    "product_family": "אבניתון בסיסי",
+    "product_display_name": "סינון בכניסה לבית עם פילטר אמריקאי",
+    "category": "אבניתון",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "אבניתון בסיסי סינון בכניסה לבית עם פילטר אמריקאי סינון בכניסה לבית עם פילטר אמריקאי מניעת אבנית בכניסה לבית אבניתון",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "OXAZIF1AN4",
+      "אבניתון בסיסי",
+      "מניעת אבנית בכניסה לבית",
+      "סינון בכניסה לבית עם פילטר אמריקאי"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "avniton",
+    "product_family": "אבניתון משולב",
+    "product_display_name": "טיפול באבנית אחרי השעון עם מסנן אמריקאי",
+    "category": "אבניתון",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "אבניתון משולב טיפול באבנית אחרי השעון עם מסנן אמריקאי טיפול באבנית אחרי השעון עם מסנן אמריקאי מניעת אבנית בכניסה לבית אבניתון",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "avniton",
+      "אבניתון משולב",
+      "טיפול באבנית אחרי השעון עם מסנן אמריקאי",
+      "מניעת אבנית בכניסה לבית"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "ZGEKMEWD23",
+    "product_family": "אבניתון פלוס",
+    "product_display_name": "מערכת סיליפוס נגד אבנית אחרי השעון",
+    "category": "אבניתון",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "אבניתון פלוס מערכת סיליפוס נגד אבנית אחרי השעון מערכת סיליפוס נגד אבנית אחרי השעון מניעת אבנית בכניסה לבית אבניתון",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "ZGEKMEWD23",
+      "אבניתון פלוס",
+      "מניעת אבנית בכניסה לבית",
+      "מערכת סיליפוס נגד אבנית אחרי השעון"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "avnitondual",
+    "product_family": "אבניתון כפול",
+    "product_display_name": "מערכת דואלית לסינון וטיפול מאבנית",
+    "category": "אבניתון",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "אבניתון כפול מערכת דואלית לסינון וטיפול מאבנית מערכת דואלית לסינון וטיפול מאבנית מניעת אבנית בכניסה לבית אבניתון",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "avnitondual",
+      "אבניתון כפול",
+      "מניעת אבנית בכניסה לבית",
+      "מערכת דואלית לסינון וטיפול מאבנית"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "DXSD6Z5AO9",
+    "product_family": "אבניתון USA משולב",
+    "product_display_name": "סינון משקעים וטיפול באבנית",
+    "category": "אבניתון",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "אבניתון usa משולב סינון משקעים וטיפול באבנית סינון משקעים וטיפול באבנית מניעת אבנית בכניסה לבית אבניתון",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "DXSD6Z5AO9",
+      "אבניתון USA משולב",
+      "מניעת אבנית בכניסה לבית",
+      "סינון משקעים וטיפול באבנית"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "758L2JE1TV",
+    "product_family": "אבניתון USA בסיס",
+    "product_display_name": "סינון משקעים ללא סיליפוס",
+    "category": "אבניתון",
+    "data_main": "מניעת אבנית בכניסה לבית",
+    "data_search": "אבניתון usa בסיס סינון משקעים ללא סיליפוס סינון משקעים ללא סיליפוס מניעת אבנית בכניסה לבית אבניתון",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "758L2JE1TV",
+      "אבניתון USA בסיס",
+      "מניעת אבנית בכניסה לבית",
+      "סינון משקעים ללא סיליפוס"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "filter_7",
+    "product_family": "פילטר מיני בר",
+    "product_display_name": "ערכת החלפה למיני בר (תקן ישראלי)",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "פילטר מיני בר ערכת החלפה למיני בר (תקן ישראלי) ערכת החלפה למיני בר (תקן ישראלי) מיני בר פילטר קו",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "https://www.merital.co.il/page/פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת פילטר קו למיני בר",
+      "install": "הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "filter_7",
+      "מיני בר",
+      "ערכת החלפה למיני בר (תקן ישראלי)",
+      "פילטר מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "JYEM0KLJ99",
+    "product_family": "פילטר מיני בר",
+    "product_display_name": "ערכת החלפה למיני בר — זוג מסננים",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "פילטר מיני בר ערכת החלפה למיני בר — זוג מסננים ערכת החלפה למיני בר — זוג מסננים מיני בר פילטר קו",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "https://www.merital.co.il/page/פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת פילטר קו למיני בר",
+      "install": "הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "JYEM0KLJ99",
+      "מיני בר",
+      "ערכת החלפה למיני בר — זוג מסננים",
+      "פילטר מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "382027",
+    "product_family": "פילטר מיני בר",
+    "product_display_name": "אולימפיק מיני בר 3 ברזים כולל מנגנון שבת",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "פילטר מיני בר אולימפיק מיני בר 3 ברזים כולל מנגנון שבת אולימפיק מיני בר 3 ברזים כולל מנגנון שבת מיני בר פילטר קו",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "https://www.merital.co.il/page/פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת פילטר קו למיני בר",
+      "install": "הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/מיני_בר_-_אולימפיק_מיני_בר_3_ברזים_כולל_מנגון_שבת"
+    ],
+    "matching_aliases": [
+      "382027",
+      "אולימפיק מיני בר 3 ברזים כולל מנגנון שבת",
+      "מיני בר",
+      "פילטר מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "533528",
+    "product_family": "פילטר מיני בר",
+    "product_display_name": "בר מים פנמרה Klearbar Panamera",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "פילטר מיני בר בר מים פנמרה klearbar panamera בר מים פנמרה klearbar panamera מיני בר פילטר קו",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "https://www.merital.co.il/page/פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת פילטר קו למיני בר",
+      "install": "הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/בר_מים_פנמרה_Klearbar_Panamera"
+    ],
+    "matching_aliases": [
+      "533528",
+      "בר מים פנמרה Klearbar Panamera",
+      "מיני בר",
+      "פילטר מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "1333369",
+    "product_family": "פילטר מיני בר",
+    "product_display_name": "בר מים Klearbar Panamera Touch",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "פילטר מיני בר בר מים klearbar panamera touch בר מים klearbar panamera touch מיני בר פילטר קו",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "https://www.merital.co.il/page/פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת פילטר קו למיני בר",
+      "install": "הוראות_התקנת_מיני_בר_מים",
+      "troubleshoot": "פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/בר_מים__Klearbar_Panamera_Touch"
+    ],
+    "matching_aliases": [
+      "1333369",
+      "בר מים Klearbar Panamera Touch",
+      "מיני בר",
+      "פילטר מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "filter_40",
+    "product_family": "מיני בר קומפקט",
+    "product_display_name": "זוג מסננים למיני בר קומפקט",
+    "category": "בר קומפקט",
+    "data_main": "מיני בר",
+    "data_search": "מיני בר קומפקט זוג מסננים למיני בר קומפקט זוג מסננים למיני בר קומפקט מיני בר בר קומפקט",
+    "available_guide_types": [
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_מיני_בר_קומפקט",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_במיני_בר_קומפקט_-_מיפוי_קוד_שגיאה"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_מיני_בר_קומפקט",
+      "troubleshoot": "תקלות_במיני_בר_קומפקט_-_מיפוי_קוד_שגיאה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "filter_40",
+      "זוג מסננים למיני בר קומפקט",
+      "מיני בר",
+      "מיני בר קומפקט"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "filter_39",
+    "product_family": "מיני בר קומפקט",
+    "product_display_name": "זוג מסננים + נורת UV קומפקט",
+    "category": "בר קומפקט",
+    "data_main": "מיני בר",
+    "data_search": "מיני בר קומפקט זוג מסננים + נורת uv קומפקט זוג מסננים + נורת uv קומפקט מיני בר בר קומפקט",
+    "available_guide_types": [
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_מיני_בר_קומפקט",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_במיני_בר_קומפקט_-_מיפוי_קוד_שגיאה"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_מיני_בר_קומפקט",
+      "troubleshoot": "תקלות_במיני_בר_קומפקט_-_מיפוי_קוד_שגיאה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "filter_39",
+      "זוג מסננים + נורת UV קומפקט",
+      "מיני בר",
+      "מיני בר קומפקט"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "WAT-FL-SET-9000",
+    "product_family": "אלקטרה בר ECP1000",
+    "product_display_name": "ערכה שנתית — אלקטרה ECP1000",
+    "category": "בר חשמלי",
+    "data_main": "מיני בר",
+    "data_search": "אלקטרה בר ecp1000 ערכה שנתית — אלקטרה ecp1000 ערכה שנתית — אלקטרה ecp1000 מיני בר בר חשמלי",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_סנן_בבר_מים_אלקטרה_בר_דגם_ECP1000"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_סנן_בבר_מים_אלקטרה_בר_דגם_ECP1000"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "WAT-FL-SET-9000",
+      "אלקטרה בר ECP1000",
+      "מיני בר",
+      "ערכה שנתית — אלקטרה ECP1000"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "1OP4PPNX6M",
+    "product_family": "אלקטרה בר ECP2000",
+    "product_display_name": "ערכה שנתית — אלקטרה ECP2000",
+    "category": "בר חשמלי",
+    "data_main": "מיני בר",
+    "data_search": "אלקטרה בר ecp2000 ערכה שנתית — אלקטרה ecp2000 ערכה שנתית — אלקטרה ecp2000 מיני בר בר חשמלי",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_סנן_בבר_מים_אלקטרה_בר_דגם_ECP1000"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_סנן_בבר_מים_אלקטרה_בר_דגם_ECP1000"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "1OP4PPNX6M",
+      "אלקטרה בר ECP2000",
+      "מיני בר",
+      "ערכה שנתית — אלקטרה ECP2000"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "WLFTYAG6VE",
+    "product_family": "ספיריט טאץ בר",
+    "product_display_name": "ערכת החלפה לבר מים SpiritBar Touch",
+    "category": "בר חשמלי",
+    "data_main": "מיני בר",
+    "data_search": "ספיריט טאץ בר ערכת החלפה לבר מים spiritbar touch ערכת החלפה לבר מים spiritbar touch מיני בר בר חשמלי",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_סט_סננים_ספיריט_טאץ"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_סט_סננים_ספיריט_טאץ"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/ערכת_החלפה_ל_בר_מים_SpiritBar_Touch"
+    ],
+    "matching_aliases": [
+      "WLFTYAG6VE",
+      "מיני בר",
+      "ספיריט טאץ בר",
+      "ערכת החלפה לבר מים SpiritBar Touch"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "WLFTYAG6VE",
+    "product_family": "ספיריט טאץ בר",
+    "product_display_name": "פילטרים לבר מים ספיריט טאץ",
+    "category": "בר חשמלי",
+    "data_main": "מיני בר",
+    "data_search": "ספיריט טאץ בר פילטרים לבר מים ספיריט טאץ פילטרים לבר מים ספיריט טאץ מיני בר בר חשמלי",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_סט_סננים_ספיריט_טאץ"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_סט_סננים_ספיריט_טאץ"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/פילטרים_לבר_מים_ספיריט_טאץ"
+    ],
+    "matching_aliases": [
+      "WLFTYAG6VE",
+      "מיני בר",
+      "ספיריט טאץ בר",
+      "פילטרים לבר מים ספיריט טאץ"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "3HFGZLR9D7",
+    "product_family": "PAUZA MINI בר",
+    "product_display_name": "זוג מסננים למיני בר PAUZA MINI",
+    "category": "בר קומפקט",
+    "data_main": "מיני בר",
+    "data_search": "pauza mini בר זוג מסננים למיני בר pauza mini זוג מסננים למיני בר pauza mini מיני בר בר קומפקט",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_קו_למיני_בר",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מיני_בר_מים"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_קו_למיני_בר",
+      "install": "הוראות_התקנת_מיני_בר_מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "3HFGZLR9D7",
+      "PAUZA MINI בר",
+      "זוג מסננים למיני בר PAUZA MINI",
+      "מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "XRHOA5V3J3",
+    "product_family": "PAUZA MINI בר",
+    "product_display_name": "מסננים + נורת UV — PAUZA MINI",
+    "category": "בר קומפקט",
+    "data_main": "מיני בר",
+    "data_search": "pauza mini בר מסננים + נורת uv — pauza mini מסננים + נורת uv — pauza mini מיני בר בר קומפקט",
+    "available_guide_types": [
+      "install",
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_קו_למיני_בר",
+      "install": "https://www.merital.co.il/page/הוראות_התקנת_מיני_בר_מים"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_קו_למיני_בר",
+      "install": "הוראות_התקנת_מיני_בר_מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "PAUZA MINI בר",
+      "XRHOA5V3J3",
+      "מיני בר",
+      "מסננים + נורת UV — PAUZA MINI"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "T33Q",
+    "product_family": "סנן קו T33Q",
+    "product_display_name": "מסנן קו T33Q — פחם פעיל משולב אבנית",
+    "category": "סנן קו",
+    "data_main": "מיני בר",
+    "data_search": "סנן קו t33q מסנן קו t33q — פחם פעיל משולב אבנית מסנן קו t33q — פחם פעיל משולב אבנית מיני בר סנן קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/T33Q"
+    ],
+    "matching_aliases": [
+      "T33Q",
+      "מיני בר",
+      "מסנן קו T33Q — פחם פעיל משולב אבנית",
+      "סנן קו T33Q"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "K2586",
+    "product_family": "סנן קו Omnipure K2586",
+    "product_display_name": "סנן קו Omnipure K2586 — משולב אבנית",
+    "category": "סנן קו",
+    "data_main": "מיני בר",
+    "data_search": "סנן קו omnipure k2586 סנן קו omnipure k2586 — משולב אבנית סנן קו omnipure k2586 — משולב אבנית מיני בר סנן קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/Omnipure-K2586"
+    ],
+    "matching_aliases": [
+      "K2586",
+      "מיני בר",
+      "סנן קו Omnipure K2586",
+      "סנן קו Omnipure K2586 — משולב אבנית"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "OMNIPURE_K2551",
+    "product_family": "סנן קו Omnipure K2551",
+    "product_display_name": "סנן קו Omnipure K2551",
+    "category": "סנן קו",
+    "data_main": "מיני בר",
+    "data_search": "סנן קו omnipure k2551 סנן קו omnipure k2551 סנן קו omnipure k2551 מיני בר סנן קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/OMNIPURE_K2551"
+    ],
+    "matching_aliases": [
+      "OMNIPURE_K2551",
+      "מיני בר",
+      "סנן קו Omnipure K2551"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "18QDYUK8YR",
+    "product_family": "מסנן קו Noga INL003",
+    "product_display_name": "מסנן קו Noga INL003",
+    "category": "סנן קו",
+    "data_main": "מיני בר",
+    "data_search": "מסנן קו noga inl003 מסנן קו noga inl003 מסנן קו noga inl003 מיני בר סנן קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/INL003"
+    ],
+    "matching_aliases": [
+      "18QDYUK8YR",
+      "מיני בר",
+      "מסנן קו Noga INL003"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "LH9A9MY9NP",
+    "product_family": "מסנן קו פחם קוקוס Omnipure CL10RO",
+    "product_display_name": "מסנן קו פחם קוקוס Omnipure CL10RO",
+    "category": "סנן קו",
+    "data_main": "מיני בר",
+    "data_search": "מסנן קו פחם קוקוס omnipure cl10ro מסנן קו פחם קוקוס omnipure cl10ro מסנן קו פחם קוקוס omnipure cl10ro מיני בר סנן קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/מסנן_קו_פחם_קוקוס_למקררים_וקולרים_Omnipure_CL10RO"
+    ],
+    "matching_aliases": [
+      "LH9A9MY9NP",
+      "מיני בר",
+      "מסנן קו פחם קוקוס Omnipure CL10RO"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "MicroFilter2010K",
+    "product_family": "סנן קו MicroFilter",
+    "product_display_name": "סנן קו MicroFilter",
+    "category": "סנן קו",
+    "data_main": "מיני בר",
+    "data_search": "סנן קו microfilter סנן קו microfilter סנן קו microfilter מיני בר סנן קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/MicroFilter2010K"
+    ],
+    "matching_aliases": [
+      "MicroFilter2010K",
+      "מיני בר",
+      "סנן קו MicroFilter"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "RATB1RH1X5",
+    "product_family": "אולימפיק מיני בר 3 ברזים",
+    "product_display_name": "אולימפיק מיני בר 3 ברזים כולל מנגנון שבת",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "אולימפיק מיני בר 3 ברזים אולימפיק מיני בר 3 ברזים כולל מנגנון שבת אולימפיק מיני בר 3 ברזים כולל מנגנון שבת מיני בר פילטר קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/מיני_בר_-_אולימפיק_מיני_בר_3_ברזים_כולל_מנגון_שבת"
+    ],
+    "matching_aliases": [
+      "RATB1RH1X5",
+      "אולימפיק מיני בר 3 ברזים",
+      "אולימפיק מיני בר 3 ברזים כולל מנגנון שבת",
+      "מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "Panamera",
+    "product_family": "Klearbar Panamera",
+    "product_display_name": "בר מים פנמרה Klearbar Panamera",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "klearbar panamera בר מים פנמרה klearbar panamera בר מים פנמרה klearbar panamera מיני בר פילטר קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/בר_מים_פנמרה_Klearbar_Panamera"
+    ],
+    "matching_aliases": [
+      "Klearbar Panamera",
+      "Panamera",
+      "בר מים פנמרה Klearbar Panamera",
+      "מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "37KB655",
+    "product_family": "Klearbar Panamera Touch",
+    "product_display_name": "בר מים Klearbar Panamera Touch",
+    "category": "פילטר קו",
+    "data_main": "מיני בר",
+    "data_search": "klearbar panamera touch בר מים klearbar panamera touch בר מים klearbar panamera touch מיני בר פילטר קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/בר_מים__Klearbar_Panamera_Touch"
+    ],
+    "matching_aliases": [
+      "37KB655",
+      "Klearbar Panamera Touch",
+      "בר מים Klearbar Panamera Touch",
+      "מיני בר"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "FPB",
+    "product_family": "פילטר פנימי תמי4",
+    "product_display_name": "מסנן FPB התואם פרימו / פמלי / באבל",
+    "category": "פילטרים",
+    "data_main": "תמי4",
+    "data_search": "פילטר פנימי תמי4  מסנן fpb התואם פרימו / פמלי / באבל  מסנן fpb התואם פרימו / פמלי / באבל תמי4 פילטרים",
+    "available_guide_types": [
+      "errors",
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_פנימי_תואם_בתמי4",
+      "install": "https://www.merital.co.il/page/התקנה_עצמית_של_תמי4",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "https://www.merital.co.il/page/קודי_תקלה_של_תמי4"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_פנימי_תואם_בתמי4",
+      "install": "התקנה_עצמית_של_תמי4",
+      "troubleshoot": "תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "קודי_תקלה_של_תמי4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "FPB",
+      "מסנן FPB התואם פרימו / פמלי / באבל",
+      "פילטר פנימי תמי4",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "tami4wo1",
+    "product_family": "פילטר מעקף לתמי4",
+    "product_display_name": "מעקף וערכת החלפה תמי4 (תקן ישראלי)",
+    "category": "פילטרים",
+    "data_main": "תמי4",
+    "data_search": "פילטר מעקף לתמי4 מעקף וערכת החלפה תמי4 (תקן ישראלי) מעקף וערכת החלפה תמי4 (תקן ישראלי) תמי4 פילטרים",
+    "available_guide_types": [
+      "errors",
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "https://www.merital.co.il/page/התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "https://www.merital.co.il/page/קודי_תקלה_של_תמי4"
+    },
+    "guide_slug_hints": {
+      "replace": "התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "troubleshoot": "תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "קודי_תקלה_של_תמי4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "tami4wo1",
+      "מעקף וערכת החלפה תמי4 (תקן ישראלי)",
+      "פילטר מעקף לתמי4",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "SCL10-tami",
+    "product_family": "פילטר מעקף לתמי4",
+    "product_display_name": "מעקף וערכת החלפה — Omnipure USA",
+    "category": "פילטרים",
+    "data_main": "תמי4",
+    "data_search": "פילטר מעקף לתמי4 מעקף וערכת החלפה — omnipure usa מעקף וערכת החלפה — omnipure usa תמי4 פילטרים",
+    "available_guide_types": [
+      "errors",
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "https://www.merital.co.il/page/התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "https://www.merital.co.il/page/קודי_תקלה_של_תמי4"
+    },
+    "guide_slug_hints": {
+      "replace": "התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "troubleshoot": "תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "קודי_תקלה_של_תמי4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "SCL10-tami",
+      "מעקף וערכת החלפה — Omnipure USA",
+      "פילטר מעקף לתמי4",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "tami4wo2",
+    "product_family": "מעקף לתמי4 פמלי / פרימו",
+    "product_display_name": "מעקף לתמי4 פמלי / פרימו — זוג",
+    "category": "פמלי / פרימו",
+    "data_main": "תמי4",
+    "data_search": "מעקף לתמי4 פמלי / פרימו מעקף לתמי4 פמלי / פרימו — זוג מעקף לתמי4 פמלי / פרימו — זוג תמי4 פמלי / פרימו",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "https://www.merital.co.il/page/התקנה_עצמית_של_תמי4",
+      "troubleshoot": "https://www.merital.co.il/page/הוראות_החלפת_רגש_קור_תמי_4_פמלי"
+    },
+    "guide_slug_hints": {
+      "replace": "התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "התקנה_עצמית_של_תמי4",
+      "troubleshoot": "הוראות_החלפת_רגש_קור_תמי_4_פמלי"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "tami4wo2",
+      "מעקף לתמי4 פמלי / פרימו",
+      "מעקף לתמי4 פמלי / פרימו — זוג",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "B6RST7BWYW",
+    "product_family": "מעקף לתמי4 פמלי / פרימו",
+    "product_display_name": "מתאם מעקף לתמי4 פרימו / פמלי",
+    "category": "פמלי / פרימו",
+    "data_main": "תמי4",
+    "data_search": "מעקף לתמי4 פמלי / פרימו מתאם מעקף לתמי4 פרימו / פמלי מתאם מעקף לתמי4 פרימו / פמלי תמי4 פמלי / פרימו",
+    "available_guide_types": [
+      "install",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "https://www.merital.co.il/page/התקנה_עצמית_של_תמי4",
+      "troubleshoot": "https://www.merital.co.il/page/הוראות_החלפת_רגש_קור_תמי_4_פמלי"
+    },
+    "guide_slug_hints": {
+      "replace": "התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "install": "התקנה_עצמית_של_תמי4",
+      "troubleshoot": "הוראות_החלפת_רגש_קור_תמי_4_פמלי"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "B6RST7BWYW",
+      "מעקף לתמי4 פמלי / פרימו",
+      "מתאם מעקף לתמי4 פרימו / פמלי",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "5SWDL2LDNV",
+    "product_family": "תמי4 תת-כיורי — פילטר ונורה",
+    "product_display_name": "נורת UV לתמי4 תת-כיורי",
+    "category": "תמי4 תת-כיורי",
+    "data_main": "תמי4",
+    "data_search": "תמי4 תת-כיורי — פילטר ונורה נורת uv לתמי4 תת-כיורי נורת uv לתמי4 תת-כיורי תמי4 תמי4 תת-כיורי",
+    "available_guide_types": [
+      "errors",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_ונורה_תמי4_מתחת_לכיור",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "https://www.merital.co.il/page/קודי_תקלה_של_תמי4"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_ונורה_תמי4_מתחת_לכיור",
+      "troubleshoot": "תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "קודי_תקלה_של_תמי4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "5SWDL2LDNV",
+      "נורת UV לתמי4 תת-כיורי",
+      "תמי4",
+      "תמי4 תת-כיורי — פילטר ונורה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "R5IAA6G137",
+    "product_family": "נורה UV לתמי4",
+    "product_display_name": "נורת UV — תמי4 בייסיק",
+    "category": "נורה UV",
+    "data_main": "תמי4",
+    "data_search": "נורה uv לתמי4 נורת uv — תמי4 בייסיק נורת uv — תמי4 בייסיק תמי4 נורה uv",
+    "available_guide_types": [
+      "errors",
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_נורה_בתמי4",
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "https://www.merital.co.il/page/קודי_תקלה_של_תמי4"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_נורה_בתמי4",
+      "troubleshoot": "תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "קודי_תקלה_של_תמי4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "R5IAA6G137",
+      "נורה UV לתמי4",
+      "נורת UV — תמי4 בייסיק",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "XPCSAMNC1Q",
+    "product_family": "ברז / פייה לתמי4",
+    "product_display_name": "בית פיה לתמי 4 פמילי ופמילי",
+    "category": "חידוש תמי4",
+    "data_main": "תמי4",
+    "data_search": "ברז / פייה לתמי4 בית פיה לתמי 4 פמילי ופמילי בית פיה לתמי 4 פמילי ופמילי תמי4 חידוש תמי4",
+    "available_guide_types": [
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פיה_תמי4_פמלי",
+      "troubleshoot": "https://www.merital.co.il/page/תיקון_מכשיר_תמי_4"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פיה_תמי4_פמלי",
+      "troubleshoot": "תיקון_מכשיר_תמי_4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "XPCSAMNC1Q",
+      "בית פיה לתמי 4 פמילי ופמילי",
+      "ברז / פייה לתמי4",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "0MJT2CU71L",
+    "product_family": "פיה לתמי4 פרימו",
+    "product_display_name": "פיה לתמי4 פרימו",
+    "category": "חידוש תמי4",
+    "data_main": "תמי4",
+    "data_search": "פיה לתמי4 פרימו פיה לתמי4 פרימו פיה לתמי4 פרימו תמי4 חידוש תמי4",
+    "available_guide_types": [
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפה_פיה_תמי4_פרימו",
+      "troubleshoot": "https://www.merital.co.il/page/תיקון_מכשיר_תמי_4"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפה_פיה_תמי4_פרימו",
+      "troubleshoot": "תיקון_מכשיר_תמי_4"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/פיה_לתמי4_פרימו"
+    ],
+    "matching_aliases": [
+      "0MJT2CU71L",
+      "פיה לתמי4 פרימו",
+      "תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "meri3",
+    "product_family": "תקלות — מערכת פילטרים תת-כיורית",
+    "product_display_name": "כל מערכות הסינון התת-כיוריות",
+    "category": "מערכות תת-כיוריות",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "תקלות — מערכת פילטרים תת-כיורית כל מערכות הסינון התת-כיוריות כל מערכות הסינון התת-כיוריות תקלות ותחזוקה מערכות תת-כיוריות",
+    "available_guide_types": [
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "troubleshoot": "https://www.merital.co.il/page/תקלות-טיהור-מים"
+    },
+    "guide_slug_hints": {
+      "troubleshoot": "תקלות-טיהור-מים"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "meri3",
+      "כל מערכות הסינון התת-כיוריות",
+      "תקלות ותחזוקה",
+      "תקלות — מערכת פילטרים תת-כיורית"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "osmo5",
+    "product_family": "זרם חלש — אוסמוזה הפוכה",
+    "product_display_name": "מערכת אוסמוזה הפוכה",
+    "category": "אוסמוזה הפוכה",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "זרם חלש — אוסמוזה הפוכה מערכת אוסמוזה הפוכה מערכת אוסמוזה הפוכה תקלות ותחזוקה אוסמוזה הפוכה",
+    "available_guide_types": [
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "troubleshoot": "https://www.merital.co.il/page/זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "guide_slug_hints": {
+      "troubleshoot": "זרם_חלש_אוסמוזה_הפוכה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "osmo5",
+      "זרם חלש — אוסמוזה הפוכה",
+      "מערכת אוסמוזה הפוכה",
+      "תקלות ותחזוקה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "filter_7",
+    "product_family": "תקלות ופתרונות — מיני בר",
+    "product_display_name": "פילטר קו — מיני בר",
+    "category": "מיני בר",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "תקלות ופתרונות — מיני בר פילטר קו — מיני בר פילטר קו — מיני בר תקלות ותחזוקה מיני בר",
+    "available_guide_types": [
+      "install",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו",
+      "troubleshoot": "https://www.merital.co.il/page/פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו",
+      "troubleshoot": "פתרון_בעיות_ותקלות_למיני_בר"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "filter_7",
+      "פילטר קו — מיני בר",
+      "תקלות ופתרונות — מיני בר",
+      "תקלות ותחזוקה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "filter_40",
+    "product_family": "קודי שגיאה — מיני בר קומפקט",
+    "product_display_name": "מיני בר קומפקט",
+    "category": "מיני בר",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "קודי שגיאה — מיני בר קומפקט מיני בר קומפקט מיני בר קומפקט תקלות ותחזוקה מיני בר",
+    "available_guide_types": [
+      "errors",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "troubleshoot": "https://www.merital.co.il/page/פתרון_בעיות_ותקלות_למיני_בר",
+      "errors": "https://www.merital.co.il/page/תקלות_במיני_בר_קומפקט_-_מיפוי_קוד_שגיאה"
+    },
+    "guide_slug_hints": {
+      "troubleshoot": "פתרון_בעיות_ותקלות_למיני_בר",
+      "errors": "תקלות_במיני_בר_קומפקט_-_מיפוי_קוד_שגיאה"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "filter_40",
+      "מיני בר קומפקט",
+      "קודי שגיאה — מיני בר קומפקט",
+      "תקלות ותחזוקה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "tami4wo1",
+    "product_family": "תקלות נפוצות — תמי4",
+    "product_display_name": "מעקף וערכת החלפה תמי4",
+    "category": "תמי4",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "תקלות נפוצות — תמי4 מעקף וערכת החלפה תמי4 מעקף וערכת החלפה תמי4 תקלות ותחזוקה תמי4",
+    "available_guide_types": [
+      "errors",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "troubleshoot": "https://www.merital.co.il/page/תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "https://www.merital.co.il/page/קודי_תקלה_של_תמי4"
+    },
+    "guide_slug_hints": {
+      "troubleshoot": "תקלות_נפוצות_בתמי_4_ופתרונות",
+      "errors": "קודי_תקלה_של_תמי4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "tami4wo1",
+      "מעקף וערכת החלפה תמי4",
+      "תקלות ותחזוקה",
+      "תקלות נפוצות — תמי4"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "tami4wo1",
+    "product_family": "תיקון מכשיר — תמי4",
+    "product_display_name": "שירות ותיקון תמי4",
+    "category": "תמי4",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "תיקון מכשיר — תמי4 שירות ותיקון תמי4 שירות ותיקון תמי4 תקלות ותחזוקה תמי4",
+    "available_guide_types": [
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "troubleshoot": "https://www.merital.co.il/page/תיקון_מכשיר_תמי_4"
+    },
+    "guide_slug_hints": {
+      "replace": "התקנת_פילטר_חלופי_לתמי_4_כולל_מעקף_ופילטר",
+      "troubleshoot": "תיקון_מכשיר_תמי_4"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "tami4wo1",
+      "שירות ותיקון תמי4",
+      "תיקון מכשיר — תמי4",
+      "תקלות ותחזוקה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "slr",
+    "product_family": "תחזוקה — עמיעד ספיר",
+    "product_display_name": "עמיעד ספיר קומפקט",
+    "category": "מניעת אבנית",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "תחזוקה — עמיעד ספיר עמיעד ספיר קומפקט עמיעד ספיר קומפקט תקלות ותחזוקה מניעת אבנית",
+    "available_guide_types": [
+      "replace",
+      "troubleshoot"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפה_עמיעד",
+      "troubleshoot": "https://www.merital.co.il/page/גומיה_לפילטר_עמיעד"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפה_עמיעד",
+      "troubleshoot": "גומיה_לפילטר_עמיעד"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "slr",
+      "עמיעד ספיר קומפקט",
+      "תחזוקה — עמיעד ספיר",
+      "תקלות ותחזוקה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "OXAZIF1AN4",
+    "product_family": "תחזוקה — פילטר אבנית בכניסה לבית",
+    "product_display_name": "פילטר אבנית — מסנן בכניסה לבית",
+    "category": "מניעת אבנית",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "תחזוקה — פילטר אבנית בכניסה לבית פילטר אבנית — מסנן בכניסה לבית פילטר אבנית — מסנן בכניסה לבית תקלות ותחזוקה מניעת אבנית",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "guide_slug_hints": {
+      "replace": "החלפת_פילטר_אבנית_בכניסה_לבית"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "OXAZIF1AN4",
+      "פילטר אבנית — מסנן בכניסה לבית",
+      "תחזוקה — פילטר אבנית בכניסה לבית",
+      "תקלות ותחזוקה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "H104",
+    "product_family": "תחזוקה — Everpure H-104",
+    "product_display_name": "Everpure H-104",
+    "category": "Everpure",
+    "data_main": "טיהור מים תת כיורי",
+    "data_search": "תחזוקה — everpure h-104 everpure h-104 everpure h-104 טיהור מים תת כיורי everpure",
+    "available_guide_types": [
+      "replace"
+    ],
+    "guide_urls": {
+      "replace": "https://www.merital.co.il/page/תחזוקהEverpure_H-104"
+    },
+    "guide_slug_hints": {
+      "replace": "תחזוקהEverpure_H-104"
+    },
+    "purchase_urls": [],
+    "matching_aliases": [
+      "Everpure H-104",
+      "H104",
+      "טיהור מים תת כיורי",
+      "תחזוקה — Everpure H-104"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  },
+  {
+    "sku": "OMNIPURE_K2551",
+    "product_family": "חיבור סנן קו",
+    "product_display_name": "סנן קו Omnipure K2551",
+    "category": "חיבור סנן קו",
+    "data_main": "תקלות ותחזוקה",
+    "data_search": "חיבור סנן קו סנן קו omnipure k2551 סנן קו omnipure k2551 תקלות ותחזוקה חיבור סנן קו",
+    "available_guide_types": [
+      "install"
+    ],
+    "guide_urls": {
+      "install": "https://www.merital.co.il/page/חיבור_מסנן_קו"
+    },
+    "guide_slug_hints": {
+      "install": "חיבור_מסנן_קו"
+    },
+    "purchase_urls": [
+      "https://www.merital.co.il/p/OMNIPURE_K2551"
+    ],
+    "matching_aliases": [
+      "OMNIPURE_K2551",
+      "חיבור סנן קו",
+      "סנן קו Omnipure K2551",
+      "תקלות ותחזוקה"
+    ],
+    "source": "https://crm.merital.co.il/guides/"
+  }
+]

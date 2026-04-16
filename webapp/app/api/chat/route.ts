@@ -2,6 +2,13 @@ import type { NextRequest } from 'next/server';
 import { route } from '@/lib/router';
 import { loadConversation, saveConversationTurn } from '@/lib/conversation/state';
 import type { Channel } from '@/lib/conversation/state';
+import { initLangfuse } from '@/lib/telemetry/langfuse-init';
+
+// Initialize Langfuse OTel SDK on cold start. The init is idempotent — it
+// uses an internal sdkStarted flag so subsequent calls are no-ops. Required
+// so demo traffic produces traces in Langfuse the same way the WhatsApp
+// poller does.
+initLangfuse();
 
 interface ChatRequestBody {
   chat_id?: unknown;

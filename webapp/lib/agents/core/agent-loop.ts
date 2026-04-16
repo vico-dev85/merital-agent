@@ -30,12 +30,16 @@ export async function runAgent(params: {
   linkedProductSkus: string[];
   config: StoreConfig;
   systemPrompt: string;
+  activeFamilyId?: string | null;
+  chatId?: string;
+  customerName?: string | null;
 }): Promise<RunAgentResult> {
   const started = Date.now();
 
   const execState: ToolExecutionContext = {
     priorQueryEmbeddings: new Map(),
     queriesTriedThisTurn: [],
+    activeFamilyId: params.activeFamilyId,
   };
 
   const tools = buildTools(params.config, execState) as unknown as ToolSet;
@@ -58,6 +62,11 @@ export async function runAgent(params: {
         tenantId: params.config.id,
         activeProductSku: params.activeProductSku ?? 'none',
         linkedCount: params.linkedProductSkus.length,
+        activeFamilyId: params.activeFamilyId ?? 'none',
+        // Langfuse OTel attributes — MUST use these exact dotted keys
+        // so LangfuseSpanProcessor recognizes them for session/user grouping.
+        'langfuse.session.id': params.chatId ?? 'unknown',
+        'langfuse.user.id': params.customerName ?? params.chatId ?? 'anonymous',
       },
     },
   });
@@ -112,7 +121,8 @@ function findTopSearchResult(
     const toolResults = (step as { toolResults?: Array<{ result?: unknown }> }).toolResults ?? [];
     for (let i = 0; i < toolCalls.length; i++) {
       if (toolCalls[i].toolName !== 'search_products') continue;
-      const res = toolResults[i]?.result as { status?: string; results?: Array<{ id: string; score?: number }> } | undefined;
+      const raw = toolResults[i] as { result?: unknown; output?: unknown } | undefined;
+      const res = (raw?.output ?? raw?.result) as { status?: string; results?: Array<{ id: string; score?: number }> } | undefined;
       if (res?.status !== 'ok' || !res.results || res.results.length === 0) continue;
       // Return the highest-scored result (results are already sorted by rerank score)
       return res.results[0].id;
@@ -128,13 +138,14 @@ function extractSteps(result: Awaited<ReturnType<typeof generateText>>): AgentSt
     const toolResults = (step as { toolResults?: unknown[] }).toolResults ?? [];
     for (let i = 0; i < toolCalls.length; i++) {
       const call = toolCalls[i] as { toolName?: string; args?: unknown };
-      const resolved = toolResults[i] as { result?: unknown } | undefined;
+      const resolved = toolResults[i] as { result?: unknown; output?: unknown } | undefined;
+      const toolOutput = resolved?.output ?? resolved?.result;
       steps.push({
         kind: 'tool_call',
         name: call.toolName ?? 'unknown',
         args: call.args,
-        result: resolved?.result
-          ? ({ ok: true, data: resolved.result } as const)
+        result: toolOutput !== undefined && toolOutput !== null
+          ? ({ ok: true, data: toolOutput } as const)
           : ({ ok: false, error: 'no_result' } as const),
         durationMs: 0,
       });

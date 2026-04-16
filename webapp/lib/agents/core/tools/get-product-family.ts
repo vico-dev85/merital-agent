@@ -1,7 +1,7 @@
 import { tool } from 'ai';
 import { z } from 'zod';
 import type { StoreConfig } from '../types';
-import { loadProductFamilies, type ProductFamilyItem } from '../../tenants/merital/product-families-loader';
+import { loadProductKnowledge } from '../../tenants/merital/product-knowledge-loader';
 
 const FAMILY_IDS = [
   'tami4_primo',
@@ -30,43 +30,43 @@ const FamilyParams = z.object({
 
 type FamilyArgs = z.infer<typeof FamilyParams>;
 
-function formatItem(item: ProductFamilyItem) {
-  return {
-    sku: item.sku,
-    title: item.title,
-    distinguishing: item.distinguishing ?? '',
-  };
-}
-
 export function buildGetProductFamilyTool(_config: StoreConfig) {
   return tool({
     description: [
-      `Get all products in a specific brand/family (e.g., 'tami4_primo' returns all Tami4 Primo replacement filters/parts).`,
-      `Use this when the customer mentions a specific system they own or a brand line.`,
-      `Returns the disambiguation_question — ask it to narrow down when multiple replacement options exist.`,
-      `Much better than search_products for 'I have X, what do you have for it' queries.`,
+      `Get product family with a curated RECOMMENDATION MENU.`,
+      `Returns recommendation_menu — a list of recommendation slots (filter_only, set_with_uv, annual_set, uv_lamp, bypass, faucet).`,
+      `Each slot has: label_he, when_to_choose, default_product (with real price), alternatives.`,
+      `Match customer intent to the RIGHT SLOT: "just filter" → filter_only, "with lamp" → set_with_uv, "yearly set" → annual_set.`,
+      `When intent is clear → pick the slot, recommend default_product with [[PRODUCT:SKU]] token.`,
+      `When intent is unclear → recommend hero_product (the most popular default).`,
+      `CRITICAL: Use prices from this tool. Do NOT invent prices.`,
+      `guides[] has installation guide links — mention when customer asks about installation.`,
+      `also_compatible_with[] lists other product families that share compatible parts — use it for cross-compatibility questions like "does this fit my X too?"`,
     ].join(' '),
     inputSchema: FamilyParams,
     execute: async ({ family_id }: FamilyArgs) => {
-      const { families } = loadProductFamilies();
-      const family = families[family_id];
+      const families = loadProductKnowledge();
+      const family = families.get(family_id);
       if (!family) {
         return {
           ok: false,
           error: 'family_not_found',
-          hint: `family_id "${family_id}" not present in product-relationships.yaml`,
+          hint: `family_id "${family_id}" not in product-knowledge.json`,
         };
       }
+
       return {
         ok: true,
         data: {
           family_id: family.family_id,
           family_name_he: family.family_name_he,
-          total_products: family.total_products_in_catalog,
-          main_units: family.main_units.map(formatItem),
-          replacement_parts: family.replacement_parts.map(formatItem),
-          accessories: family.accessories.map(formatItem),
-          disambiguation_question: family.disambiguation_question,
+          hero_product: family.hero_product,
+          recommendation_menu: family.recommendation_menu,
+          guides: family.guides,
+          total_products: family.products.length,
+          also_compatible_with: family.compatibility_families.length > 0
+            ? family.compatibility_families
+            : undefined,
         },
       };
     },

@@ -69,7 +69,7 @@ export function buildGetProductDetailsTool(config: StoreConfig) {
           product_type: data.product_type ?? 'unknown',
           price_ils: price ? Number(price) : null,
           stock: data.stock ?? null,
-          url: data.permalink_url ? `https://www.${config.domain}/p/${data.permalink_url}` : '',
+          url: data.permalink_url ? `https://www.${config.domain}/${data.permalink_url.startsWith('page/') ? data.permalink_url : `p/${data.permalink_url}`}` : '',
         },
       };
     },

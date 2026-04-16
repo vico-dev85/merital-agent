@@ -55,6 +55,9 @@ next-env.d.ts
 # Test artifacts (regenerate on demand)
 test-reports/
 
+# Raw scraped HTML (regenerate on demand). Extracted JSON is committed.
+webapp/scraped-site/raw/
+
 # Temporary files
 tmp/
 temp/
@@ -63,3 +66,11 @@ temp/
 # OpenAI / local AI runtime artifacts
 .openai/
 .ai-cache/
+
+# Private customer chat exports (phone numbers in filenames)
+New folder/
+
+# Accidental files / debug artifacts
+webapp/npx
+webapp/knowledge-dump.txt
+webapp/mig-test-results.txt

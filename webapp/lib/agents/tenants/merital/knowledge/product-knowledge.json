@@ -1,0 +1,4411 @@
+[
+  {
+    "family_id": "tami4_primo",
+    "family_name_he": "תמי 4 פרימו",
+    "hero_product": {
+      "sku": "Z3IY86D2SW",
+      "title": "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל",
+      "price_ils": 399,
+      "item_type": "set_with_uv"
+    },
+    "products": [
+      {
+        "sku": "C729H2F5HI",
+        "title": "זוג מסנים FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 419,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "LK3OOZ2CSA",
+        "title": "מנורת UV מקורית לתמי4 פמילי / פרימו / באבל-בר / Edge",
+        "price_ils": 250,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "AX78A1ZMSP",
+        "title": "מנורת UV תואמת לתמי4 פמילי / פרימו / באבל-בר",
+        "price_ils": 199,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "FPB",
+        "title": "מסנן FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 219,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "Z3IY86D2SW",
+        "title": "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 399,
+        "item_type": "set_with_uv",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "FRP0DFGIG5",
+        "title": "סט מקורי לתמי4 (פילטר MAZE ונורה) פרימו / פמלי / באבל בר / Edge",
+        "price_ils": 450,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "QULITC6H6P",
+        "title": "סט שנתי - זוז מסננים FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 575,
+        "item_type": "annual_set",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "tami4wo2",
+        "title": "מעקף וערכת החלפה שנתית תואם תמי4 (פרימו / פמלי) - זוג",
+        "price_ils": 215,
+        "item_type": "bypass",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "E79HC5L8KO",
+        "title": "ברז חשמלי יחיד לתמי 4 (פמלי / פרימו) - חלקי חילוף לתמי4",
+        "price_ils": 150,
+        "item_type": "faucet",
+        "youtube_url": "https://www.youtube.com/watch?v=vM6FXErlQ0E&ab_channel=%D7%99%D7%95%D7%A0%D7%99-%D7%AA%D7%9E%D7%994%D7%A2%D7%A9%D7%94%D7%91%D7%A2%D7%A6%D7%9E%D7%9A",
+        "stock": null,
+        "distinguishing": "ברז חשמלי, ברז יחיד"
+      },
+      {
+        "sku": "J2TQKWM1ED",
+        "title": "ברז חשמלי כפול לתמי 4 (פמלי / פרימו) - חלקי חילוף לתמי4",
+        "price_ils": 199,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "ברז חשמלי, ברז כפול"
+      },
+      {
+        "sku": "46V3343NOT",
+        "title": "חידוש מערכת מזיגה (פיה וצינור) וסורג לפרימו",
+        "price_ils": 209,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/njyJLQDjMMM?si=goxeKDr7vsvgRofC",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TSPQI9RVK7",
+        "title": "חידוש סורג לתמי4 פרימו - חלקי חילוף לתמי4",
+        "price_ils": 69,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/njyJLQDjMMM?si=goxeKDr7vsvgRofC",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "EGNHAP4MEN",
+        "title": "חידוש פיה וסורג לתמי4 פרימו - חלקי חילוף לתמי4",
+        "price_ils": 129,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/njyJLQDjMMM?si=goxeKDr7vsvgRofC",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "ANLZF6KJF7",
+        "title": "כפתורים לתמי4 פרימו - מבחר צבעים - חלקי חילוף לתמי4",
+        "price_ils": 149,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "KUVMVTBLVV",
+        "title": "מאוורר למתקן תמי 4 פרימו / פמלי - חלקי חילוף לתמי4",
+        "price_ils": 139,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "0Q33WSTDVE",
+        "title": "חידוש חזית פנל קדמי אובלי אפור תמי4 פרימו - כולל פיה, מגש וקולט טיפות",
+        "price_ils": 299,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=UWBVv6ZRFrY",
+        "stock": 3,
+        "distinguishing": ""
+      },
+      {
+        "sku": "B6RST7BWYW",
+        "title": "מתאם מעקף לתמי4 (פרימו / פמלי / באבל-בר) - פילטרים לתמי4",
+        "price_ils": 70,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "מתאם / אדפטור"
+      },
+      {
+        "sku": "AHDGDMMMRE",
+        "title": "ספק כח שנאי תמי 4 פרימו / פמלי - חלקי חילוף לתמי4",
+        "price_ils": 140,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=NPt8KRP5WhM",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "0MJT2CU71L",
+        "title": "פיה לתמי4 פרימו - חלקי חילוף לתמי4 | מריטל טיהור מים",
+        "price_ils": 69,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/njyJLQDjMMM?si=goxeKDr7vsvgRofC",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "BHV5PWREH4",
+        "title": "פקק שחור מבחנה למיכל מים קרים – תמי 4 פמילי ופרימו",
+        "price_ils": 110,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/shorts/HL-0VTe9bWU",
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "C7ENYNK6FS",
+        "title": "צינור פיה לתמי 4 פרימו - חלקי חילוף לתמי4",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/2MYuFNghsh8?si=NbOVsVdhU-0Nauef",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "5UKY82Y4WB",
+        "title": "רגש קור לתמי4 פרימו / פמילי / באבל-בר / Edge",
+        "price_ils": 109,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=FZe2i7thyxI",
+        "stock": null,
+        "distinguishing": "מעמד / כן"
+      },
+      {
+        "sku": "JNJ43LBUF4",
+        "title": "שסתום שחרור אוויר לתמי 4 – פמילי, פמילי טאצ' ופרימו",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=ozVbmF51XQ4",
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_tami4_self",
+        "title_he": "התקנה עצמית של תמי 4 (פמלי/פרימו)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "id": "install_mini_bar",
+        "title_he": "מדריך התקנה עצמי למיני בר מים",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "id": "replace_mini_bar_compact_filter",
+        "title_he": "החלפת פילטרים למיני בר קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98"
+      },
+      {
+        "id": "replace_inline_line_filter",
+        "title_he": "מדריך החלפת פילטר קו (חיבור מהיר)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "tami4_generic",
+      "tami4_bubblebar",
+      "tami4_edge",
+      "microfilter",
+      "tami4_family",
+      "omnipure",
+      "rop_domo"
+    ]
+  },
+  {
+    "family_id": "tami4_family",
+    "family_name_he": "תמי 4 פמלי",
+    "hero_product": {
+      "sku": "Z3IY86D2SW",
+      "title": "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל",
+      "price_ils": 399,
+      "item_type": "set_with_uv"
+    },
+    "products": [
+      {
+        "sku": "C729H2F5HI",
+        "title": "זוג מסנים FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 419,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "FPB",
+        "title": "מסנן FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 219,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "Z3IY86D2SW",
+        "title": "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 399,
+        "item_type": "set_with_uv",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "FRP0DFGIG5",
+        "title": "סט מקורי לתמי4 (פילטר MAZE ונורה) פרימו / פמלי / באבל בר / Edge",
+        "price_ils": 450,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "QULITC6H6P",
+        "title": "סט שנתי - זוז מסננים FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 575,
+        "item_type": "annual_set",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "tami4wo2",
+        "title": "מעקף וערכת החלפה שנתית תואם תמי4 (פרימו / פמלי) - זוג",
+        "price_ils": 215,
+        "item_type": "bypass",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "E79HC5L8KO",
+        "title": "ברז חשמלי יחיד לתמי 4 (פמלי / פרימו) - חלקי חילוף לתמי4",
+        "price_ils": 150,
+        "item_type": "faucet",
+        "youtube_url": "https://www.youtube.com/watch?v=vM6FXErlQ0E&ab_channel=%D7%99%D7%95%D7%A0%D7%99-%D7%AA%D7%9E%D7%994%D7%A2%D7%A9%D7%94%D7%91%D7%A2%D7%A6%D7%9E%D7%9A",
+        "stock": null,
+        "distinguishing": "ברז חשמלי, ברז יחיד"
+      },
+      {
+        "sku": "J2TQKWM1ED",
+        "title": "ברז חשמלי כפול לתמי 4 (פמלי / פרימו) - חלקי חילוף לתמי4",
+        "price_ils": 199,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "ברז חשמלי, ברז כפול"
+      },
+      {
+        "sku": "KUVMVTBLVV",
+        "title": "מאוורר למתקן תמי 4 פרימו / פמלי - חלקי חילוף לתמי4",
+        "price_ils": 139,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "B6RST7BWYW",
+        "title": "מתאם מעקף לתמי4 (פרימו / פמלי / באבל-בר) - פילטרים לתמי4",
+        "price_ils": 70,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "מתאם / אדפטור"
+      },
+      {
+        "sku": "AHDGDMMMRE",
+        "title": "ספק כח שנאי תמי 4 פרימו / פמלי - חלקי חילוף לתמי4",
+        "price_ils": 140,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=NPt8KRP5WhM",
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_tami4_self",
+        "title_he": "התקנה עצמית של תמי 4 (פמלי/פרימו)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "id": "install_mini_bar",
+        "title_he": "מדריך התקנה עצמי למיני בר מים",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "id": "replace_mini_bar_compact_filter",
+        "title_he": "החלפת פילטרים למיני בר קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98"
+      },
+      {
+        "id": "replace_inline_line_filter",
+        "title_he": "מדריך החלפת פילטר קו (חיבור מהיר)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "tami4_primo",
+      "tami4_generic",
+      "microfilter",
+      "tami4_bubblebar",
+      "tami4_edge",
+      "omnipure"
+    ]
+  },
+  {
+    "family_id": "tami4_bubblebar",
+    "family_name_he": "תמי 4 באבל בר",
+    "hero_product": {
+      "sku": "QULITC6H6P",
+      "title": "סט שנתי - זוז מסננים FPB ומנורה התואם פרימו / פמלי / באבל",
+      "price_ils": 575,
+      "item_type": "annual_set"
+    },
+    "products": [
+      {
+        "sku": "C729H2F5HI",
+        "title": "זוג מסנים FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 419,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "LK3OOZ2CSA",
+        "title": "מנורת UV מקורית לתמי4 פמילי / פרימו / באבל-בר / Edge",
+        "price_ils": 250,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "AX78A1ZMSP",
+        "title": "מנורת UV תואמת לתמי4 פמילי / פרימו / באבל-בר",
+        "price_ils": 199,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "FPB",
+        "title": "מסנן FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 219,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "Z3IY86D2SW",
+        "title": "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 399,
+        "item_type": "set_with_uv",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "FRP0DFGIG5",
+        "title": "סט מקורי לתמי4 (פילטר MAZE ונורה) פרימו / פמלי / באבל בר / Edge",
+        "price_ils": 450,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "QULITC6H6P",
+        "title": "סט שנתי - זוז מסננים FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 575,
+        "item_type": "annual_set",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "B6RST7BWYW",
+        "title": "מתאם מעקף לתמי4 (פרימו / פמלי / באבל-בר) - פילטרים לתמי4",
+        "price_ils": 70,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "מתאם / אדפטור"
+      },
+      {
+        "sku": "EB0M5087YH",
+        "title": "ספק כח שנאי תמי 4 באבל בר - חלקי חילוף לתמי4",
+        "price_ils": 189,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=NPt8KRP5WhM",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "G2Q33UUR66",
+        "title": "מאוורר למתקן תמי 4 באבל בר - חלקי חילוף לתמי4",
+        "price_ils": 139,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "21V5KWGKBG",
+        "title": "צינור פיה לתמי 4 באבל בר - חלקי חילוף לתמי4",
+        "price_ils": 119,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "5UKY82Y4WB",
+        "title": "רגש קור לתמי4 פרימו / פמילי / באבל-בר / Edge",
+        "price_ils": 109,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=FZe2i7thyxI",
+        "stock": null,
+        "distinguishing": "מעמד / כן"
+      },
+      {
+        "sku": "KDGE2H3HSZ",
+        "title": "שסתום שחרור אויר תמי 4 באבל בר - חלקי חילוף לתמי4",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/76xSkByIBSo?si=iSALBpsZ10l250HL",
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_tami4_self",
+        "title_he": "התקנה עצמית של תמי 4 (פמלי/פרימו)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "id": "install_mini_bar",
+        "title_he": "מדריך התקנה עצמי למיני בר מים",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "id": "replace_mini_bar_compact_filter",
+        "title_he": "החלפת פילטרים למיני בר קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98"
+      },
+      {
+        "id": "replace_inline_line_filter",
+        "title_he": "מדריך החלפת פילטר קו (חיבור מהיר)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "tami4_primo",
+      "tami4_generic",
+      "tami4_edge",
+      "tami4_family",
+      "omnipure",
+      "microfilter",
+      "rop_domo"
+    ]
+  },
+  {
+    "family_id": "tami4_edge",
+    "family_name_he": "תמי 4 אדג'",
+    "hero_product": {
+      "sku": "FRP0DFGIG5",
+      "title": "סט מקורי לתמי4 (פילטר MAZE ונורה) פרימו / פמלי / באבל בר / Edge",
+      "price_ils": 450,
+      "item_type": "uv_lamp"
+    },
+    "products": [
+      {
+        "sku": "WYNQR6JYV0",
+        "title": "ברז מים חם / קר להחלפה בתמי 4 אדג Edge - חלקי חילוף לתמי4",
+        "price_ils": 249,
+        "item_type": "faucet",
+        "youtube_url": "https://www.youtube.com/watch?v=vM6FXErlQ0E&ab_channel=%D7%99%D7%95%D7%A0%D7%99-%D7%AA%D7%9E%D7%994%D7%A2%D7%A9%D7%94%D7%91%D7%A2%D7%A6%D7%9E%D7%9A",
+        "stock": 0,
+        "distinguishing": "ברז מים"
+      },
+      {
+        "sku": "NRNKJDXEBK",
+        "title": "מנורת UV לתמי4 Edge - פילטרים לתמי4 | מריטל טיהור מים",
+        "price_ils": 250,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV, דגם מיקרו"
+      },
+      {
+        "sku": "LK3OOZ2CSA",
+        "title": "מנורת UV מקורית לתמי4 פמילי / פרימו / באבל-בר / Edge",
+        "price_ils": 250,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "FRP0DFGIG5",
+        "title": "סט מקורי לתמי4 (פילטר MAZE ונורה) פרימו / פמלי / באבל בר / Edge",
+        "price_ils": 450,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "2UNAFW0YXJ",
+        "title": "פילטר ונורה לתמי4 Edge - שונות | מריטל טיהור מים",
+        "price_ils": 450,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": ""
+      },
+      {
+        "sku": "V57JHS257W",
+        "title": "פילטר MAZE מקורי לתמי4 Edge - שונות | מריטל טיהור מים",
+        "price_ils": 250,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": ""
+      },
+      {
+        "sku": "MH9QRXXMXF",
+        "title": "רגש קור לתמי4 Edge - חלקי חילוף לתמי4 | מריטל טיהור מים",
+        "price_ils": 119,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=FZe2i7thyxI",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "5UKY82Y4WB",
+        "title": "רגש קור לתמי4 פרימו / פמילי / באבל-בר / Edge",
+        "price_ils": 109,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=FZe2i7thyxI",
+        "stock": null,
+        "distinguishing": "מעמד / כן"
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_tami4_self",
+        "title_he": "התקנה עצמית של תמי 4 (פמלי/פרימו)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "id": "install_mini_bar",
+        "title_he": "מדריך התקנה עצמי למיני בר מים",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "id": "replace_mini_bar_compact_filter",
+        "title_he": "החלפת פילטרים למיני בר קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98"
+      },
+      {
+        "id": "replace_inline_line_filter",
+        "title_he": "מדריך החלפת פילטר קו (חיבור מהיר)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "tami4_primo",
+      "tami4_generic",
+      "microfilter",
+      "tami4_bubblebar",
+      "tami4_family",
+      "rop_domo"
+    ]
+  },
+  {
+    "family_id": "tami4_generic",
+    "family_name_he": "תמי 4 (כללי)",
+    "hero_product": {
+      "sku": "Z3IY86D2SW",
+      "title": "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל",
+      "price_ils": 399,
+      "item_type": "set_with_uv"
+    },
+    "products": [
+      {
+        "sku": "37TM400",
+        "title": "SmartFilter תואם תמי 4 - דגם חדש - פילטרים לתמי4",
+        "price_ils": 199,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו, מעמד / כן"
+      },
+      {
+        "sku": "WYNQR6JYV0",
+        "title": "ברז מים חם / קר להחלפה בתמי 4 אדג Edge - חלקי חילוף לתמי4",
+        "price_ils": 249,
+        "item_type": "faucet",
+        "youtube_url": "https://www.youtube.com/watch?v=vM6FXErlQ0E&ab_channel=%D7%99%D7%95%D7%A0%D7%99-%D7%AA%D7%9E%D7%994%D7%A2%D7%A9%D7%94%D7%91%D7%A2%D7%A6%D7%9E%D7%9A",
+        "stock": 0,
+        "distinguishing": "ברז מים"
+      },
+      {
+        "sku": "V4FMQO14JV",
+        "title": "התקנת מיני בר מים - תיקונים ותחזוקת מערכות טיהור מים",
+        "price_ils": 349,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 10,
+        "distinguishing": "מאושר לשבת (צומת)"
+      },
+      {
+        "sku": "UNNFJAKH4W",
+        "title": "התקנת מיני בר תמי4 - תיקונים ותחזוקת מערכות טיהור מים",
+        "price_ils": 299,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": "מעמד / כן"
+      },
+      {
+        "sku": "YGL79FJML7",
+        "title": "התקנת מערכת טיהור מים - תיקונים ותחזוקת מערכות טיהור מים",
+        "price_ils": 349,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "C729H2F5HI",
+        "title": "זוג מסנים FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 419,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "BU672RRHTO",
+        "title": "זוג מסננים פחם תואם תמי 4 מתחת לכיור | מריטל טיהור מים",
+        "price_ils": 200,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "WY83KFSMDM",
+        "title": "זוג מסננים פילטר פנימי תואם תמי 4 - פילטרים לתמי4",
+        "price_ils": 349,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מיקרו, דגם Crystal"
+      },
+      {
+        "sku": "OVB35C99FV",
+        "title": "קפסולה רב פעמית לניקוי אבנית לתמי4 - פילטרים לתמי4",
+        "price_ils": 109,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=O0vfA2e9yOE",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "NRNKJDXEBK",
+        "title": "מנורת UV לתמי4 Edge - פילטרים לתמי4 | מריטל טיהור מים",
+        "price_ils": 250,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV, דגם מיקרו"
+      },
+      {
+        "sku": "LK3OOZ2CSA",
+        "title": "מנורת UV מקורית לתמי4 פמילי / פרימו / באבל-בר / Edge",
+        "price_ils": 250,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "AX78A1ZMSP",
+        "title": "מנורת UV תואמת לתמי4 פמילי / פרימו / באבל-בר",
+        "price_ils": 199,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "HQPGOODXZJ",
+        "title": "מנורת UV תואמת מיני בר תמי4 - פילטרים לתמי4",
+        "price_ils": 199,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 3,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "FPB",
+        "title": "מסנן FPB התואם פרימו / פמלי / באבל - פילטרים לתמי4",
+        "price_ils": 219,
+        "item_type": "filter_only",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "מסנן FPB (פחם דחוס), מסנן פחם"
+      },
+      {
+        "sku": "FDHMVP4RA5",
+        "title": "מסנן פילטר פנימי תואם תמי 4 - פילטרים לתמי4",
+        "price_ils": 189,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם Crystal"
+      },
+      {
+        "sku": "tami4wo1",
+        "title": "מעקף וערכת החלפה תואם תמי4 עם תו תקן - פילטרים לתמי4",
+        "price_ils": 169,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "XCEX3GWKF0",
+        "title": "מעקף לתמי4, מסיר אבנית ופילטר עם תו תקן - פילטרים לתמי4",
+        "price_ils": 220,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "F3030",
+        "title": "מעקפיון - מעקף לתמי4 בשילוב הסרת אבנית - פילטרים לתמי4",
+        "price_ils": 109,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=O0vfA2e9yOE",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "A6WHWNWVX8",
+        "title": "מעקפיון (כולל טיפול באבנית) ופילטר חיצוני עם תו תקן לתמי4",
+        "price_ils": 189,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "1D8KMTRGX7",
+        "title": "מנורת UV לטיהור מים (נורה בלבד) - פילטרים ומסננים",
+        "price_ils": 199,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": 92,
+        "distinguishing": "כולל נורת UV, מעמד / כן"
+      },
+      {
+        "sku": "EU6NL8BD4W",
+        "title": "זוג סננים פחם ומנורה לתמי 4 תת כיורי - סט לשנה",
+        "price_ils": 350,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": "כולל נורת UV, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "Z3IY86D2SW",
+        "title": "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 399,
+        "item_type": "set_with_uv",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "FRP0DFGIG5",
+        "title": "סט מקורי לתמי4 (פילטר MAZE ונורה) פרימו / פמלי / באבל בר / Edge",
+        "price_ils": 450,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "YWP36KEBA7",
+        "title": "סט פילטר ומנורה תואמים תמי4 - פילטרים לתמי4",
+        "price_ils": 389,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": 73,
+        "distinguishing": "כולל נורת UV, דגם מיקרו, דגם Crystal"
+      },
+      {
+        "sku": "QULITC6H6P",
+        "title": "סט שנתי - זוז מסננים FPB ומנורה התואם פרימו / פמלי / באבל",
+        "price_ils": 575,
+        "item_type": "annual_set",
+        "youtube_url": "https://youtube.com/shorts/NbYFqKYdalk?feature=share",
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), כולל נורת UV, מסנן FPB (פחם דחוס)"
+      },
+      {
+        "sku": "VYWZE7SLK9",
+        "title": "סט שנתי - זוג סננים ומנורה תואמים תמי4 - פילטרים לתמי4",
+        "price_ils": 539,
+        "item_type": "annual_set",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), דגם מיקרו, דגם Crystal"
+      },
+      {
+        "sku": "O0BRQNZFRU",
+        "title": "סנן פחם בלוק לתמי4 בייסיק - פילטרים לתמי4",
+        "price_ils": 89,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "7XKEFRTY03",
+        "title": "ערכה להתקנה עצמית לתמי4 + פילטר תואם והוראות התקנה",
+        "price_ils": 309,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, ברז מים, מתאם / אדפטור"
+      },
+      {
+        "sku": "K9FL5NN3VL",
+        "title": "ערכה שנתית - זוג פילטר חיצוני ומנורה - פילטרים לתמי4",
+        "price_ils": 379,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, דגם Crystal"
+      },
+      {
+        "sku": "2JSCGLW7N1",
+        "title": "ערכה שנתית - שני פילטרים, מעקף ומנורה מקורית",
+        "price_ils": 399,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, דגם Crystal"
+      },
+      {
+        "sku": "XPCSAMNC1Q",
+        "title": "בית פיה לתמי 4 פמילי ופמילי טאצ - חלקי חילוף לתמי4",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=3XtjBTQbHHk",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "O9P2XFG6YB",
+        "title": "ברז הזנה",
+        "price_ils": 45,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "UNC30PNWZG",
+        "title": "ברז הזנה מפצל",
+        "price_ils": 50,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "E79HC5L8KO",
+        "title": "ברז חשמלי יחיד לתמי 4 (פמלי / פרימו) - חלקי חילוף לתמי4",
+        "price_ils": 150,
+        "item_type": "faucet",
+        "youtube_url": "https://www.youtube.com/watch?v=vM6FXErlQ0E&ab_channel=%D7%99%D7%95%D7%A0%D7%99-%D7%AA%D7%9E%D7%994%D7%A2%D7%A9%D7%94%D7%91%D7%A2%D7%A6%D7%9E%D7%9A",
+        "stock": null,
+        "distinguishing": "ברז חשמלי, ברז יחיד"
+      },
+      {
+        "sku": "J2TQKWM1ED",
+        "title": "ברז חשמלי כפול לתמי 4 (פמלי / פרימו) - חלקי חילוף לתמי4",
+        "price_ils": 199,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "ברז חשמלי, ברז כפול"
+      },
+      {
+        "sku": "34R04WWZ6Q",
+        "title": "ברז מים לתמי4 תת כיורי - חלקי חילוף לתמי4",
+        "price_ils": 150,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": "ברז חשמלי, ברז מים, דגם פרו"
+      },
+      {
+        "sku": "6ZZEQ5UZIN",
+        "title": "זוג מתאמים לצינור 6 ממ ל 8 ממ (לחיבור לתמי4)",
+        "price_ils": 25,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מתאם / אדפטור"
+      },
+      {
+        "sku": "46V3343NOT",
+        "title": "חידוש מערכת מזיגה (פיה וצינור) וסורג לפרימו",
+        "price_ils": 209,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/njyJLQDjMMM?si=goxeKDr7vsvgRofC",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TSPQI9RVK7",
+        "title": "חידוש סורג לתמי4 פרימו - חלקי חילוף לתמי4",
+        "price_ils": 69,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/njyJLQDjMMM?si=goxeKDr7vsvgRofC",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "EGNHAP4MEN",
+        "title": "חידוש פיה וסורג לתמי4 פרימו - חלקי חילוף לתמי4",
+        "price_ils": 129,
+        "item_type": "other",
+        "youtube_url": "https://youtube.com/shorts/njyJLQDjMMM?si=goxeKDr7vsvgRofC",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "S5CO1LRZ5T",
+        "title": "יחידת ניקוי אבנית חיצונית לתמי4 - צינור 8 מ״מ",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "ANLZF6KJF7",
+        "title": "כפתורים לתמי4 פרימו - מבחר צבעים - חלקי חילוף לתמי4",
+        "price_ils": 149,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "KUVMVTBLVV",
+        "title": "מאוורר למתקן תמי 4 פרימו / פמלי - חלקי חילוף לתמי4",
+        "price_ils": 139,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "78W3AEFSLA",
+        "title": "מחבר",
+        "price_ils": 12,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 64,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "FLCWNIJZIS",
+        "title": "מחבר מהיר לחיבור צינורות 8 - 10 מ",
+        "price_ils": 19,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "L8XHA9CCLG",
+        "title": "זוג מחבר זווית",
+        "price_ils": 20,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "17GE0HOVY6",
+        "title": "מחבר זווית סילקון 8/8 למיכל מים חמים - חלקי חילוף לתמי4",
+        "price_ils": 19,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TJND1EDNEO",
+        "title": "זוג מחברים ישרים",
+        "price_ils": 15,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "2VN8T8S4YP",
+        "title": "מחבר מהיר ישר 6 מ",
+        "price_ils": 14,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "57UNJ1HREV",
+        "title": "מחבר מהיר ישר לצינור 8 או 6 מ",
+        "price_ils": 14,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "IBUWXI1EKJ",
+        "title": "מחבר מהיר ישר 8 מ",
+        "price_ils": 14,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "J7B4SXA386",
+        "title": "מיכל מים חמים – תמי 4 (1800W) - חלקי חילוף לתמי4",
+        "price_ils": 399,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "0Q33WSTDVE",
+        "title": "חידוש חזית פנל קדמי אובלי אפור תמי4 פרימו - כולל פיה, מגש וקולט טיפות",
+        "price_ils": 299,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=UWBVv6ZRFrY",
+        "stock": 3,
+        "distinguishing": ""
+      },
+      {
+        "sku": "X3YE1AJKYE",
+        "title": "מסנן וראש Everpure H-104 (ללא ברז) - Everpure",
+        "price_ils": 699,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "ברז מיקרו, דגם מיקרו"
+      },
+      {
+        "sku": "B6RST7BWYW",
+        "title": "מתאם מעקף לתמי4 (פרימו / פמלי / באבל-בר) - פילטרים לתמי4",
+        "price_ils": 70,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "מתאם / אדפטור"
+      },
+      {
+        "sku": "YG1FOBX4PS",
+        "title": "ברז הזנה מפצל",
+        "price_ils": 45,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "0PHL3S2IDR",
+        "title": "מקטין לחץ למיני בר תמי4 - חלקי חילוף לתמי4",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם פרו"
+      },
+      {
+        "sku": "JGJVILQ7MI",
+        "title": "מתאם מסנן חיבור מהיר 6 ממ לצינור 8ממ | מריטל טיהור מים",
+        "price_ils": 14,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מתאם / אדפטור"
+      },
+      {
+        "sku": "2JXAUSLKXP",
+        "title": "מתאם מעקף לתמי4 ומתאמים לצינור 6 ל 8 מ",
+        "price_ils": 80,
+        "item_type": "bypass",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "מאושר לשבת (צומת), מתאם / אדפטור"
+      },
+      {
+        "sku": "EB0M5087YH",
+        "title": "ספק כח שנאי תמי 4 באבל בר - חלקי חילוף לתמי4",
+        "price_ils": 189,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=NPt8KRP5WhM",
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_tami4_self",
+        "title_he": "התקנה עצמית של תמי 4 (פמלי/פרימו)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%A2%D7%A6%D7%9E%D7%99%D7%AA_%D7%A9%D7%9C_%D7%AA%D7%9E%D7%994"
+      },
+      {
+        "id": "install_mini_bar",
+        "title_he": "מדריך התקנה עצמי למיני בר מים",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "id": "replace_mini_bar_compact_filter",
+        "title_he": "החלפת פילטרים למיני בר קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98"
+      },
+      {
+        "id": "replace_inline_line_filter",
+        "title_he": "מדריך החלפת פילטר קו (חיבור מהיר)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8"
+      },
+      {
+        "id": "replace_under_sink_filters_generic",
+        "title_he": "מדריך החלפת פילטרים למערכות טיהור מים תת-כיוריות",
+        "source_url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D-%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9E%D7%99%D7%9D-%D7%AA%D7%AA-%D7%9B%D7%99%D7%95%D7%A8%D7%99%D7%AA"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "tami4_primo",
+      "tami4_bubblebar",
+      "tami4_edge",
+      "microfilter",
+      "tami4_family",
+      "omnipure",
+      "rop_domo"
+    ]
+  },
+  {
+    "family_id": "rop_domo",
+    "family_name_he": "ROP DOMO (אוסמוזה)",
+    "hero_product": {
+      "sku": "LW066GTE9R",
+      "title": "אוסמוזה חשמלית ROP DOMO 500 - אוסמוזה חשמלית",
+      "price_ils": 1549,
+      "item_type": "filter_only"
+    },
+    "products": [
+      {
+        "sku": "meri3",
+        "title": "מערכת טיהור מים מריטל 3 שלבים - מערכות טיהור מים",
+        "price_ils": 349,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=oqq4ltdoWrw",
+        "stock": null,
+        "distinguishing": "סט פילטרים, מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "meri4uv",
+        "title": "מריטל UV - מערכת טיהור מים 4 שלבים כולל מנורת UV",
+        "price_ils": 799,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "כולל נורת UV, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "meri5usa",
+        "title": "מריטל 2+3 - מערכת טיהור מים 5 שלבים - USA",
+        "price_ils": 599,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, 5 שלבים"
+      },
+      {
+        "sku": "meri3usa",
+        "title": "מריטל 2+1 מערכת טיהור מים 3 שלבים USA | מריטל טיהור מים",
+        "price_ils": 399,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=oqq4ltdoWrw",
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "88",
+        "title": "מערכת טיהור מים מריטל 5 שלבים - טיהור מים",
+        "price_ils": 479,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "2N05LD89S7",
+        "title": "Aquaphor PRO M - מסננים לאוסמוזה הפוכה | מריטל טיהור מים",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם פרו"
+      },
+      {
+        "sku": "AF0BLDIQ3B",
+        "title": "מערכת תלת שלבית Aquaphor Crystal A - Aquaphor",
+        "price_ils": 489,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מעמד / כן, דגם Crystal"
+      },
+      {
+        "sku": "MicroFilterֹֹ_M9_3",
+        "title": "מערכת טיהור MicroFilter M9-F3 תלת שלבית - טיהור מים",
+        "price_ils": 599,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 67,
+        "distinguishing": "מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "avnitondual",
+        "title": "אבניתון כפול - מערכת דואלית לסינון וטיפול מאבנית",
+        "price_ils": 499,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 42,
+        "distinguishing": "דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "4RW23P61K4",
+        "title": "אוסמוזה הפוכה 100 Aquaphor OSMO PRO - אוסמוזה הפוכה",
+        "price_ils": 999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם בסיסי, דגם פרו"
+      },
+      {
+        "sku": "Z8S5SMPSMB",
+        "title": "אוסמוזה הפוכה 50 Aquaphor OSMO PRO - אוסמוזה הפוכה",
+        "price_ils": 820,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      },
+      {
+        "sku": "osmo6usa",
+        "title": "אוסמוזה הפוכה 6 שלבים אמריקאית USA - מריטל 6",
+        "price_ils": 1049,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=SW9V0TJjYVE",
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "HNI3ERYO4V",
+        "title": "אוסמוזה הפוכה MicroFilter U1 - אוסמוזה הפוכה",
+        "price_ils": 1199,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "DMFWBPKMF6",
+        "title": "אוסמוזה הפוכה קטנה בעולם Aquaphor RO-70S - אוסמוזה הפוכה",
+        "price_ils": 1099,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "LW066GTE9R",
+        "title": "אוסמוזה חשמלית ROP DOMO 500 - אוסמוזה חשמלית",
+        "price_ils": 1549,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם"
+      },
+      {
+        "sku": "Panamera",
+        "title": "בר מים פנמרה Klearbar Panamera - בר מים | מריטל טיהור מים",
+        "price_ils": 1690,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "JZ2QWBNM7O",
+        "title": "החלפה של 6 המסננים המערכת אוסמוזה USA | מריטל טיהור מים",
+        "price_ils": 549,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "WK1VORINK9",
+        "title": "ממברנה AQUAPHOR RO-100S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 399,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "0PSTNELL3A",
+        "title": "ממברנה למערכת Morion RO-101S - Aquaphor | מריטל טיהור מים",
+        "price_ils": 450,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 87,
+        "distinguishing": "עם ממברנה, דגם מיקרו"
+      },
+      {
+        "sku": "E4XPIO8PZ8",
+        "title": "מערכת 3 שלבי סינון למיני בר - פילטר קו - פילטרים ומסננים",
+        "price_ils": 219,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 85,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "144UF7OVFN",
+        "title": "מערכת טיהור MicroFilter M9-MF3Mg בתוספת מגנזיום",
+        "price_ils": 699,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 73,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, עם מגנזיום"
+      },
+      {
+        "sku": "6SVXDITEHP",
+        "title": "מערכת טיהור MicroFilter M9-F1 שלב אחד - טיהור מים",
+        "price_ils": 399,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 84,
+        "distinguishing": "ברז מיקרו, דגם מיקרו"
+      },
+      {
+        "sku": "IGCQZBPGWZ",
+        "title": "מערכת טיהור מים מריטל 2 שלבים - מערכות טיהור מים",
+        "price_ils": 299,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, ברז מיקרו"
+      },
+      {
+        "sku": "meri2usa",
+        "title": "מריטל 2 - מערכת טיהור מים 2 שלבים - USA | מריטל טיהור מים",
+        "price_ils": 349,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "meri4",
+        "title": "מערכת טיהור מים מריטל 4 - מערכות טיהור מים",
+        "price_ils": 399,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=WnNNc_zyANA",
+        "stock": null,
+        "distinguishing": "סט פילטרים, מסנן משקעים"
+      },
+      {
+        "sku": "V1WKHM3STT",
+        "title": "סנן 1 Aquaphor PRO - מסננים לאוסמוזה הפוכה",
+        "price_ils": 149,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "M7PJQ3PF59",
+        "title": "ערכת החלפה למערכת אוסמוזה קומפקטית - פילטרים ומסננים",
+        "price_ils": 190,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "37FR260A",
+        "title": "ערכת החלפת 3 סננים למערכת אוסמוזה U1 מיקרופילטר",
+        "price_ils": 299,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "81H8F19OCE",
+        "title": "ערכת החלפת 4 סננים למערכת אוסמוזה U1 מיקרופילטר",
+        "price_ils": 599,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "52XUB8H6CF",
+        "title": "פילטר למיני בר MicroFilter M9 - מסננים למיני בר",
+        "price_ils": 250,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 89,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם Crystal"
+      },
+      {
+        "sku": "3Z1671ZH7A",
+        "title": "2 סטים של מסננים למיני בר קומפקט - מסננים למיני בר קומפקט",
+        "price_ils": 449,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 12,
+        "distinguishing": "סט פילטרים, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "37FR241",
+        "title": "M9 - מסנן החלפה כחול - Microfilter - MicroFilter",
+        "price_ils": 129,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 98,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "filter_3",
+        "title": "ערכת החלפה למערכת 4 שלבים - סט פילטרים למערכת 3+1 שלבים",
+        "price_ils": 180,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=CRfU2DkZ_w4",
+        "stock": 119,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "Aquaeffect",
+        "title": "מסנן חלקיקים Aquaphor Aquaeffect - מניעת אבנית",
+        "price_ils": 249,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 79,
+        "distinguishing": "מסנן משקעים, דגם פרו"
+      },
+      {
+        "sku": "2ZUTDS4PNR",
+        "title": "בקבוק אישי עם פילטר מים Aquaphor City - Aquaphor",
+        "price_ils": 59,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "W0UB84D7Z4",
+        "title": "מסנן חלקיקים Aquaphor Aquaeffect משולב טיפול אבנית",
+        "price_ils": 269,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 79,
+        "distinguishing": "מסנן משקעים"
+      },
+      {
+        "sku": "Hydro_Cure_5M",
+        "title": "סנן עומק פוליפרופילן 5 מיקרון CLACK Hydro Cure ארה",
+        "price_ils": 50,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 55,
+        "distinguishing": "דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "37FR242A",
+        "title": "M9 - מסנן מגנזיום ירוק - Microfilter - MicroFilter",
+        "price_ils": 199,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 97,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "MicroFilter2010K",
+        "title": "פילטר מיקרופילטר MicroFilter 2010K - MicroFilter",
+        "price_ils": 80,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 60,
+        "distinguishing": "דגם מיקרו, דגם מתקדם, דגם Crystal"
+      },
+      {
+        "sku": "TKLVZMVBXN",
+        "title": "U1 -פילטר כחול - Microfilter - MicroFilter",
+        "price_ils": 129,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "DXSD6Z5AO9",
+        "title": "אבניתון USA משולב - סינון משקעים וטיפול באבנית",
+        "price_ils": 330,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 78,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "758L2JE1TV",
+        "title": "אבניתון USA בסיס - סינון משקעים (ללא סיליפוס)",
+        "price_ils": 320,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 79,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "filter_39",
+        "title": "זוג מסננים ומנורת UV למיני בר קומפקט | מריטל טיהור מים",
+        "price_ils": 369,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "כולל נורת UV, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "D2PQP5B6R1",
+        "title": "זוג ראשים לסנן M9 מיקרופלטר - MicroFilter",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "3LRQQMZEOG",
+        "title": "מינרליזטור ומאזן Aquaphor PH - Aquaphor | מריטל טיהור מים",
+        "price_ils": 149,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "NRNKJDXEBK",
+        "title": "מנורת UV לתמי4 Edge - פילטרים לתמי4 | מריטל טיהור מים",
+        "price_ils": 250,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=8acNr1Zsm90",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV, דגם מיקרו"
+      },
+      {
+        "sku": "UCVV6L6EFG",
+        "title": "מסנן Quick Change Noga Water TR - כחול - Noga Water",
+        "price_ils": 99,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם פרו"
+      },
+      {
+        "sku": "CEDYF86LFF",
+        "title": "מסנן פוליפרופילן 25 מקרון - סט 4 יחידות | מריטל טיהור מים",
+        "price_ils": 109,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 25,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "1PZXA8TTCU",
+        "title": "מריטל 3 קומפקטית - טיהור מים | מריטל טיהור מים",
+        "price_ils": 340,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=oqq4ltdoWrw",
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "7U4W80OBPC",
+        "title": "מריטל KDF - שלושה שלבי סינון אנטי בקטריאלית",
+        "price_ils": 699,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=oqq4ltdoWrw",
+        "stock": null,
+        "distinguishing": "דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "HSY2ROGZWV",
+        "title": "סט 4 יחידות - פוליפרופילן 25 מיקרון משולב אבנית CLACK ארה",
+        "price_ils": 199,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "סט פילטרים, מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "BEN1TF65KN",
+        "title": "סט החלפה לאוסמוזה הפוכה Noga Water TR - Noga Water",
+        "price_ils": 350,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "SRLN11DORT",
+        "title": "סט החלפה למערכת 2 Noga TXF - Noga Water | מריטל טיהור מים",
+        "price_ils": 180,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "ENLJJR7ZMB",
+        "title": "סט החלפה למערכת Crystal A - Aquaphor | מריטל טיהור מים",
+        "price_ils": 429,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 84,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "77LLPMU2O7",
+        "title": "סט לאבניתון כפול כולל פילטר ומחסנית סיליפוס",
+        "price_ils": 199,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 72,
+        "distinguishing": "דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "AVL90K85JD",
+        "title": "סט פילטרים וממברנה ל Morion RO-101S - Aquaphor",
+        "price_ils": 749,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 62,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "OHG23LFCGF",
+        "title": "סט פילטרים וממברנה ל Morion RO-102S - Aquaphor",
+        "price_ils": 799,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 62,
+        "distinguishing": "עם ממברנה, מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "6MCWAO0BEX",
+        "title": "סט פילטרים שנתי Morion RO-101S - Aquaphor",
+        "price_ils": 439,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 57,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "O1A6B3IZBC",
+        "title": "סט פילטרים, ממברנה ומינרליזטור ל Morion RO-101S",
+        "price_ils": 799,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "GLDN84Q60H",
+        "title": "סט שנתי למערכת Aquaphor Aquaeffect - Aquaphor",
+        "price_ils": 79,
+        "item_type": "annual_set",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), דגם פרו"
+      },
+      {
+        "sku": "VPJM42QNWJ",
+        "title": "Aquaphor Morion RO-101S + ברז משולב ללא חור בשיש",
+        "price_ils": 2299,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "39PLL1JBAR",
+        "title": "מיכל אגירה לאוסמוזה קטן 3.2 גלון/12 ליטר RO-122",
+        "price_ils": 330,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 87,
+        "distinguishing": "דגם פרו"
+      },
+      {
+        "sku": "avizar14",
+        "title": "מיכל אגירה לאוסמוזה הפוכה - 4.4 גלון / 18 ליטר RO-132",
+        "price_ils": 330,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 36,
+        "distinguishing": "דגם פרו"
+      },
+      {
+        "sku": "Q8R5FPX4FD",
+        "title": "אוסמוזה הפוכה 50 Aquaphor OSMO PRO - ברז משולב ללא חור בשיש",
+        "price_ils": 1800,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      },
+      {
+        "sku": "8P6C714N46",
+        "title": "בית מסנן 10",
+        "price_ils": 175,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": "דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "HMN8RSGB4J",
+        "title": "זוג פקקים לפילטר 10 אינץ׳ למילוי כדורי סיליפוס",
+        "price_ils": 30,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם פרו"
+      },
+      {
+        "sku": "RATB1RH1X5",
+        "title": "מיני בר - אולימפיק מיני בר 3 ברזים כולל מנגון שבת",
+        "price_ils": 1199,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מאושר לשבת (צומת)"
+      },
+      {
+        "sku": "avizar15",
+        "title": "תפסן דו צדדי למסנן מים - מחברים ואביזרים להתקנה",
+        "price_ils": 19,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 79,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_ro_generic",
+        "title_he": "הוראות התקנה למערכת אוסמוזה הפוכה",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94"
+      },
+      {
+        "id": "install_aquaphor_osmo_pro",
+        "title_he": "מדריך התקנה — Aquaphor OSMO Pro (50/100)",
+        "source_url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_Aquaphor_OSMO_Pro"
+      },
+      {
+        "id": "install_aquaphor_morion_ro101s",
+        "title_he": "הוראות התקנת מערכת Aquaphor Morion RO-101S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Aquaphor_Morion_RO-101S"
+      },
+      {
+        "id": "install_aquaphor_ro70s",
+        "title_he": "מדריך התקנה Aquaphor RO-70S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-70S"
+      },
+      {
+        "id": "install_aquaphor_ro312s",
+        "title_he": "הוראות התקנת מערכת Aquaphor RO-312S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-312S"
+      },
+      {
+        "id": "replace_inline_line_filter",
+        "title_he": "מדריך החלפת פילטר קו (חיבור מהיר)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "aquaphor",
+      "microfilter",
+      "noga",
+      "tami4_primo",
+      "tami4_bubblebar",
+      "tami4_edge",
+      "tami4_generic"
+    ]
+  },
+  {
+    "family_id": "aquaphor",
+    "family_name_he": "Aquaphor",
+    "hero_product": {
+      "sku": "22VN9ARUUX",
+      "title": "אוסמוזה הפוכה Aquaphor Morion RO-101S + התקנה חינם",
+      "price_ils": 1800,
+      "item_type": "other"
+    },
+    "products": [
+      {
+        "sku": "D9392HX9K3",
+        "title": "קנקן AQUAPHOR Provence עם שלושה מסננים A5 Mg - Aquaphor",
+        "price_ils": 159,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מתקדם, דגם Provence, עם מגנזיום"
+      },
+      {
+        "sku": "ZE0SFTZWF3",
+        "title": "קנקן מים AQUAPHOR Smile עם סנן A5 Mg בתוספת מגנזיום",
+        "price_ils": 59,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מתקדם, דגם Smile, עם מגנזיום"
+      },
+      {
+        "sku": "VPJM42QNWJ",
+        "title": "Aquaphor Morion RO-101S + ברז משולב ללא חור בשיש",
+        "price_ils": 2299,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "2N05LD89S7",
+        "title": "Aquaphor PRO M - מסננים לאוסמוזה הפוכה | מריטל טיהור מים",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם פרו"
+      },
+      {
+        "sku": "T7YLW3NODP",
+        "title": "ממברנה AQUAPHOR RO-50S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 350,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "AF0BLDIQ3B",
+        "title": "מערכת תלת שלבית Aquaphor Crystal A - Aquaphor",
+        "price_ils": 489,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מעמד / כן, דגם Crystal"
+      },
+      {
+        "sku": "RO-312S",
+        "title": "אוסמוזה הפוכה RO-312S Aquaphor עם כד מזיגה ובלי חור בשיש",
+        "price_ils": 999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "4RW23P61K4",
+        "title": "אוסמוזה הפוכה 100 Aquaphor OSMO PRO - אוסמוזה הפוכה",
+        "price_ils": 999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם בסיסי, דגם פרו"
+      },
+      {
+        "sku": "Z8S5SMPSMB",
+        "title": "אוסמוזה הפוכה 50 Aquaphor OSMO PRO - אוסמוזה הפוכה",
+        "price_ils": 820,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      },
+      {
+        "sku": "22VN9ARUUX",
+        "title": "אוסמוזה הפוכה Aquaphor Morion RO-101S + התקנה חינם",
+        "price_ils": 1800,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, ברז מיקרו, דגם מיקרו"
+      },
+      {
+        "sku": "2LH4UZG7BF",
+        "title": "אוסמוזה הפוכה Aquaphor RO-101S + עמיעד קומפקט",
+        "price_ils": 1999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מתקדם"
+      },
+      {
+        "sku": "DMFWBPKMF6",
+        "title": "אוסמוזה הפוכה קטנה בעולם Aquaphor RO-70S - אוסמוזה הפוכה",
+        "price_ils": 1099,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "K81RS3N5N9",
+        "title": "למכונות קפה Aquaphor Crystal Soft - Aquaphor",
+        "price_ils": 800,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "WK1VORINK9",
+        "title": "ממברנה AQUAPHOR RO-100S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 399,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "0PSTNELL3A",
+        "title": "ממברנה למערכת Morion RO-101S - Aquaphor | מריטל טיהור מים",
+        "price_ils": 450,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 87,
+        "distinguishing": "עם ממברנה, דגם מיקרו"
+      },
+      {
+        "sku": "18VQ80X3IR",
+        "title": "מערכת Aquaphor Crystal A עם ברז משולב לדירות שכורות",
+        "price_ils": 1399,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "1A2GI743MB",
+        "title": "סט החלפה Aquaphor Crystal Soft - Aquaphor",
+        "price_ils": 499,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 84,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "ENLJJR7ZMB",
+        "title": "סט החלפה למערכת Crystal A - Aquaphor | מריטל טיהור מים",
+        "price_ils": 429,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 84,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "K075LG6VJH",
+        "title": "סט ל 50 Aquaphor OSMO PRO - מסננים לאוסמוזה הפוכה",
+        "price_ils": 299,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      },
+      {
+        "sku": "JLB2GU7E2Z",
+        "title": "סט מלא כולל ממברנה ל 50 Aquaphor OSMO PRO",
+        "price_ils": 599,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      },
+      {
+        "sku": "0X641TXFRB",
+        "title": "סט מלא ל Aquaphor RO-312S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 599,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "AVL90K85JD",
+        "title": "סט פילטרים וממברנה ל Morion RO-101S - Aquaphor",
+        "price_ils": 749,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 62,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "OHG23LFCGF",
+        "title": "סט פילטרים וממברנה ל Morion RO-102S - Aquaphor",
+        "price_ils": 799,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 62,
+        "distinguishing": "עם ממברנה, מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "6MCWAO0BEX",
+        "title": "סט פילטרים שנתי Morion RO-101S - Aquaphor",
+        "price_ils": 439,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 57,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "O1A6B3IZBC",
+        "title": "סט פילטרים, ממברנה ומינרליזטור ל Morion RO-101S",
+        "price_ils": 799,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "GLDN84Q60H",
+        "title": "סט שנתי למערכת Aquaphor Aquaeffect - Aquaphor",
+        "price_ils": 79,
+        "item_type": "annual_set",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), דגם פרו"
+      },
+      {
+        "sku": "V1WKHM3STT",
+        "title": "סנן 1 Aquaphor PRO - מסננים לאוסמוזה הפוכה",
+        "price_ils": 149,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "N4HIY9X14M",
+        "title": "פילטר למערכת Aquaphor Aquaeffect - Aquaphor",
+        "price_ils": 25,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "Aquaeffect",
+        "title": "מסנן חלקיקים Aquaphor Aquaeffect - מניעת אבנית",
+        "price_ils": 249,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 79,
+        "distinguishing": "מסנן משקעים, דגם פרו"
+      },
+      {
+        "sku": "2ZUTDS4PNR",
+        "title": "בקבוק אישי עם פילטר מים Aquaphor City - Aquaphor",
+        "price_ils": 59,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "W0UB84D7Z4",
+        "title": "מסנן חלקיקים Aquaphor Aquaeffect משולב טיפול אבנית",
+        "price_ils": 269,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 79,
+        "distinguishing": "מסנן משקעים"
+      },
+      {
+        "sku": "1LHEF2PHYB",
+        "title": "K3 פילטר להחלפה ל Aquaphor RO-70S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 159,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "41QY4101XG",
+        "title": "זוג סננים AQUAPHOR A5 Mg - Aquaphor | מריטל טיהור מים",
+        "price_ils": 69,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מתקדם, עם מגנזיום"
+      },
+      {
+        "sku": "K37AX9SCTR",
+        "title": "זוג סננים לבקבוק Aquaphor City - Aquaphor",
+        "price_ils": 39,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "3LRQQMZEOG",
+        "title": "מינרליזטור ומאזן Aquaphor PH - Aquaphor | מריטל טיהור מים",
+        "price_ils": 149,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "AN2L9PQ6MM",
+        "title": "משאבת הגברה Aquaphor Pressure Boosting - Aquaphor",
+        "price_ils": 800,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 84,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "S27GGQFTG9",
+        "title": "סט שנתי ל 50 Aquaphor OSMO PRO - מסננים לאוסמוזה הפוכה",
+        "price_ils": 399,
+        "item_type": "annual_set",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), חצי שנתי, עם ממברנה"
+      },
+      {
+        "sku": "TEFRVNPYGO",
+        "title": "סט שנתי ל Aquaphor RO-312S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 299,
+        "item_type": "annual_set",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה), דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "1GWN2Z6SE8",
+        "title": "סנן Aquaphor K2 - Aquaphor | מריטל טיהור מים",
+        "price_ils": 149,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 62,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "1HZHTEXXSA",
+        "title": "סנן Aquaphor K5 - Aquaphor | מריטל טיהור מים",
+        "price_ils": 109,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 65,
+        "distinguishing": "עם ממברנה, מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "66IMN0SQY6",
+        "title": "סנן Aquaphor K7M - Aquaphor | מריטל טיהור מים",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 68,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "DVJ1UBDAIL",
+        "title": "ערכת להחלפה ל Aquaphor RO-70S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 269,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "ZCOW7CMZ0N",
+        "title": "ערכת להחלפה מלא ל Aquaphor RO-70S - מסננים לאוסמוזה הפוכה",
+        "price_ils": 549,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "Q8R5FPX4FD",
+        "title": "אוסמוזה הפוכה 50 Aquaphor OSMO PRO - ברז משולב ללא חור בשיש",
+        "price_ils": 1800,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      },
+      {
+        "sku": "Aquaphor_C126",
+        "title": "ברז מטבח משולב טיהור מים Aquaphor C126 | מריטל טיהור מים",
+        "price_ils": 949,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "avizar15",
+        "title": "תפסן דו צדדי למסנן מים - מחברים ואביזרים להתקנה",
+        "price_ils": 19,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 79,
+        "distinguishing": "עם ממברנה, דגם פרו"
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_ro_generic",
+        "title_he": "הוראות התקנה למערכת אוסמוזה הפוכה",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94"
+      },
+      {
+        "id": "install_aquaphor_osmo_pro",
+        "title_he": "מדריך התקנה — Aquaphor OSMO Pro (50/100)",
+        "source_url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_Aquaphor_OSMO_Pro"
+      },
+      {
+        "id": "install_aquaphor_morion_ro101s",
+        "title_he": "הוראות התקנת מערכת Aquaphor Morion RO-101S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Aquaphor_Morion_RO-101S"
+      },
+      {
+        "id": "install_aquaphor_ro70s",
+        "title_he": "מדריך התקנה Aquaphor RO-70S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-70S"
+      },
+      {
+        "id": "install_aquaphor_ro312s",
+        "title_he": "הוראות התקנת מערכת Aquaphor RO-312S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-312S"
+      },
+      {
+        "id": "replace_aquaphor_crystal_a",
+        "title_he": "מדריך החלפת פילטרים למערכת Aquaphor Crystal A",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_Aquaphor_Crystal_A"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "rop_domo",
+      "amiad_sapir",
+      "amiad_generic"
+    ]
+  },
+  {
+    "family_id": "noga",
+    "family_name_he": "נוגה (Noga Water)",
+    "hero_product": {
+      "sku": "OMF615X6HO",
+      "title": "מערכת סינון מים נוגה 3 Noga TXF - Noga Water",
+      "price_ils": 349,
+      "item_type": "filter"
+    },
+    "products": [
+      {
+        "sku": "TXF003",
+        "title": "Noga TXF מערכת שלב אחד - Noga Water | מריטל טיהור מים",
+        "price_ils": 150,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "QC0SHKNQCW",
+        "title": "סט סננים מקורי למערכת 2 Noga Ultra - Noga Water",
+        "price_ils": 199,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "NY11KHQHF9",
+        "title": "זוג סננים למערכת 2 Noga TX - Noga Water | מריטל טיהור מים",
+        "price_ils": 180,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "E2Z83SDQYT",
+        "title": "מסננים לאוסמוזה Noga Water Quick TX - Noga Water",
+        "price_ils": 279,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "OAFGAXG55N",
+        "title": "מערכת סינון מים נוגה 2 Noga TXF - Noga Water",
+        "price_ils": 279,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, ברז מיקרו, דגם מיקרו"
+      },
+      {
+        "sku": "OMF615X6HO",
+        "title": "מערכת סינון מים נוגה 3 Noga TXF - Noga Water",
+        "price_ils": 349,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, ברז מיקרו, דגם מיקרו"
+      },
+      {
+        "sku": "TK8GPPU3W4",
+        "title": "סט סננים מקורי למערכת 3 Noga Ultra - Noga Water",
+        "price_ils": 299,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "filter_3",
+        "title": "ערכת החלפה למערכת 4 שלבים - סט פילטרים למערכת 3+1 שלבים",
+        "price_ils": 180,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=CRfU2DkZ_w4",
+        "stock": 119,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "ICE33ST",
+        "title": "מסנן קו למקרר NOGA Water - Noga Water | מריטל טיהור מים",
+        "price_ils": 65,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "18QDYUK8YR",
+        "title": "מסנן קו למקרר NOGA Water INL003 - Noga Water",
+        "price_ils": 65,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "INL004",
+        "title": "פילטר פחם משולב למניעת אבנית Noga INL004 - Noga Water",
+        "price_ils": 69,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "NW2921",
+        "title": "סנן קו פחם - Noga Water | מריטל טיהור מים",
+        "price_ils": 65,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "NW292224",
+        "title": "פילטר פחם משולב למניעת אבנית - Noga Water",
+        "price_ils": 69,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "NW2926",
+        "title": "סנן קו פחם - Noga Water | מריטל טיהור מים",
+        "price_ils": 65,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 5,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "HRCCHRPPHI",
+        "title": "סט החלפה למערכת 3 Noga TX - Noga Water | מריטל טיהור מים",
+        "price_ils": 279,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "TRF001",
+        "title": "מסנן Noga TR F001 - חלקיקים - Noga Water",
+        "price_ils": 99,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TXF001",
+        "title": "מסנן כחול Noga TXF001 - Noga Water | מריטל טיהור מים",
+        "price_ils": 99,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים"
+      },
+      {
+        "sku": "TXF002",
+        "title": "מסנן ירוק Noga TXF002 - Noga Water | מריטל טיהור מים",
+        "price_ils": 99,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "B2LY3CI4Z4",
+        "title": "ממברנה NOGA TXF004 - Noga Water | מריטל טיהור מים",
+        "price_ils": 249,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "70DHSCOFNR",
+        "title": "החלפה לאוסמוזה Noga Water TR + ממברנה USA - Noga Water",
+        "price_ils": 499,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "4M7GFTU6QK",
+        "title": "זוג מסננים להחלפה Noga Water Quick TX 3 - Noga Water",
+        "price_ils": 180,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "CT8RL67UWZ",
+        "title": "ממברנה NOGA Quick TX - Noga Water | מריטל טיהור מים",
+        "price_ils": 249,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "1CF3HY2W8E",
+        "title": "ממברנה NOGA ULTRA UF - Noga Water | מריטל טיהור מים",
+        "price_ils": 249,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "TRF002",
+        "title": "מסנן Noga TR F002 - פחם - Noga Water | מריטל טיהור מים",
+        "price_ils": 99,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "211WFB5015",
+        "title": "מסנן Quick Change Noga Water TR פחם פעיל - Noga Water",
+        "price_ils": 99,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "UCVV6L6EFG",
+        "title": "מסנן Quick Change Noga Water TR - כחול - Noga Water",
+        "price_ils": 99,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם פרו"
+      },
+      {
+        "sku": "9XUFQX9QIG",
+        "title": "מסנן אדום Noga TXF003 - Noga Water | מריטל טיהור מים",
+        "price_ils": 99,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "8AB0ALB2D5",
+        "title": "מסנן אדום Noga Water Quick TX 3 - Noga Water",
+        "price_ils": 99,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "FCX53YFUCM",
+        "title": "מסנן כחול - Noga Water Quick TX 3 - Noga Water",
+        "price_ils": 99,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "CEDYF86LFF",
+        "title": "מסנן פוליפרופילן 25 מקרון - סט 4 יחידות | מריטל טיהור מים",
+        "price_ils": 109,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 25,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "RIBJUAQ3KM",
+        "title": "מסנן קו למקרר NW2924 - Noga Water | מריטל טיהור מים",
+        "price_ils": 65,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "7DBOL99E3P",
+        "title": "מסננים להחלפה Noga Water Quick TX 3 - Noga Water",
+        "price_ils": 279,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "48SNFJ549M",
+        "title": "מסננים להחלפה אוסמוזה Noga Water Quick TX - Noga Water",
+        "price_ils": 499,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "36WU4SY057",
+        "title": "סט החלפה 2 סננים Noga TR - Noga Water | מריטל טיהור מים",
+        "price_ils": 180,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם בסיסי"
+      },
+      {
+        "sku": "IEEPRS2N1S",
+        "title": "סט החלפה 3 סננים Noga TR - Noga Water | מריטל טיהור מים",
+        "price_ils": 250,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "OSYMAQ8G3U",
+        "title": "סט החלפה 3 סננים Noga TR - Noga Water | מריטל טיהור מים",
+        "price_ils": 230,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "SJW6PO53N2",
+        "title": "סט החלפה 3 סננים Quick Change Noga TR - Noga Water",
+        "price_ils": 279,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "XKMZV4L6TI",
+        "title": "מערכת מים קרים עם סינון וברז משולב לדירות שכורות",
+        "price_ils": 2699,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "ברז יחיד, דגם מתקדם"
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_nogawater_m9",
+        "title_he": "מדריך התקנה: מערכת NogaWater (M9 / TUNP)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_M9_%D7%9E%D7%99%D7%A7%D7%A8%D7%95%D7%A4%D7%99%D7%9C%D7%98%D7%A8_TUNP"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "rop_domo"
+    ]
+  },
+  {
+    "family_id": "amiad_sapir",
+    "family_name_he": "עמיעד ספיר",
+    "hero_product": {
+      "sku": "sapir-alpha",
+      "title": "מסנן אבנית עמיעד ספיר אלפא (החדש) - המקורי - מניעת אבנית",
+      "price_ils": 649,
+      "item_type": "filter"
+    },
+    "products": [
+      {
+        "sku": "2LH4UZG7BF",
+        "title": "אוסמוזה הפוכה Aquaphor RO-101S + עמיעד קומפקט",
+        "price_ils": 1999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מתקדם"
+      },
+      {
+        "sku": "WLDA1HBQ2Y",
+        "title": "התקנת מערכת נגד אבנית בכניסה לבית | מריטל טיהור מים",
+        "price_ils": 399,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 8,
+        "distinguishing": ""
+      },
+      {
+        "sku": "DRAG5Z7YOR",
+        "title": "מערכת טיהור מים 4 שלבים - USA ועמיעד קומפקט למניעת אבנית",
+        "price_ils": 899,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=WnNNc_zyANA",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "37FR950",
+        "title": "סט סננים למכשיר מים SPIRIT ספיריט - מסננים למיני בר",
+        "price_ils": 199,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=FPuXJGPeogw",
+        "stock": null,
+        "distinguishing": "חצי שנתי, מסנן פחם"
+      },
+      {
+        "sku": "VJ5V1R56N8",
+        "title": "פילטרים לבר מים ספיריט טאץ - מסננים למיני בר",
+        "price_ils": 199,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=FPuXJGPeogw",
+        "stock": null,
+        "distinguishing": "חצי שנתי, מסנן פחם"
+      },
+      {
+        "sku": "FK9OPGRZZR",
+        "title": "3 מחסניות להחלפה תואמות מיני ספיר | מריטל טיהור מים",
+        "price_ils": 220,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 39,
+        "distinguishing": ""
+      },
+      {
+        "sku": "32P88T47MI",
+        "title": "זוג מחסנית סילגארד (סיליפוס) למסנן עמיעד קומפקט",
+        "price_ils": 350,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 52,
+        "distinguishing": ""
+      },
+      {
+        "sku": "RAJJWXLMG4",
+        "title": "חידוש / שידרוג מיני ספיר לספיר קומפקט | מריטל טיהור מים",
+        "price_ils": 370,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": ""
+      },
+      {
+        "sku": "G8ZQ4FAGI6",
+        "title": "מחסנית סילגארד (סיליפוס) למסנן עמיעד קומפקט",
+        "price_ils": 180,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 57,
+        "distinguishing": ""
+      },
+      {
+        "sku": "8XXRMTM64F",
+        "title": "סט 3 מחסנית סילגארד (סיליפוס) לספיר אלפא Alpha וגומיה",
+        "price_ils": 535,
+        "item_type": "seal",
+        "youtube_url": null,
+        "stock": 88,
+        "distinguishing": ""
+      },
+      {
+        "sku": "sapir-alpha-set",
+        "title": "סט החלפה לספיר אלפא וסופר ספיר | מריטל טיהור מים",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 80,
+        "distinguishing": ""
+      },
+      {
+        "sku": "81Y1JEB824",
+        "title": "3 מחסניות להחלפה למיני ספיר של עמיעד | מריטל טיהור מים",
+        "price_ils": 270,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 40,
+        "distinguishing": ""
+      },
+      {
+        "sku": "ZW5MS0VBKC",
+        "title": "מחסנית להחלפה תואמת מיני ספיר - מסננים לעמיעד מניעת אבנית",
+        "price_ils": 85,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 46,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TE1903XLQL",
+        "title": "סט שנתי זוג מחסנית סילגארד (סיליפוס) לספיר אלפא Alpha וגומיה",
+        "price_ils": 370,
+        "item_type": "annual_set",
+        "youtube_url": null,
+        "stock": 81,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה)"
+      },
+      {
+        "sku": "avnit7",
+        "title": "כדורי סיליפוס נגד אבנית - פילטר אבנית בכניסה לבית",
+        "price_ils": 49,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "avnit8",
+        "title": "ערכת החלפה 55 כדורי סיליפוס - כ 500 גרם | מריטל טיהור מים",
+        "price_ils": 69,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 75,
+        "distinguishing": ""
+      },
+      {
+        "sku": "slrset",
+        "title": "מחסנית להחלפה של מיני ספיר עמיעד | מריטל טיהור מים",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 43,
+        "distinguishing": ""
+      },
+      {
+        "sku": "sapir-alpha",
+        "title": "מסנן אבנית עמיעד ספיר אלפא (החדש) - המקורי - מניעת אבנית",
+        "price_ils": 649,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=ajIZYe7GL5c",
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם מתקדם"
+      },
+      {
+        "sku": "slr",
+        "title": "עמיעד ספיר קומפקט החדש (לשעבר מיני ספיר) - מקורי",
+        "price_ils": 499,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=ajIZYe7GL5c",
+        "stock": null,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "GC2AQM6O61",
+        "title": "גומיה אטם הדראולי ספיר עמיעד - בתוך המסנן",
+        "price_ils": 45,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "J6JA12W30I",
+        "title": "גומיה למסנן ספיר עמיעד - הברגה O-RING | מריטל טיהור מים",
+        "price_ils": 45,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 46,
+        "distinguishing": "מאושר לשבת (צומת)"
+      },
+      {
+        "sku": "P2113RTFU0",
+        "title": "מפתח למערכת למניעת אבנית עמיעד - חלקים למערכות עמיעד",
+        "price_ils": 49,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 24,
+        "distinguishing": ""
+      },
+      {
+        "sku": "BTHNMAZ26Y",
+        "title": "פילטר נירוסטה למיני ספיר / Green Tal | מריטל טיהור מים",
+        "price_ils": 169,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_amiad_sapir_alpha",
+        "title_he": "הוראות התקנה ואחזקה מסנן מים ספיר אלפא",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94_%D7%A1%D7%A4%D7%99%D7%A8_%D7%90%D7%9C%D7%A4%D7%90"
+      },
+      {
+        "id": "replace_amiad_compact_cartridge",
+        "title_he": "החלפת מחסנית במיני ספיר / עמיעד קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%A2%D7%9E%D7%99%D7%A2%D7%93"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "aquaphor",
+      "amiad_generic"
+    ]
+  },
+  {
+    "family_id": "amiad_generic",
+    "family_name_he": "עמיעד (כללי)",
+    "hero_product": {
+      "sku": "sapir-alpha",
+      "title": "מסנן אבנית עמיעד ספיר אלפא (החדש) - המקורי - מניעת אבנית",
+      "price_ils": 649,
+      "item_type": "filter"
+    },
+    "products": [
+      {
+        "sku": "2LH4UZG7BF",
+        "title": "אוסמוזה הפוכה Aquaphor RO-101S + עמיעד קומפקט",
+        "price_ils": 1999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מתקדם"
+      },
+      {
+        "sku": "J6JA12W30I",
+        "title": "גומיה למסנן ספיר עמיעד - הברגה O-RING | מריטל טיהור מים",
+        "price_ils": 45,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 46,
+        "distinguishing": "מאושר לשבת (צומת)"
+      },
+      {
+        "sku": "WLDA1HBQ2Y",
+        "title": "התקנת מערכת נגד אבנית בכניסה לבית | מריטל טיהור מים",
+        "price_ils": 399,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 8,
+        "distinguishing": ""
+      },
+      {
+        "sku": "32P88T47MI",
+        "title": "זוג מחסנית סילגארד (סיליפוס) למסנן עמיעד קומפקט",
+        "price_ils": 350,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 52,
+        "distinguishing": ""
+      },
+      {
+        "sku": "G8ZQ4FAGI6",
+        "title": "מחסנית סילגארד (סיליפוס) למסנן עמיעד קומפקט",
+        "price_ils": 180,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 57,
+        "distinguishing": ""
+      },
+      {
+        "sku": "DRAG5Z7YOR",
+        "title": "מערכת טיהור מים 4 שלבים - USA ועמיעד קומפקט למניעת אבנית",
+        "price_ils": 899,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=WnNNc_zyANA",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "P2113RTFU0",
+        "title": "מפתח למערכת למניעת אבנית עמיעד - חלקים למערכות עמיעד",
+        "price_ils": 49,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 24,
+        "distinguishing": ""
+      },
+      {
+        "sku": "sapir-alpha",
+        "title": "מסנן אבנית עמיעד ספיר אלפא (החדש) - המקורי - מניעת אבנית",
+        "price_ils": 649,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=ajIZYe7GL5c",
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם מתקדם"
+      },
+      {
+        "sku": "FK9OPGRZZR",
+        "title": "3 מחסניות להחלפה תואמות מיני ספיר | מריטל טיהור מים",
+        "price_ils": 220,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 39,
+        "distinguishing": ""
+      },
+      {
+        "sku": "W5227ZK6PA",
+        "title": "אבני לשם Slow-Phos למניעת אבנית - אריזת 1 ק",
+        "price_ils": 185,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 82,
+        "distinguishing": ""
+      },
+      {
+        "sku": "RAJJWXLMG4",
+        "title": "חידוש / שידרוג מיני ספיר לספיר קומפקט | מריטל טיהור מים",
+        "price_ils": 370,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": ""
+      },
+      {
+        "sku": "8XXRMTM64F",
+        "title": "סט 3 מחסנית סילגארד (סיליפוס) לספיר אלפא Alpha וגומיה",
+        "price_ils": 535,
+        "item_type": "seal",
+        "youtube_url": null,
+        "stock": 88,
+        "distinguishing": ""
+      },
+      {
+        "sku": "sapir-alpha-set",
+        "title": "סט החלפה לספיר אלפא וסופר ספיר | מריטל טיהור מים",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 80,
+        "distinguishing": ""
+      },
+      {
+        "sku": "81Y1JEB824",
+        "title": "3 מחסניות להחלפה למיני ספיר של עמיעד | מריטל טיהור מים",
+        "price_ils": 270,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 40,
+        "distinguishing": ""
+      },
+      {
+        "sku": "ZW5MS0VBKC",
+        "title": "מחסנית להחלפה תואמת מיני ספיר - מסננים לעמיעד מניעת אבנית",
+        "price_ils": 85,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 46,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TE1903XLQL",
+        "title": "סט שנתי זוג מחסנית סילגארד (סיליפוס) לספיר אלפא Alpha וגומיה",
+        "price_ils": 370,
+        "item_type": "annual_set",
+        "youtube_url": null,
+        "stock": 81,
+        "distinguishing": "סט שנתי (החלפה מלאה לשנה)"
+      },
+      {
+        "sku": "avnit7",
+        "title": "כדורי סיליפוס נגד אבנית - פילטר אבנית בכניסה לבית",
+        "price_ils": 49,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "avnit8",
+        "title": "ערכת החלפה 55 כדורי סיליפוס - כ 500 גרם | מריטל טיהור מים",
+        "price_ils": 69,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 75,
+        "distinguishing": ""
+      },
+      {
+        "sku": "slrset",
+        "title": "מחסנית להחלפה של מיני ספיר עמיעד | מריטל טיהור מים",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 43,
+        "distinguishing": ""
+      },
+      {
+        "sku": "slr",
+        "title": "עמיעד ספיר קומפקט החדש (לשעבר מיני ספיר) - מקורי",
+        "price_ils": 499,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=ajIZYe7GL5c",
+        "stock": null,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "GC2AQM6O61",
+        "title": "גומיה אטם הדראולי ספיר עמיעד - בתוך המסנן",
+        "price_ils": 45,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "BTHNMAZ26Y",
+        "title": "פילטר נירוסטה למיני ספיר / Green Tal | מריטל טיהור מים",
+        "price_ils": 169,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_amiad_sapir_alpha",
+        "title_he": "הוראות התקנה ואחזקה מסנן מים ספיר אלפא",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%AA%D7%97%D7%96%D7%95%D7%A7%D7%94_%D7%A1%D7%A4%D7%99%D7%A8_%D7%90%D7%9C%D7%A4%D7%90"
+      },
+      {
+        "id": "replace_amiad_compact_cartridge",
+        "title_he": "החלפת מחסנית במיני ספיר / עמיעד קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%94_%D7%A2%D7%9E%D7%99%D7%A2%D7%93"
+      },
+      {
+        "id": "replace_under_sink_filters_generic",
+        "title_he": "מדריך החלפת פילטרים למערכות טיהור מים תת-כיוריות",
+        "source_url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D-%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9E%D7%99%D7%9D-%D7%AA%D7%AA-%D7%9B%D7%99%D7%95%D7%A8%D7%99%D7%AA"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "aquaphor",
+      "amiad_sapir"
+    ]
+  },
+  {
+    "family_id": "microfilter",
+    "family_name_he": "Microfilter (M9)",
+    "hero_product": {
+      "sku": "HNI3ERYO4V",
+      "title": "אוסמוזה הפוכה MicroFilter U1 - אוסמוזה הפוכה",
+      "price_ils": 1199,
+      "item_type": "filter_only"
+    },
+    "products": [
+      {
+        "sku": "37FR240",
+        "title": "3 סננים למערכת Microfilter M9-F3 - MicroFilter",
+        "price_ils": 350,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 42,
+        "distinguishing": "עם ממברנה, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "N64EP30K3Q",
+        "title": "3 סננים למערכת Microfilter M9-F3 ללא סיליפוס",
+        "price_ils": 350,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 50,
+        "distinguishing": "מסנן משקעים, מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "XSX3IFM23F",
+        "title": "3 סננים למערכת Microfilter M9-MF3Mg בתוספת מגנזיום",
+        "price_ils": 419,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 50,
+        "distinguishing": "מסנן משקעים, מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "MicroFilterֹֹ_M9_3",
+        "title": "מערכת טיהור MicroFilter M9-F3 תלת שלבית - טיהור מים",
+        "price_ils": 599,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 67,
+        "distinguishing": "מסנן משקעים, דגם מיקרו"
+      },
+      {
+        "sku": "HNI3ERYO4V",
+        "title": "אוסמוזה הפוכה MicroFilter U1 - אוסמוזה הפוכה",
+        "price_ils": 1199,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "144UF7OVFN",
+        "title": "מערכת טיהור MicroFilter M9-MF3Mg בתוספת מגנזיום",
+        "price_ils": 699,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 73,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, עם מגנזיום"
+      },
+      {
+        "sku": "G3ARWDIH46",
+        "title": "מערכת טיהור MicroFilter M9-F2 דו שלבית - טיהור מים",
+        "price_ils": 499,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 90,
+        "distinguishing": "מסנן משקעים"
+      },
+      {
+        "sku": "6SVXDITEHP",
+        "title": "מערכת טיהור MicroFilter M9-F1 שלב אחד - טיהור מים",
+        "price_ils": 399,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 84,
+        "distinguishing": "ברז מיקרו, דגם מיקרו"
+      },
+      {
+        "sku": "37FR260A",
+        "title": "ערכת החלפת 3 סננים למערכת אוסמוזה U1 מיקרופילטר",
+        "price_ils": 299,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "81H8F19OCE",
+        "title": "ערכת החלפת 4 סננים למערכת אוסמוזה U1 מיקרופילטר",
+        "price_ils": 599,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "52XUB8H6CF",
+        "title": "פילטר למיני בר MicroFilter M9 - מסננים למיני בר",
+        "price_ils": 250,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 89,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם Crystal"
+      },
+      {
+        "sku": "37FR241",
+        "title": "M9 - מסנן החלפה כחול - Microfilter - MicroFilter",
+        "price_ils": 129,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 98,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "37FR248",
+        "title": "M9 - מסנן החלפה חום - Microfilter - MicroFilter",
+        "price_ils": 159,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 71,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "37FR242A",
+        "title": "M9 - מסנן מגנזיום ירוק - Microfilter - MicroFilter",
+        "price_ils": 199,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 97,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "37FR246",
+        "title": "M9 - סנן צהוב ממברנה - Microfilter - MicroFilter",
+        "price_ils": 349,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 99,
+        "distinguishing": "עם ממברנה, דגם מיקרו"
+      },
+      {
+        "sku": "MicroFilter2010K",
+        "title": "פילטר מיקרופילטר MicroFilter 2010K - MicroFilter",
+        "price_ils": 80,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 60,
+        "distinguishing": "דגם מיקרו, דגם מתקדם, דגם Crystal"
+      },
+      {
+        "sku": "8OSKNFQ301",
+        "title": "M9 - מסנן החלפה ירוק - Microfilter - MicroFilter",
+        "price_ils": 139,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 97,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "G1IK2YOF61",
+        "title": "M9 - מסנן החלפה אדום - Microfilter - MicroFilter",
+        "price_ils": 129,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 93,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "CEHZKFAOO8",
+        "title": "U1 -פילטר חום- Microfilter - MicroFilter",
+        "price_ils": 139,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "YVRCVFLAD3",
+        "title": "U1 -פילטר ירוק - Microfilter - MicroFilter",
+        "price_ils": 129,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "TKLVZMVBXN",
+        "title": "U1 -פילטר כחול - Microfilter - MicroFilter",
+        "price_ils": 129,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "DT6DNGSMXK",
+        "title": "U1 - סנן צהוב ממברנה - Microfilter - MicroFilter",
+        "price_ils": 349,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, דגם מיקרו"
+      },
+      {
+        "sku": "37FR260",
+        "title": "U1 - ערכת החלפה 3 שלבים כולל מניעת אבנית- Microfilter",
+        "price_ils": 299,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "D2PQP5B6R1",
+        "title": "זוג ראשים לסנן M9 מיקרופלטר - MicroFilter",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "tami4wo1",
+        "title": "מעקף וערכת החלפה תואם תמי4 עם תו תקן - פילטרים לתמי4",
+        "price_ils": 169,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "XCEX3GWKF0",
+        "title": "מעקף לתמי4, מסיר אבנית ופילטר עם תו תקן - פילטרים לתמי4",
+        "price_ils": 220,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "MVC4FBT3AI",
+        "title": "שלושה ראשים לסנן M9 מיקרופלטר - MicroFilter",
+        "price_ils": 249,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מיקרו"
+      },
+      {
+        "sku": "2U38A2J9OF",
+        "title": "ערכת החלפת 2 סננים Microfilter M9-F2 ללא סיליפוס",
+        "price_ils": 249,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "K9FL5NN3VL",
+        "title": "ערכה שנתית - זוג פילטר חיצוני ומנורה - פילטרים לתמי4",
+        "price_ils": 379,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, דגם Crystal"
+      },
+      {
+        "sku": "2JSCGLW7N1",
+        "title": "ערכה שנתית - שני פילטרים, מעקף ומנורה מקורית",
+        "price_ils": 399,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "כולל נורת UV, דגם Crystal"
+      },
+      {
+        "sku": "7KC7R3V5V6",
+        "title": "ערכה תואמת תמי 4- פילטר חיצוני ומנורה - פילטרים לתמי4",
+        "price_ils": 280,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": null,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "XMMC894EEB",
+        "title": "ערכה תואמת תמי 4- פילטר, מעקף ומנורה - פילטרים לתמי4",
+        "price_ils": 349,
+        "item_type": "uv_lamp",
+        "youtube_url": "https://www.youtube.com/watch?v=1J3Foj0LN_g",
+        "stock": 1,
+        "distinguishing": "כולל נורת UV, דגם Crystal"
+      },
+      {
+        "sku": "JYEM0KLJ99",
+        "title": "ערכת החלפה למיני בר עם זוג מסננים עם תו תקן",
+        "price_ils": 150,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 74,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "ES52GXJE2O",
+        "title": "ערכת החלפת 2 סננים Microfilter M9-F2 - MicroFilter",
+        "price_ils": 249,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 68,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "37FR240A",
+        "title": "ערכת החלפה שנתית לאוסמוזה M9 מיקרופילטר MicroFilter",
+        "price_ils": 330,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 75,
+        "distinguishing": "עם ממברנה, מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "YJQDN9D65U",
+        "title": "פילטר חיצוני לתמי עם תו תקן ישראלי - MicroFilter",
+        "price_ils": 80,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 35,
+        "distinguishing": "דגם Crystal"
+      },
+      {
+        "sku": "5BF2QFV7DD",
+        "title": "פילטר למקרר MicroFilter 2010F - MicroFilter",
+        "price_ils": 80,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מיקרו, דגם מתקדם"
+      },
+      {
+        "sku": "37FR245",
+        "title": "פילטר ממברנה M9 UF - Microfilter - MicroFilter",
+        "price_ils": 249,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 100,
+        "distinguishing": "עם ממברנה, דגם מיקרו, דגם מתקדם"
+      },
+      {
+        "sku": "IOC1YOCRHY",
+        "title": "ראש סנן M9 - MicroFilter | מריטל טיהור מים",
+        "price_ils": 119,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "37FR151",
+        "title": "ראש סנן U1 - MicroFilter | מריטל טיהור מים",
+        "price_ils": 99,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "ZPWJ3GV9G5",
+        "title": "שלושה פילטרים להחלפה למיני בר עם תקן ישראלי",
+        "price_ils": 210,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 77,
+        "distinguishing": "מסנן פחם, דגם Crystal"
+      },
+      {
+        "sku": "6ZZEQ5UZIN",
+        "title": "זוג מתאמים לצינור 6 ממ ל 8 ממ (לחיבור לתמי4)",
+        "price_ils": 25,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מתאם / אדפטור"
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_ro_generic",
+        "title_he": "הוראות התקנה למערכת אוסמוזה הפוכה",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%90%D7%95%D7%A1%D7%9E%D7%95%D7%96%D7%94_%D7%94%D7%A4%D7%95%D7%9B%D7%94"
+      },
+      {
+        "id": "install_aquaphor_osmo_pro",
+        "title_he": "מדריך התקנה — Aquaphor OSMO Pro (50/100)",
+        "source_url": "https://www.merital.co.il/page/%D7%9E%D7%93%D7%A8%D7%99%D7%9A_%D7%94%D7%AA%D7%A7%D7%A0%D7%94_Aquaphor_OSMO_Pro"
+      },
+      {
+        "id": "install_aquaphor_morion_ro101s",
+        "title_he": "הוראות התקנת מערכת Aquaphor Morion RO-101S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_Aquaphor_Morion_RO-101S"
+      },
+      {
+        "id": "install_aquaphor_ro70s",
+        "title_he": "מדריך התקנה Aquaphor RO-70S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-70S"
+      },
+      {
+        "id": "install_aquaphor_ro312s",
+        "title_he": "הוראות התקנת מערכת Aquaphor RO-312S",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA__Aquaphor_RO-312S"
+      },
+      {
+        "id": "replace_inline_line_filter",
+        "title_he": "מדריך החלפת פילטר קו (חיבור מהיר)",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA%20%D7%A4%D7%99%D7%9C%D7%98%D7%A8%20%D7%A7%D7%95%20%D7%9C%D7%9E%D7%99%D7%A0%D7%99%20%D7%91%D7%A8"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": [
+      "tami4_primo",
+      "tami4_edge",
+      "tami4_generic",
+      "rop_domo",
+      "tami4_family",
+      "tami4_bubblebar"
+    ]
+  },
+  {
+    "family_id": "omnipure",
+    "family_name_he": "Omnipure",
+    "hero_product": {
+      "sku": "NYUA0Y8QEE",
+      "title": "מערכת קירור מים תת-כיורית - מאושר לשבת מכון צומת - בר מים",
+      "price_ils": 2999,
+      "item_type": "other"
+    },
+    "products": [
+      {
+        "sku": "meri3usa",
+        "title": "מריטל 2+1 מערכת טיהור מים 3 שלבים USA | מריטל טיהור מים",
+        "price_ils": 399,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=oqq4ltdoWrw",
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "OMNIPURE_K2551",
+        "title": "מינרליזטור USA OMNIPURE K2551-BB - מסננים לאוסמוזה הפוכה",
+        "price_ils": 149,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, מאושר לשבת (צומת), 6 שלבים"
+      },
+      {
+        "sku": "osmo6usa",
+        "title": "אוסמוזה הפוכה 6 שלבים אמריקאית USA - מריטל 6",
+        "price_ils": 1049,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=SW9V0TJjYVE",
+        "stock": null,
+        "distinguishing": "עם ממברנה"
+      },
+      {
+        "sku": "E4XPIO8PZ8",
+        "title": "מערכת 3 שלבי סינון למיני בר - פילטר קו - פילטרים ומסננים",
+        "price_ils": 219,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 85,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "meri2usa",
+        "title": "מריטל 2 - מערכת טיהור מים 2 שלבים - USA | מריטל טיהור מים",
+        "price_ils": 349,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן משקעים, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "S889POJHYV",
+        "title": "מערכת טיהור מים Omnipure E5786 - Omnipure",
+        "price_ils": 549,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, מעמד / כן"
+      },
+      {
+        "sku": "NYUA0Y8QEE",
+        "title": "מערכת קירור מים תת-כיורית - מאושר לשבת מכון צומת - בר מים",
+        "price_ils": 2999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מאושר לשבת (צומת)"
+      },
+      {
+        "sku": "osmo5usa",
+        "title": "אוסמוזה הפוכה 5 שלבים אמריקאית USA - מריטל 5",
+        "price_ils": 950,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=SW9V0TJjYVE",
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "K2566",
+        "title": "מסנן קו K5566 – אלומינה להסרת פלואוריד - Omnipure",
+        "price_ils": 240,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "6K7GNQDDJQ",
+        "title": "בלוק פחם 0.5 מיקרון אומניפיור OMB934 Omnipure USA",
+        "price_ils": 149,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם מתקדם"
+      },
+      {
+        "sku": "OMB934-10M-OMNIPURE​",
+        "title": "פחם בלוק 10 מיקרון אומניפיור OMB934 Omnipure USA",
+        "price_ils": 69,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "0BL76CBXGE",
+        "title": "בלוק פחם 5 מיקרון אומניפיור OMB934 Omnipure USA",
+        "price_ils": 85,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "OMB934-Lead",
+        "title": "בלוק פחם 0.5 OMB934 Lead לסילוק עופרת, כספית, מתכות כבדות תוצרת ארה״ב",
+        "price_ils": 149,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "K2586",
+        "title": "סנן קו משולב אבנית Omnipure K2586 - Omnipure",
+        "price_ils": 90,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "0KMZPN959H",
+        "title": "מסנן קו Omnipure CL10RO - Omnipure | מריטל טיהור מים",
+        "price_ils": 80,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "E5786",
+        "title": "מסנן Omnipure E5786 - פילטרים | מריטל טיהור מים",
+        "price_ils": 240,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "V2556KL3L4",
+        "title": "Omnipure ELF XL - פילטרים | מריטל טיהור מים",
+        "price_ils": 299,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מתקדם"
+      },
+      {
+        "sku": "Omnipure_SCL_10",
+        "title": "סנו קו משולב אבנית Omnipure SCL 10 - Omnipure",
+        "price_ils": 80,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מתקדם"
+      },
+      {
+        "sku": "JZ2QWBNM7O",
+        "title": "החלפה של 6 המסננים המערכת אוסמוזה USA | מריטל טיהור מים",
+        "price_ils": 549,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "MMPGTKER26",
+        "title": "זוג מסננים משולבי אבנית Omnipure SCL 10 - Omnipure",
+        "price_ils": 150,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "H34P65PPM4",
+        "title": "זוג סנני קו משולב אבנית Omnipure K2586 - Omnipure",
+        "price_ils": 165,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "LH9A9MY9NP",
+        "title": "מסנן קו פחם קוקוס למקררים וקולרים Omnipure CL10RO",
+        "price_ils": 80,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "FJ5ISMQB9O",
+        "title": "מסנן קרמי - Omnipure | מריטל טיהור מים",
+        "price_ils": 100,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "B0CDXJISCJ",
+        "title": "מסנן פחם גרגירי פעיל OCB934-T/36 OMNIPURE - Omnipure",
+        "price_ils": 110,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "M0QBS440YD",
+        "title": "ערכת החלפה אמריקאית לאוסמוזה הפוכה 4 שלבים כולל ממברנה",
+        "price_ils": 449,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 71,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "cset_osmo_f_usa",
+        "title": "ערכת החלפה לאוסמוזה הפוכה USA - מסננים לאוסמוזה הפוכה",
+        "price_ils": 199,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=CRfU2DkZ_w4",
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "meri2use-set",
+        "title": "ערכת החלפה למערכת 2 שלבים USA - סט פילטרים למערכת 2 שלבים",
+        "price_ils": 119,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 49,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "QU6O72SKA5",
+        "title": "ערכת החלפה למערכת 3 שלבים USA + מנורה UV - סינון תת כיורי",
+        "price_ils": 360,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": 73,
+        "distinguishing": "כולל נורת UV, מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "TFPLT615IU",
+        "title": "ערכת החלפה למערכת 4 שלבים USA בשילוב KDF",
+        "price_ils": 450,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=CRfU2DkZ_w4",
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "FELHYXON91",
+        "title": "ערכת שנתית עם פילטר אמריקאי ונורה לתמי4 בייסיק / משרדי",
+        "price_ils": 399,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": "כולל נורת UV, מסנן פחם, דגם מיקרו"
+      },
+      {
+        "sku": "E5686",
+        "title": "פילטר E5686 תוצרת OMNIPURE ארה״ב (תואם Everpure H104)",
+        "price_ils": 279,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מתקדם"
+      },
+      {
+        "sku": "1LKS2XPSPI",
+        "title": "שלושה סנני קו משולב אבנית Omnipure K2586 - Omnipure",
+        "price_ils": 230,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "DSWY9Q8GTG",
+        "title": "שלישיית מסננים משולבי אבנית Omnipure SCL 10 - Omnipure",
+        "price_ils": 210,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "cset_osmo_fm_usa",
+        "title": "ערכת החלפה אמריקאית לאוסמוזה הפוכה כולל ממברנה",
+        "price_ils": 449,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "עם ממברנה, מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "filter_35",
+        "title": "מסננים למטהר מים 3 שלבים (3 ביתי סנן) USA",
+        "price_ils": 149,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 37,
+        "distinguishing": "מסנן פחם, דגם פרו"
+      },
+      {
+        "sku": "filter_36",
+        "title": "ערכת החלפה למערכת 5 שלבים USA | מריטל טיהור מים",
+        "price_ils": 280,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=CRfU2DkZ_w4",
+        "stock": 41,
+        "distinguishing": "מסנן משקעים, מסנן פחם, 3 שלבים"
+      },
+      {
+        "sku": "filter_4",
+        "title": "ערכת החלפה למערכת 4 שלבים USA | מריטל טיהור מים",
+        "price_ils": 199,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=CRfU2DkZ_w4",
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      },
+      {
+        "sku": "meri3usaset",
+        "title": "ערכת החלפה למערכת 3 שלבים USA | מריטל טיהור מים",
+        "price_ils": 175,
+        "item_type": "filter_only",
+        "youtube_url": "https://www.youtube.com/watch?v=CRfU2DkZ_w4",
+        "stock": null,
+        "distinguishing": "מסנן פחם, דגם מיקרו, דגם פרו"
+      }
+    ],
+    "guides": [],
+    "faq_items": [],
+    "compatibility_families": [
+      "tami4_primo",
+      "tami4_family",
+      "tami4_bubblebar",
+      "tami4_generic"
+    ]
+  },
+  {
+    "family_id": "klearbar",
+    "family_name_he": "קליר בר (Klearbar)",
+    "hero_product": {
+      "sku": "NYUA0Y8QEE",
+      "title": "מערכת קירור מים תת-כיורית - מאושר לשבת מכון צומת - בר מים",
+      "price_ils": 2999,
+      "item_type": "other"
+    },
+    "products": [
+      {
+        "sku": "37MC235",
+        "title": "פילטר SmartFilter Klearbar - מסננים למיני בר",
+        "price_ils": 180,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": 3,
+        "distinguishing": ""
+      },
+      {
+        "sku": "37kb601w",
+        "title": "Klearbar Cooler - מערכת קירור תת-כיורית - 10 ליטר בשעה",
+        "price_ils": 1999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 6,
+        "distinguishing": ""
+      },
+      {
+        "sku": "Panamera",
+        "title": "בר מים פנמרה Klearbar Panamera - בר מים | מריטל טיהור מים",
+        "price_ils": 1690,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 1,
+        "distinguishing": ""
+      },
+      {
+        "sku": "37KB655",
+        "title": "בר מים Klearbar Panamera Touch + פילטר מתנה - בר מים",
+        "price_ils": 1890,
+        "item_type": "filter",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "37KB700",
+        "title": "מנורה פנימית למיני בר KLEARBAR - מסננים למיני בר",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 0,
+        "distinguishing": ""
+      },
+      {
+        "sku": "NYUA0Y8QEE",
+        "title": "מערכת קירור מים תת-כיורית - מאושר לשבת מכון צומת - בר מים",
+        "price_ils": 2999,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מאושר לשבת (צומת)"
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_mini_bar",
+        "title_he": "מדריך התקנה עצמי למיני בר מים",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "id": "replace_mini_bar_compact_filter",
+        "title_he": "החלפת פילטרים למיני בר קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": []
+  },
+  {
+    "family_id": "olympic",
+    "family_name_he": "אולימפיק",
+    "hero_product": {
+      "sku": "RATB1RH1X5",
+      "title": "מיני בר - אולימפיק מיני בר 3 ברזים כולל מנגון שבת",
+      "price_ils": 1199,
+      "item_type": "faucet"
+    },
+    "products": [
+      {
+        "sku": "V4FMQO14JV",
+        "title": "התקנת מיני בר מים - תיקונים ותחזוקת מערכות טיהור מים",
+        "price_ils": 349,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 10,
+        "distinguishing": "מאושר לשבת (צומת)"
+      },
+      {
+        "sku": "RATB1RH1X5",
+        "title": "מיני בר - אולימפיק מיני בר 3 ברזים כולל מנגון שבת",
+        "price_ils": 1199,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "מאושר לשבת (צומת)"
+      },
+      {
+        "sku": "X0VUYIFBSG",
+        "title": "פאנל קדמי למיניבר אולימפיק 2/3 ברזים | מריטל טיהור מים",
+        "price_ils": 250,
+        "item_type": "faucet",
+        "youtube_url": null,
+        "stock": 6,
+        "distinguishing": ""
+      },
+      {
+        "sku": "SJC8O082DJ",
+        "title": "גוף חימום למיני בר - חלקי חילוף למיני בר",
+        "price_ils": 199,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": 96,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [
+      {
+        "id": "install_mini_bar",
+        "title_he": "מדריך התקנה עצמי למיני בר מים",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D"
+      },
+      {
+        "id": "replace_mini_bar_compact_filter",
+        "title_he": "החלפת פילטרים למיני בר קומפקט",
+        "source_url": "https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98"
+      }
+    ],
+    "faq_items": [],
+    "compatibility_families": []
+  },
+  {
+    "family_id": "brita",
+    "family_name_he": "BRITA (קנקני סינון)",
+    "hero_product": {
+      "sku": "RFB2GWCA8K",
+      "title": "Brita PURITY C150 Quell ST סנן וראש - פילטרים למכונות קפה",
+      "price_ils": 739,
+      "item_type": "filter"
+    },
+    "products": [
+      {
+        "sku": "PA6JL4TQDT",
+        "title": "סנן Brita PURITY C300 Quell ST - פילטרים למכונות קפה",
+        "price_ils": 699,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 4,
+        "distinguishing": ""
+      },
+      {
+        "sku": "K7882C4UI3",
+        "title": "Brita PURITY C50 Fresh - פילטרים למכונות קפה",
+        "price_ils": 499,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "RFB2GWCA8K",
+        "title": "Brita PURITY C150 Quell ST סנן וראש - פילטרים למכונות קפה",
+        "price_ils": 739,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 5,
+        "distinguishing": ""
+      },
+      {
+        "sku": "2KWD222480",
+        "title": "סנן Brita PURITY C150 Quell ST - פילטרים למכונות קפה",
+        "price_ils": 599,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 5,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TS0TX80AQO",
+        "title": "סנן Brita PURITY C50 Quell ST - פילטרים למכונות קפה",
+        "price_ils": 499,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 3,
+        "distinguishing": ""
+      },
+      {
+        "sku": "RBPT82B2EN",
+        "title": "סנן למים למערכת תת כיורית אלקטרה Brita PURITY C150",
+        "price_ils": 599,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 5,
+        "distinguishing": ""
+      },
+      {
+        "sku": "W1EBPYAMZR",
+        "title": "Brita PURITY C50 Quell ST סנן וראש - פילטרים למכונות קפה",
+        "price_ils": 639,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 5,
+        "distinguishing": ""
+      },
+      {
+        "sku": "LEPVMUVBIF",
+        "title": "עותק של סנן Brita PURITY C50 Quell ST | מריטל טיהור מים",
+        "price_ils": 499,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [],
+    "faq_items": [],
+    "compatibility_families": [
+      "hamat"
+    ]
+  },
+  {
+    "family_id": "kalyxx",
+    "family_name_he": "KalyxX IPS",
+    "hero_product": {
+      "sku": "OJOKORZIOX",
+      "title": "מרכך מים IPS KalyxX Active - KalyxX | מריטל טיהור מים",
+      "price_ils": 1990,
+      "item_type": "other"
+    },
+    "products": [
+      {
+        "sku": "OJOKORZIOX",
+        "title": "מרכך מים IPS KalyxX Active - KalyxX | מריטל טיהור מים",
+        "price_ils": 1990,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": "דגם מתקדם"
+      },
+      {
+        "sku": "NZVZENSLQK",
+        "title": "מרכך מים KalyxX BLUE LINE - KalyxX | מריטל טיהור מים",
+        "price_ils": 1290,
+        "item_type": "other",
+        "youtube_url": null,
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [],
+    "faq_items": [],
+    "compatibility_families": []
+  },
+  {
+    "family_id": "hamat",
+    "family_name_he": "חמת",
+    "hero_product": {
+      "sku": "RFB2GWCA8K",
+      "title": "Brita PURITY C150 Quell ST סנן וראש - פילטרים למכונות קפה",
+      "price_ils": 739,
+      "item_type": "filter"
+    },
+    "products": [
+      {
+        "sku": "PA6JL4TQDT",
+        "title": "סנן Brita PURITY C300 Quell ST - פילטרים למכונות קפה",
+        "price_ils": 699,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 4,
+        "distinguishing": ""
+      },
+      {
+        "sku": "K7882C4UI3",
+        "title": "Brita PURITY C50 Fresh - פילטרים למכונות קפה",
+        "price_ils": 499,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": null,
+        "distinguishing": ""
+      },
+      {
+        "sku": "RFB2GWCA8K",
+        "title": "Brita PURITY C150 Quell ST סנן וראש - פילטרים למכונות קפה",
+        "price_ils": 739,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 5,
+        "distinguishing": ""
+      },
+      {
+        "sku": "VC6N18R2QL",
+        "title": "מניראליזאטור פיולי גולד Purely Water - פילטרים ומסננים",
+        "price_ils": 149,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 5,
+        "distinguishing": "מסנן פחם"
+      },
+      {
+        "sku": "2KWD222480",
+        "title": "סנן Brita PURITY C150 Quell ST - פילטרים למכונות קפה",
+        "price_ils": 599,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 5,
+        "distinguishing": ""
+      },
+      {
+        "sku": "TS0TX80AQO",
+        "title": "סנן Brita PURITY C50 Quell ST - פילטרים למכונות קפה",
+        "price_ils": 499,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 3,
+        "distinguishing": ""
+      },
+      {
+        "sku": "W1EBPYAMZR",
+        "title": "Brita PURITY C50 Quell ST סנן וראש - פילטרים למכונות קפה",
+        "price_ils": 639,
+        "item_type": "filter",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": 5,
+        "distinguishing": ""
+      },
+      {
+        "sku": "LEPVMUVBIF",
+        "title": "עותק של סנן Brita PURITY C50 Quell ST | מריטל טיהור מים",
+        "price_ils": 499,
+        "item_type": "other",
+        "youtube_url": "https://www.youtube.com/watch?v=tlGkD99Pb_8",
+        "stock": null,
+        "distinguishing": ""
+      }
+    ],
+    "guides": [],
+    "faq_items": [],
+    "compatibility_families": [
+      "brita"
+    ]
+  },
+  {
+    "family_id": "pauza_rainbow",
+    "family_name_he": "Pauza Rainbow / מי עדן",
+    "hero_product": {
+      "sku": "GB9H0M9VJO",
+      "title": "ערכה שנתית למיני בר PAUZA MINI - שני סטים של סננים ונורה",
+      "price_ils": 599,
+      "item_type": "uv_lamp"
+    },
+    "products": [
+      {
+        "sku": "3HFGZLR9D7",
+        "title": "זוג מסננים למיני בר PAUZA MINI | מריטל טיהור מים",
+        "price_ils": 249,
+        "item_type": "filter_only",
+        "youtube_url": null,
+        "stock": 5,
+        "distinguishing": "מסנן משקעים, מסנן פחם"
+      },
+      {
+        "sku": "UN7VA445EZ",
+        "title": "מנורת UV למיני בר PAUZA MINI | מריטל טיהור מים",
+        "price_ils": 189,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": 93,
+        "distinguishing": "כולל נורת UV"
+      },
+      {
+        "sku": "GB9H0M9VJO",
+        "title": "ערכה שנתית למיני בר PAUZA MINI - שני סטים של סננים ונורה",
+        "price_ils": 599,
+        "item_type": "uv_lamp",
+        "youtube_url": null,
+        "stock": 14,
+        "distinguishing": "כולל נורת UV, מסנן משקעים, מסנן פחם"
+      }
+    ],
+    "guides": [],
+    "faq_items": [],
+    "compatibility_families": []
+  }
+]

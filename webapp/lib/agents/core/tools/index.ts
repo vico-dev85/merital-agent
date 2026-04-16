@@ -9,6 +9,7 @@ import { buildGetInstallationGuideTool } from './get-installation-guide';
 export type ToolExecutionContext = {
   priorQueryEmbeddings: Map<string, number[]>;
   queriesTriedThisTurn: string[];
+  activeFamilyId?: string | null;
 };
 
 export function buildTools(config: StoreConfig, execState: ToolExecutionContext) {

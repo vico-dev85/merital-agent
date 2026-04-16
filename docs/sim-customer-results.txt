@@ -1,0 +1,184 @@
+═══════════════════════════════════════════════════════════
+  Customer simulation — running 7 flows
+═══════════════════════════════════════════════════════════
+
+
+── Mini bar shopper — full flow (shopping_mini_bar) ──
+[productQA] intent=product_new (rule, 3ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=hot_cold_water_bar constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=RATB1RH1X5 alt=—
+[productQA] intent=product_followup (rule, 2ms)
+[followup-agent] action=answer pattern=price sku=RATB1RH1X5
+[productQA] intent=product_followup (rule, 2ms)
+[followup-agent] action=send_link pattern=link sku=RATB1RH1X5
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=search_new pattern=budget_down sku=RATB1RH1X5
+[productQA] followup-agent search_new: query="budget=cheap|hot_cold_water_bar"
+[product-new] extraction gated=false
+[product-new] decision: use_case=hot_cold_water_bar constraint=no_constraint budget=budget confidence=high
+[product-new] recommendation: action=recommend primary=RATB1RH1X5 alt=—
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=answer pattern=stock sku=RATB1RH1X5
+  ✓ [product_new       ] expect=product_new        | אני רוצה מיני בר
+     → מיני בר - אולימפיק מיני בר 3 ברזים כולל מנגון שבת ב-₪1199. רוצה שאשלח קישור?
+  ⚠ [product_followup_agent] expect=product_followup   | כמה זה עולה?
+     · price ask
+     → ₪1199.
+  ⚠ [product_followup_agent] expect=product_followup   | תן לי קישור
+     · link request
+     → מיני בר - אולימפיק מיני בר 3 ברזים כולל מנגון שבת https://www.merital.co.il/p/מיני_בר_-_אולימפיק_מיני_בר_3_ברזים_כולל_מנגון_שבת
+  ⚠ [followup_agent→product_new] expect=product_followup   | יש משהו יותר זול?
+     · budget down
+     → מיני בר - אולימפיק מיני בר 3 ברזים כולל מנגון שבת ב-₪1199. רוצה שאשלח קישור?
+  ⚠ [product_followup_agent] expect=product_followup   | יש במלאי?
+     · stock check
+     → אני בודק ומחזיר לך.
+
+── Tami4 owner — already replaced lamp (tami4_partial_replacement) ──
+[productQA] intent=product_new (rule, 1ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=tami4_replacement constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=Z3IY86D2SW alt=O0BRQNZFRU
+[productQA] intent=product_new (rule, 1ms)
+[slot-extractor] gated (established=tami4_replacement, words=6)
+[product-new] extraction gated=false
+[product-new] decision: use_case=tami4_replacement constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=clarify primary=— alt=—
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=search_new pattern=budget_down sku=Z3IY86D2SW
+[productQA] followup-agent search_new: query="budget=cheap|tami4_replacement"
+[product-new] extraction gated=false
+[product-new] decision: use_case=tami4_replacement constraint=no_constraint budget=budget confidence=high
+[product-new] recommendation: action=recommend primary=AX78A1ZMSP alt=—
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=send_link pattern=link sku=AX78A1ZMSP
+[productQA] intent=policy (rule, 0ms)
+  ✓ [product_new       ] expect=product_new        | יש לי תמי 4 ויש בעיה
+     → סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל ב-₪399. יש גם סנן פחם בלוק לתמי4 בייסיק ב-₪89. רוצה שאשלח קישור?
+  ✓ [product_new       ] expect=product_new        | החלפתי כבר את המנורה לא מזמן
+     · should infer filter_only
+     → איזה דגם יש לך — פרימו, פמילי, באבל, אדג׳, או בייסיק?
+  ⚠ [followup_agent→product_new] expect=product_followup   | מה הכי זול?
+     · budget shift
+     → מנורת UV תואמת לתמי4 פמילי / פרימו / באבל-בר ב-₪199. רוצה שאשלח קישור?
+  ⚠ [product_followup_agent] expect=product_followup   | שלח לי את זה
+     · affirm/link
+     → מנורת UV תואמת לתמי4 פמילי / פרימו / באבל-בר https://www.merital.co.il/p/מנורת_UV_תואמת_לתמי4_פמילי___פרימו___באבל-בר
+  ✓ [policy            ] expect=policy             | כל כמה זמן צריך להחליף?
+     · lifecycle
+     → בדרך כלל, צריך להחליף פילטר משקעים כל 6 חודשים, פילטר פחם כל 6-12 חודשים, וממברנת אוסמוזה כל 2-3 שנים. אם יש זרימה חלשה, טעם שונה או מים עכורים אחרי החלפה שלא חולפים, כדאי לבדוק את הפילטרים.
+
+── Whole house scale + budget (whole_house_scale) ──
+[productQA] intent=product_new (llm, 727ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=whole_house_scale constraint=whole_house_entry budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=avnitondual alt=—
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=search_new pattern=budget_down sku=avnitondual
+[productQA] followup-agent search_new: query="budget=cheap|whole_house_scale"
+[product-new] extraction gated=false
+[product-new] decision: use_case=whole_house_scale constraint=no_constraint budget=budget confidence=high
+[product-new] recommendation: action=recommend primary=ZGEKMEWD23 alt=—
+[productQA] intent=policy (rule, 0ms)
+[productQA] intent=policy (rule, 0ms)
+  ✓ [product_new       ] expect=product_new        | יש לי אבנית בכל הבית
+     → אבניתון כפול - מערכת דואלית לסינון וטיפול מאבנית ב-₪499. רוצה שאשלח קישור?
+  ⚠ [followup_agent→product_new] expect=product_followup   | מה הכי זול?
+     · budget down
+     → אבניתון פלוס - מערכת סיליפוס נגד אבנית אחרי השעון ב-₪329. רוצה שאשלח קישור?
+  ✓ [policy            ] expect=policy             | כמה עולה התקנה?
+     · tech pricing
+     → מחירי התקנה הם כדלקמן: התקנת מערכת מתחת לכיור ב-₪350, התקנת מערכת בכניסה לבית ב-₪400. רוצים שאעזור במשהו נוסף?
+  ✓ [policy            ] expect=policy             | מה האחריות?
+     · warranty
+     → אחריות מריטל כוללת: 12 חודשים למערכות עיקריות כמו אוסמוזה הפוכה ומערכות נגד אבנית, ו-3 חודשים למסננים ולנורות UV. האחריות מתבטלת אם ההתקנה אינה על ידי טכנאי מוסמך. יש מגבלות על נזקים מסוימים.
+
+── Policy + maintenance + symptom + conceptual (policy_and_info) ──
+[productQA] intent=policy (rule, 0ms)
+[productQA] intent=policy (rule, 0ms)
+[productQA] intent=policy (rule, 0ms)
+[productQA] intent=policy (rule, 0ms)
+[productQA] intent=policy (rule, 0ms)
+  ✓ [policy            ] expect=policy             | כמה עולה משלוח לבאר שבע?
+     · shipping cost
+     → משלוח לבאר שבע עולה ₪39 או ₪25 בהזמנה מעל ₪249. זמני המשלוח הם 3-7 ימי עסקים.
+  ✓ [policy            ] expect=policy             | יש משלוח חינם?
+     · shipping free
+     → משלוח חינם אפשרי בהזמנה מעל ₪249. אפשר לבחור בין משלוח לנקודת איסוף ב-₪25 או שליח הביתה ב-₪39, כאשר בכל אחד מהם יש הנחה אם מזמינים מעל הסכום הזה.
+  ✓ [policy            ] expect=policy             | מתי צריך להחליף ממברנה באוסמוזה?
+     · lifecycle
+     → ממברנה באוסמוזה צריך להחליף כל 2-3 שנים. סימנים לכך שצריך להחליף כוללים זרימה חלשה, טעם שונה או מים עכורים אחרי החלפה שלא חולפת.
+  ✓ [policy            ] expect=policy             | מים עכורים, מה הסיבה?
+     · symptom
+     → מים עכורים יכולים להיות בעקבות בועות אוויר קטנות אחרי החלפת פילטר. הרץ את הברז 3-4 דקות, וזה אמור להתבהר. אם המצב לא משתפר עד מחר, תחזור ונבדוק.
+  ✓ [policy            ] expect=policy             | מה זה אוסמוזה?
+     · conceptual
+     → אוסמוזה הפוכה היא שיטת סינון שמביאה מים לעבור דרך ממברנה דקה, המסננת כ-99% מהמומסים, כולל מינרלים, כלור, חיידקים ומזהמים. היא יעילה במיוחד באזורים עם מים קשים.
+
+── Browse + guide + escalation (browse_guide_escalation) ──
+[productQA] intent=browse (rule, 0ms)
+[browse] matched id=mini_bar
+[productQA] intent=browse (rule, 0ms)
+[browse] matched id=anti_scale
+[productQA] intent=guide (rule, 0ms)
+[guide] matched id=tami4_replace_filter url=https://www.merital.co.il/page/החלפת_פילטר_פנימי_תואם_בתמי4
+  ✓ [browse            ] expect=browse             | תראה לי מיני ברים שלכם
+     · browse
+     → הנה מיני ברים: https://www.merital.co.il/c/מיני_בר_מים
+  ✓ [browse            ] expect=browse             | תראה לי פתרונות נגד אבנית
+     · browse anti-scale
+     → הנה פתרונות נגד אבנית: https://www.merital.co.il/c/מניעת-אבנית
+  ✓ [guide             ] expect=guide              | יש לכם מדריך להחלפת פילטר תמי 4?
+     · guide
+     → החלפת פילטר פנימי תואם בתמי 4: https://www.merital.co.il/page/החלפת_פילטר_פנימי_תואם_בתמי4
+  ✓ [escalation        ] expect=escalation         | אני רוצה לדבר עם נציג
+     · escalation
+     → בוודאי. אני מעביר את הפנייה לבעל החנות, הוא יחזור אליך בהקדם.
+
+── Edge case: link request without context (orphan_followup) ──
+[productQA] intent=product_followup (llm, 791ms)
+[followup-agent] action=send_link pattern=link sku=הSKU מהקונטקסט
+  ✓ [product_followup_agent] expect=*                  | שלח לי את זה
+     · orphan — should clarify, not fall to legacy
+     → שם המוצר <URL>
+
+── Renter without drilling (rental_no_drill) ──
+[productQA] intent=product_new (llm, 650ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=renter_no_drill budget=unspecified confidence=medium
+[product-new] recommendation: action=recommend primary=meri_top alt=22VN9ARUUX
+[productQA] intent=policy (rule, 0ms)
+  ✓ [product_new       ] expect=product_new        | אני בדירה שכורה ולא יכול לקדוח, יש פתרון?
+     → מערכת טיהור ללא חור בשיש והתקנה עצמית פשוט ב-₪499. יש גם אוסמוזה הפוכה  Aquaphor Morion RO-101S + התקנה חינם ב-₪1800. רוצה שאשלח קישור?
+  ✓ [policy            ] expect=*                  | מה ההבדל בין שתי האפשרויות?
+     · compare — likely legacy
+     → אוסמוזה הפוכה משתמשת בממברנה דקה המסננת 99% מהמומסים, מה שתורם לאיכות מים גבוהה וטיפול במים קשים. היא דורשת החלפת פילטרים כל 6-12 חודשים וממברנה כל 2-3 שנים. המערכת ללא חור בשיש מציעה פתרון פשוט יותר,
+
+═══════════════════════════════════════════════════════════
+  SUMMARY
+═══════════════════════════════════════════════════════════
+
+Handler hit rate (26 turns total):
+  policy                9 (35%)
+  product_new           5 (19%)
+  product_followup_agent  5 (19%)
+  followup_agent→product_new  3 (12%)
+  browse                2 (8%)
+  guide                 1 (4%)
+  escalation            1 (4%)
+
+Cheap path hit rate: 26/26 (100%)
+
+Routing expectation misses: 7
+  ⚠ [shopping_mini_bar #1] expected product_followup, got product_followup_agent — "כמה זה עולה?"
+  ⚠ [shopping_mini_bar #2] expected product_followup, got product_followup_agent — "תן לי קישור"
+  ⚠ [shopping_mini_bar #3] expected product_followup, got followup_agent→product_new — "יש משהו יותר זול?"
+  ⚠ [shopping_mini_bar #4] expected product_followup, got product_followup_agent — "יש במלאי?"
+  ⚠ [tami4_partial_replacement #2] expected product_followup, got followup_agent→product_new — "מה הכי זול?"
+  ⚠ [tami4_partial_replacement #3] expected product_followup, got product_followup_agent — "שלח לי את זה"
+  ⚠ [whole_house_scale #1] expected product_followup, got followup_agent→product_new — "מה הכי זול?"
+
+Red flags raised: 0
+
+Done.

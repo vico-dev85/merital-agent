@@ -403,7 +403,7 @@ guides:
   - id: install_mini_bar
     title_he: "מדריך התקנה עצמי למיני בר מים"
     page_title: "הוראות התקנת מיני בר מים"
-    product_families: [mini_bar, compact_bar]
+    product_families: [mini_bar, compact_bar, olympic, klearbar]
     source_url: https://www.merital.co.il/page/%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A0%D7%AA_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%9E%D7%99%D7%9D
     summary_he: "התקנת מיני בר על השיש — מיקום עם אוורור 10-20 ס״מ מהקיר, חיבור דרך ברז הזנה מפצל 3/8 ל-6 מ״מ, מסנן Microfilter K2010 עם תו תקן."
     equipment_he:
@@ -433,7 +433,7 @@ guides:
   - id: replace_mini_bar_compact_filter
     title_he: "החלפת פילטרים למיני בר קומפקט"
     page_title: "החלפת פילטר מיני בר קומפקט"
-    product_families: [mini_bar, compact_bar]
+    product_families: [mini_bar, compact_bar, olympic, klearbar]
     source_url: https://www.merital.co.il/page/%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A4%D7%99%D7%9C%D7%98%D7%A8_%D7%9E%D7%99%D7%A0%D7%99_%D7%91%D7%A8_%D7%A7%D7%95%D7%9E%D7%A4%D7%A7%D7%98
     summary_he: "החלפת פילטרים במיני בר קומפקט — סגירת מים וניתוק חשמל לפני, סיבוב עם כיוון השעון להסרה, איפוס מונה ליטרים לאחר ההחלפה."
     steps_he:

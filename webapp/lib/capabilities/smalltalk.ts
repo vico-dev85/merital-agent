@@ -15,11 +15,10 @@ const THANKS_RE =
   /^(תודה|אחלה|מעולה|מושלם|סבבה|אין בעד מה|כל טוב|להתראות|ביי|thanks|thank you|bye)(?:\s|[!?,.]|$)/i;
 
 // Max word count for a message to be considered pure smalltalk.
-// Longer messages likely contain substantive content that should flow to productQA.
-// Set to 2 because a pure Hebrew greeting/thanks is almost always 1-2 words
-// ("שלום", "תודה רבה", "בוקר טוב") — anything longer usually has real content
-// (e.g., "היי החלטתי לקנות מיניבר" = greeting + clear intent).
-const MAX_SMALLTALK_WORDS = 2;
+// Set to 3 to catch common 3-word greetings like "שלום ערב טוב", "אהלן מה נשמע",
+// "שלום יש שאלה" — while still letting 4+ word messages with real content through
+// (e.g., "היי אני צריך פילטר" = greeting + clear intent).
+const MAX_SMALLTALK_WORDS = 3;
 
 // Try to match greeting/thanks patterns. Returns null if no match → router continues.
 // Zero LLM cost, instant response for the most common trivial turns.
@@ -35,7 +34,7 @@ export function trySmalltalk(message: string): CapabilityResult | null {
   if (GREETING_RE.test(trimmed)) {
     return {
       action: 'answer',
-      text: 'שלום! איך אפשר לעזור? אני כאן כדי לענות על שאלות לגבי מוצרי הסינון וטיפול במים של מריטל.',
+      text: 'היי! במה אפשר לעזור?',
       products: [],
       capability: CAPABILITY_NAME,
     };

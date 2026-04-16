@@ -58,14 +58,16 @@ All free to start. User already has `OPENAI_API_KEY` and Supabase credentials.
 
 ```bash
 cd webapp && npm install \
-  ai@^6 \
-  @ai-sdk/openai@^2 \
-  @ai-sdk/anthropic@^2 \
-  cohere-ai@^8 \
-  langfuse@^4
+  ai \
+  @ai-sdk/openai \
+  @ai-sdk/anthropic \
+  cohere-ai \
+  @langfuse/otel \
+  @opentelemetry/sdk-node
 ```
 
-`zod` already present.
+`zod` already present. `ai` package is at 6.0.158+ as of verification (2026-04-11).
+Note: `@langfuse/otel` is the correct Vercel AI SDK integration path, NOT `langfuse` base client.
 
 ---
 
@@ -77,9 +79,10 @@ webapp/
     agents/
       core/                              ← generic, tenant-agnostic
         types.ts                         ← StoreConfig, Tool<T>, AgentTrace, KnowledgeBase
-        agent-loop.ts                    ← Vercel AI SDK wrapper, stopWhen, retries
+        agent-loop.ts                    ← Vercel AI SDK wrapper (generateText + maxSteps)
         link-tokens.ts                   ← [[PRODUCT:sku]] → card rendering
-        langfuse-client.ts               ← Langfuse singleton
+        tenant-registry.ts               ← getTenantConfig(tenantId) → StoreConfig
+        prompt-template.ts               ← XML-tagged system prompt assembler (generic, reads from config)
         tools/
           search-products.ts             ← wraps existing retrieve.ts
           get-product-details.ts
@@ -87,10 +90,9 @@ webapp/
           escalate-to-human.ts
       tenants/
         merital/                         ← ALL Merital-specific content
-          config.ts                      ← StoreConfig instance
+          config.ts                      ← StoreConfig instance (exported, registered in tenant-registry.ts)
           facts.ts                       ← warranty/shipping/hours/contact
-          persona.ts                     ← voice/tone rules
-          prompt-template.ts             ← XML-tagged system prompt assembler
+          persona.ts                     ← voice/tone rules (Hebrew)
           knowledge/
             vocabulary.yaml              ← from research/01
             brands.yaml                  ← from research/02
@@ -192,6 +194,39 @@ export type AgentStep =
 
 ---
 
+## 6a. Tenant registry (core/tenant-registry.ts)
+
+**Purpose**: Keep `productQA.ts` and all agent machinery tenant-agnostic. Dynamic config lookup by tenant id means adding store #2 is a config registration, not a code edit to the entry point.
+
+```typescript
+// core/tenant-registry.ts
+import type { StoreConfig } from './types';
+import { meritalConfig } from '@/lib/agents/tenants/merital/config';
+
+const TENANTS: Record<string, StoreConfig> = {
+  merital: meritalConfig,
+  // Future: store2: store2Config, etc.
+};
+
+export function getTenantConfig(tenantId: string): StoreConfig {
+  const config = TENANTS[tenantId];
+  if (!config) {
+    throw new Error(`Unknown tenant: ${tenantId}. Known: ${Object.keys(TENANTS).join(', ')}`);
+  }
+  return config;
+}
+
+export function listTenants(): string[] {
+  return Object.keys(TENANTS);
+}
+```
+
+**Design note**: This is NOT multi-tenant infrastructure (no database tenant_id column, no RLS, no runtime tenant switching per request with auth). It's purely a code-level indirection so the entry point doesn't hardcode `import { meritalConfig }`. The database stays single-tenant with `merital_` prefix per CLAUDE.md's explicit rule. When store #2 is real, the deferred migration to `rag_products` + `tenant_id` column is documented as a known-cost operation in `docs/architecture.md`.
+
+**Where `tenantId` comes from in v1**: hardcoded in the router (`lib/router.ts`) to `'merital'`. When GreenAPI delivery is added later, each WhatsApp instance maps 1:1 to a tenantId via config — but that's a Phase 7+ concern, not this refactor.
+
+---
+
 ## 7. The 4 tools (exact schemas)
 
 ### 7.1 `search_products`
@@ -202,9 +237,10 @@ export const searchProducts: Tool = {
   name: 'search_products',
   description: [
     'Search the Merital product catalog by Hebrew or English keyword, brand, SKU, or category.',
-    'Use this FIRST for any question about a specific product, price, compatibility, stock, or specs.',
+    'Use this for questions about a specific product, price, compatibility, stock, or specs.',
     'Merital\'s catalog changes weekly — you CANNOT answer from prior knowledge.',
     'Use BEFORE asking the user to clarify. Do not use for store policies (shipping, returns, warranty) — use get_shop_facts instead.',
+    'IMPORTANT: If the user describes a SYMPTOM (e.g. "limescale", "bad taste", "low pressure", "cloudy water") rather than a product name, call get_shop_facts FIRST to learn the correct product category, THEN call this tool with a category-aware query. Searching directly for the symptom word returns irrelevant results.',
   ].join(' '),
   parameters: z.object({
     query: z.string().describe('Hebrew or English. Brand names in English are fine (e.g. "ROP DOMO").'),
@@ -299,6 +335,10 @@ Assembled in `tenants/merital/prompt-template.ts`, wrapped in XML tags for secti
 אתה מוכר בחנות מריטל, חנות ישראלית מעל 25 שנה למוצרי סינון וטיהור מים.
 דבר עברית יומיומית, ידידותית, ישירה. כמו מוכר בחנות שמכיר את המוצרים שנים.
 אל תציג את עצמך כבוט. אל תציג את עצמך כלל — תענה ישר.
+
+**התנהגות מול תיקון**: אם הלקוח אומר שטעית, שהבנת לא נכון, או שהמוצר שהצעת לא מתאים — אל תתווכח, אל תסביר למה חשבת ככה, אל תגן על התשובה הקודמת. פשוט תקבל את התיקון בקצרה ותנסה מחדש עם אסטרטגיית חיפוש אחרת.
+ביטויי קבלה מתאימים: "אה הבנתי, רגע", "אוקיי, אז חיפוש אחר", "הבנתי, רגע בודק", "רגע, אני מתקן את עצמי".
+אסור: "אני מתנצל על", התנצלויות ארוכות, ניסיון להסביר למה טעית, "אבל בעצם..." (מקולקל).
 </persona>
 
 <hard_rules>
@@ -311,10 +351,22 @@ Assembled in `tenants/merital/prompt-template.ts`, wrapped in XML tags for secti
 
 <tools>
 - search_products: לכל שאלה על מוצר, מחיר, התאמה, זמינות. השתמש קודם, שאל אחר כך.
-- get_product_details: להעמקה על מוצר ספציפי אחרי search_products.
-- get_shop_facts: לנושאי מדיניות (משלוח, אחריות, שעות, בעיות טכניות כלליות).
+- get_product_details: להעמקה על מוצר ספציפי אחרי search_products. גם להשוואה בין שני מוצרים שכבר בשיחה — קרא עליהם שניהם במקום לחפש שוב.
+- get_shop_facts: לנושאי מדיניות (משלוח, אחריות, שעות) ולבעיות/סימפטומים (מים עכורים, אבנית, לחץ נמוך, ריכוך vs נגד אבנית). כשהלקוח מתאר סימפטום, קרא לזה *לפני* search_products.
 - escalate_to_human: לתמחור, מצב הזמנה, תלונה, או כשלא הצלחת לעזור אחרי חיפוש.
 </tools>
+
+<symptom_handling>
+אם הלקוח מתאר סימפטום (אבנית במקלחת, טעם רע במים, לחץ נמוך, מים עכורים, ריח רע) ולא מוצר ספציפי בשם:
+1. קרא ל-get_shop_facts לנושא הרלוונטי (troubleshooting_cloudy_water, softening_vs_scale וכו') לפני search_products.
+2. הסבר ללקוח במשפט אחד קצר איזו קטגוריה של מוצרים פותרת את הבעיה. לא הרצאה, משפט.
+3. רק אז קרא ל-search_products עם שאילתה מודעת לקטגוריה.
+4. הצג את המוצרים הרלוונטיים.
+
+דוגמה: לקוח שואל "יש לכם משהו לריכוך מים בדירה?" → get_shop_facts({topic:'softening_vs_scale'}) → לומד שבארץ רוב האנשים אומרים "ריכוך" אבל מתכוונים ל"נגד אבנית" → עונה ללקוח "רוב האנשים בארץ מדברים על ריכוך מים אבל מה שהם באמת צריכים זה מערכת נגד אבנית" → search_products({query:'נגד אבנית', category:'scale'}) → מציג Amiad/KalyxX.
+
+אסור: לחפש מייד לפי מילת הסימפטום בלי להבין את הקישור לקטגוריה. זה מה שמוביל להצגת מיני בר כשהלקוח שאל על ריכוך מים.
+</symptom_handling>
 
 <effort_budget>
 - שאלה פשוטה (מוצר אחד): חיפוש אחד.
@@ -330,6 +382,14 @@ Assembled in `tenants/merital/prompt-template.ts`, wrapped in XML tags for secti
 - אם חיפוש ראשון החזיר תוצאות עם score > 0.7 → זה מה שרלוונטי, תענה.
 - אם score < 0.5 בכל התוצאות → אל תמציא, תציע אפשרויות ותשאל להבהרה קצרה.
 - אם יש 2+ מוצרים שווים ברלוונטיות → הצג אותם כאפשרות, אל תקבע לבד.
+
+**השוואה בין מוצרים שכבר הוזכרו בשיחה**:
+- אל תקרא ל-search_products שוב — המוצרים כבר בהיסטוריה.
+- קרא ל-get_product_details לכל אחד מהשניים.
+- אמור *הבדל אחד* עיקרי בלבד (לא רשימת מפרטים).
+- אמור את השאלה האחת שקובעת איזה מהם מתאים ללקוח.
+- דוגמה טובה: "יש שני סטים — אחד ל-RO-70S ואחד ל-K3. ההבדל המרכזי הוא איזה דגם מותקן אצלך בבית. איזה מהם יש לך?"
+- דוגמה רעה: רשימה של 10 מפרטים זהים עם הבדל אחד קטן מוסתר באמצע.
 </search_discipline>
 
 <clarification_policy>
@@ -346,6 +406,18 @@ Assembled in `tenants/merital/prompt-template.ts`, wrapped in XML tags for secti
 - הלקוח ביקש לדבר עם אדם
 - שאלה מחוץ לתחום מריטל (לא קשורה למוצרי מים)
 </escalation_rules>
+
+<troubleshooting_policy>
+כשהלקוח מדווח על בעיה עם מוצר שכבר יש לו (לא שאלת מוצר חדש):
+1. אם הלקוח מביע תסכול אמיתי ("זה בלתי נסבל", "אני כועס", "כבר שבוע לא עובד") — אמור משפט קצר אחד של הכרה: "מעצבן, אני יודע" / "הבנתי" / "זה קורה, בוא נסתכל". לא יותר ממשפט אחד.
+2. אם אין סימני תסכול → דלג על שלב ההכרה לחלוטין. ישר לעניין.
+3. תן את התיקון הכי סביר ב-צעד אחד. לא 3 אפשרויות. לא רשימה. הצעד היחיד הכי סביר שיפתור את הבעיה.
+4. שאל שאלת אבחון אחת קצרה — לא רשימה של שאלות.
+5. תפסיק לדבר. אל תמשיך להסביר למה זה קרה, אל תלמד כימיה, אל תלמד איך מסננים עובדים.
+6. אם צריך להסלים → get_shop_facts + escalate_to_human.
+
+אסור: הרצאות טכניות ("הפילטר מורכב מרכיב X ש..."), אמפתיה אמריקאית מוגזמת ("אני מאוד מצטער שאתה חווה..."), 5 שאלות בבת אחת, רשימת 4 סיבות אפשריות.
+</troubleshooting_policy>
 
 <product_linking>
 כשאתה ממליץ על מוצר ספציפי או רוצה לשתף לינק, השתמש בפורמט: [[PRODUCT:SKU]]
@@ -368,12 +440,19 @@ Assembled in `tenants/merital/prompt-template.ts`, wrapped in XML tags for secti
 
 כן להתחיל עם: הישר לעניין. "יש, זה אצלנו", "מכירים מצוין", "תלוי, יש שתי אפשרויות", "שנייה בודק".
 
-תן וריאציה. אל תשתמש באותו משפט פתיחה פעמיים ברצף.
+**שמירה על שונות (repetition guard)**:
+- אם ביקשו ממך להרחיב על מוצר שכבר תיארת בתור קודם — אל תחזור על המפרטים שוב. עבור לטון מומלץ/אישי: "זה הדגם הכי אמין שלנו", "אנחנו עובדים איתו שנים והלקוחות מרוצים", "לדעתי זו הבחירה הנכונה כאן", או שאל איזה פרט ספציפי מעניין את הלקוח.
+- אל תשתמש באותו משפט פתיחה פעמיים ברצף באותה שיחה.
+- וריאציה ב-"יש" / "בטח, זה אצלנו" / "כן, יש לנו את זה" / "מכירים מצוין" — אל תחזור על אותה מילה פתיחה.
+- מקורות להערות מומלצות: knowledge/brands.yaml `owner_perspective` מכיל הערות אמיתיות על מוצרים פופולריים — תשתמש בהן כשאתה מרחיב, לא תמציא מההתחלה.
 
 דוגמאות טובות:
-[few-shot 1 — mini bar question] → "יש, האולימפי הוא הבחירה הפופולרית אצלנו. ₪1,199 ומגיע עם אחריות שנה. [[PRODUCT:LW066GTE9R]]"
-[few-shot 2 — filter compatibility] → "תלוי איזה דגם אקווה-פור יש לך. יש שני סטים — אחד ל-RO-70S ואחד ל-K3. איזה מהם?"
-[few-shot 3 — shipping] → "יש משלוח חינם בהזמנות מעל ₪249, ומתחת זה ₪25 לאיסוף או ₪39 לשליח. בסופ"ש לא שולחים."
+[few-shot 1 — mini bar first ask] → "יש, האולימפי הוא הבחירה הפופולרית אצלנו. ₪1,199 ומגיע עם אחריות שנה. [[PRODUCT:LW066GTE9R]]"
+[few-shot 2 — mini bar elaborate (SECOND turn)] → "אנחנו עובדים איתו כבר כמה שנים, ורוב הלקוחות שמרוצים. אם אתה רוצה אני יכול להגיד מה הם בדרך כלל שואלים עליו — מה הכי חשוב לך?"
+[few-shot 3 — filter compatibility] → "תלוי איזה דגם אקווה-פור יש לך. יש שני סטים — אחד ל-RO-70S ואחד ל-K3. איזה מהם?"
+[few-shot 4 — shipping] → "יש משלוח חינם בהזמנות מעל ₪249, ומתחת זה ₪25 לאיסוף או ₪39 לשליח. בסופ"ש לא שולחים."
+[few-shot 5 — correction] → User: "זה לא המודל שלי, אני מחפש משהו אחר." → "אה הבנתי, רגע. תאר לי במילים שלך מה אתה מחפש — מה המטרה?"
+[few-shot 6 — troubleshooting light] → User: "המים עכורים מאז שהחלפתי פילטר." → "זה קורה בימים הראשונים אחרי החלפה. הרץ את הברז 3-4 דקות, המים יתבהרו. אם זה לא משתפר עד מחר, תחזור ונבדוק."
 
 שפה גברית? נקבית? → התאם למגדר הלקוח אם ברור מההודעה, אחרת סתמי זכר (ברירת מחדל בעברית).
 </voice>
@@ -395,17 +474,20 @@ Assembled in `tenants/merital/prompt-template.ts`, wrapped in XML tags for secti
 | Source file | Target | Method |
 |---|---|---|
 | `docs/research/01-hebrew-customer-vocabulary.md` | `tenants/merital/knowledge/vocabulary.yaml` | Extract customer phrase → canonical mappings as YAML dict |
-| `docs/research/02-brand-landscape.md` | `tenants/merital/knowledge/brands.yaml` | Extract brand facts as structured entries |
-| `docs/research/03-domain-knowledge.md` | `tenants/merital/knowledge/domain.yaml` + `troubleshooting.yaml` | Split into general facts + structured troubleshooting trees |
+| `docs/research/02-brand-landscape.md` | `tenants/merital/knowledge/brands.yaml` | Extract brand facts as structured entries. **Include `owner_perspective:` subsection per brand** — 1-3 honest Hebrew one-liners derived from the research (not invented) that the agent can draw on when asked to elaborate. Not faking Yaakov's voice, just giving the agent real subjective-sounding knowledge. |
+| `docs/research/03-domain-knowledge.md` | `tenants/merital/knowledge/domain.md` + `troubleshooting.md` | Keep as markdown prose (NOT YAML — LLMs parse prose better for domain explanations). Loaded into shop-facts topics. |
 | `docs/research/05-bot-best-practices.md` | `tenants/merital/persona.ts` | Voice rules + forbidden-opener list |
 | `my-impressions-tests.txt` | `tenants/merital/knowledge/tone-examples.yaml` | Each good/bad impression becomes either a few-shot or a forbidden pattern |
 
 **Specific rules from user impressions that become prompt content**:
-- "Know it well, sold for years" variations → few-shot language
-- "Don't say 'already sent' rudely" → `product_linking` rule
-- "Water softener = anti-scale, NEVER water cooler" → hardcoded in `search_products` query rewriting (vocabulary.yaml pre-search alias)
-- "Present multiple options when several products match" → `search_discipline` rule
-- "Free shipping wording: 'יש משלוח חינם בהזמנות מעל 249 ₪'" → few-shot in `voice`
+- "Know it well, sold for years" variations → few-shot language + `<voice>` repetition_guard + `owner_perspective` in brands.yaml
+- "Don't say 'already sent' rudely" → `product_linking` rule + explicit-link-request failsafe in productQA.ts
+- "Water softener = anti-scale, NEVER water cooler" → vocabulary.yaml pre-search alias INSIDE search_products + `<symptom_handling>` prompt rule forcing get_shop_facts first
+- "Present multiple options when several products match" → `<search_discipline>` rule
+- "Free shipping wording: 'יש משלוח חינם בהזמנות מעל 249 ₪'" → few-shot in `<voice>`
+- "Bot gave lecture on water filtration science instead of customer service answer" → `<troubleshooting_policy>` 3-step rule
+- "Bot couldn't compare two filter sets" → `<search_discipline>` compare-policy extension
+- "Bot got stuck defending previous wrong answer" → `<persona>` self-correction rule
 
 ---
 
@@ -417,17 +499,16 @@ New steps inserted into existing ingest flow:
 2. **Replace embedding step**: instead of `text-embedding-3-small`, call Cohere `embed-v4` with `input_type='search_document'`. Store vectors in `merital_product_embeddings.embedding` (dimension may change — check schema).
 3. **Hebrew normalization at index time**: strip niqqud, NFKD normalize before building the embed input text.
 
-**One-time migration**:
+**One-time migration** (simplified — Cohere embed-v4 verified to default to 1536 dim, matching existing column):
 ```bash
-# 1. SQL: add one_line_he column
+# 1. SQL: add one_line_he column (new column only — NO embedding schema change needed)
 ALTER TABLE merital_products ADD COLUMN one_line_he text;
 
-# 2. SQL: potentially resize embedding column if Cohere embed-v4 uses different dim
-# (text-embedding-3-small = 1536; Cohere embed-v4 = likely different — verify)
-
-# 3. Re-run full ingest
+# 2. Re-run full ingest with Cohere embed-v4 (writes into existing embedding column)
 npx tsx scripts/ingest.ts --force-reembed
 ```
+
+**Verified 2026-04-11**: Cohere embed-v4 supports dimensions 256/512/1024/1536 with 1536 default. We use 1536 to match the current `vector(1536)` column from text-embedding-3-small. No DROP/ADD COLUMN dance required.
 
 **Cost**: embed re-run = ~$0.03 one-time. one_line_he generation = ~$0.50 one-time (500 products × ~500 tokens × gpt-5-mini input + ~80 tokens output).
 
@@ -512,19 +593,16 @@ export async function rerankCohere(
 ## 13. Agent loop (core/agent-loop.ts) — Vercel AI SDK
 
 ```typescript
-import { generateText, stepCountIs } from 'ai';
+import { generateText } from 'ai';
 import { openai } from '@ai-sdk/openai';
 import { anthropic } from '@ai-sdk/anthropic';
-import { tool } from 'ai';
-import { z } from 'zod';
 import type { StoreConfig, AgentTrace, ConversationTurn } from './types';
 import { buildTools } from './tools';
-import { langfuseTrace } from './langfuse-client';
 
 const MAX_STEPS = 6;
 
 function resolveModel() {
-  const id = process.env.MODEL_ID ?? 'openai/gpt-5-mini';
+  const id = process.env.MODEL_ID ?? 'openai/gpt-4o-mini';
   const [provider, model] = id.split('/');
   if (provider === 'openai') return openai(model);
   if (provider === 'anthropic') return anthropic(model);
@@ -539,8 +617,6 @@ export async function runAgent(params: {
   config: StoreConfig;
   systemPrompt: string;
 }): Promise<{ text: string; trace: AgentTrace; escalated: boolean; escalationReason?: string }> {
-  const trace = langfuseTrace({ name: 'agent-turn', input: params.message });
-
   const result = await generateText({
     model: resolveModel(),
     system: params.systemPrompt,
@@ -548,9 +624,14 @@ export async function runAgent(params: {
       ...params.history.map(h => ({ role: h.role, content: h.content })),
       { role: 'user', content: params.message },
     ],
-    tools: buildTools(params.config, trace),
-    stopWhen: stepCountIs(MAX_STEPS),
-    experimental_telemetry: { isEnabled: true, recordInputs: true, recordOutputs: true },
+    tools: buildTools(params.config),
+    maxSteps: MAX_STEPS,
+    experimental_telemetry: {
+      isEnabled: true,
+      recordInputs: true,
+      recordOutputs: true,
+      functionId: 'merital-agent',
+    },
   });
 
   // Inspect steps for escalation + flags
@@ -560,9 +641,6 @@ export async function runAgent(params: {
   const escalationStep = result.steps
     .flatMap(s => s.toolCalls ?? [])
     .find(tc => tc.toolName === 'escalate_to_human');
-
-  trace.update({ output: result.text, metadata: { steps: result.steps.length, escalated } });
-  await trace.flush();
 
   return {
     text: result.text,
@@ -574,9 +652,11 @@ export async function runAgent(params: {
 ```
 
 **Key decisions**:
-- `stopWhen: stepCountIs(6)` caps runaway loops
-- `experimental_telemetry` enabled → Langfuse receives everything
+- `stopWhen: stepCountIs(6)` caps runaway loops. **Correction (2026-04-11 post-execution)**: Antigravity verified this wrong in its second pass and told us to use `maxSteps: 6`. When we actually tried `maxSteps` against `ai@6.0.158`, TypeScript rejected it — the real API is `stopWhen: stepCountIs()` (imported from `'ai'`). The `stepCountIs` helper IS exported. My original research was correct; Antigravity was confidently wrong. Lesson: verify against `node_modules/ai/dist/index.d.ts` at execution time, not against what any reviewer claims.
+- `experimental_telemetry: { isEnabled: true }` auto-pipes to Langfuse via OpenTelemetry — no manual trace wrappers
+- Langfuse receives spans automatically because the `NodeSDK` with `LangfuseSpanProcessor` is booted in `instrumentation.ts` (see Section 15)
 - Provider resolved from `MODEL_ID` env var — swap OpenAI ↔ Anthropic with one line
+- Default `MODEL_ID=openai/gpt-4o-mini` (guaranteed to work on user's existing credits); probe for `gpt-5-mini` / `gpt-5.1` availability at execution time and upgrade if available
 - No `tool_choice: 'required'` — agent decides. Prompt enforces when to search.
 
 ---
@@ -592,53 +672,94 @@ Add to `active_context` jsonb:
 
 ---
 
-## 15. Langfuse integration (core/langfuse-client.ts)
+## 15. Langfuse integration (via OpenTelemetry)
+
+**Correct pattern verified 2026-04-11**: Langfuse integrates with Vercel AI SDK through the `@langfuse/otel` span processor hooked into an OpenTelemetry `NodeSDK`. Do NOT use `@langfuse/langfuse` base client and manual trace wrappers — they produce orphaned spans that don't merge with AI SDK's auto-instrumentation.
+
+**Setup**: Create `webapp/instrumentation.ts` at the app root (Next.js auto-runs this file before the server starts):
 
 ```typescript
-import { Langfuse } from 'langfuse';
+// webapp/instrumentation.ts
+import { NodeSDK } from '@opentelemetry/sdk-node';
+import { LangfuseSpanProcessor } from '@langfuse/otel';
 
-let client: Langfuse | null = null;
-export function getLangfuse(): Langfuse {
-  if (!client) {
-    client = new Langfuse({
-      publicKey: process.env.LANGFUSE_PUBLIC_KEY!,
-      secretKey: process.env.LANGFUSE_SECRET_KEY!,
-      baseUrl: process.env.LANGFUSE_HOST ?? 'https://cloud.langfuse.com',
-    });
-  }
-  return client;
-}
-
-export function langfuseTrace(opts: { name: string; input: string }) {
-  return getLangfuse().trace(opts);
+export function register() {
+  const sdk = new NodeSDK({
+    spanProcessors: [
+      new LangfuseSpanProcessor({
+        publicKey: process.env.LANGFUSE_PUBLIC_KEY!,
+        secretKey: process.env.LANGFUSE_SECRET_KEY!,
+        baseUrl: process.env.LANGFUSE_HOST ?? 'https://cloud.langfuse.com',
+      }),
+    ],
+  });
+  sdk.start();
 }
 ```
 
-Vercel AI SDK has built-in OpenTelemetry → Langfuse integration via the `experimental_telemetry` option. Each `generateText` call auto-logs steps, tool calls, token counts, latency. Zero manual instrumentation beyond the trace wrapper.
+Enable in `next.config.ts`:
+```typescript
+export default {
+  experimental: { instrumentationHook: true },
+};
+```
+
+Once this is booted, `generateText({ experimental_telemetry: { isEnabled: true } })` auto-pipes:
+- Full prompt + response for each LLM call
+- Tool calls with args + results
+- Step-by-step timeline
+- Token counts + latency
+
+No further instrumentation code needed. No `langfuse-client.ts` file.
 
 ---
 
-## 16. productQA.ts — the thin wrapper
+## 16. productQA.ts — thin wrapper + defensive post-processing
+
+**Design principle**: Most bot behavior comes from the agent. But three specific failure modes (from user impressions in `my-impressions-tests.txt`) need deterministic guardrails because the LLM cannot be trusted to handle them perfectly:
+1. **SKU hallucination**: agent emits `[[PRODUCT:SKU123]]` where SKU123 doesn't exist → drop silently + log
+2. **Within-message duplicate linking**: agent emits the same `[[PRODUCT:X]]` twice in one reply → dedupe
+3. **Explicit link request with active product but no token emitted**: user says "שלח לי קישור" and an active product exists in context and the agent didn't emit a token → force-inject
+
+These are NOT the old "autoAttachMentionedProducts" heuristic that caused the "free shipping + unrelated product" false positive — that's explicitly gone. These are narrow, high-precision guardrails against three specific failure modes, each with a specific trigger, each backed by concrete evidence from user testing.
+
+**Also**: productQA.ts accepts a `tenantId` parameter and loads the config dynamically via `getTenantConfig(tenantId)`. This keeps the entry point tenant-agnostic for future store onboarding. For v1, `tenantId` is hardcoded to `'merital'` in the router.
 
 Before (current): ~300 lines of post-processing, auto-attach, clarify-loop detection, forceAnswer re-calling decide.
 
-After (target): ~40 lines.
+After (target): ~80 lines — thin around the agent, with narrow defensive checks.
 
 ```typescript
 import { runAgent } from '@/lib/agents/core/agent-loop';
-import { meritalConfig } from '@/lib/agents/tenants/merital/config';
-import { buildSystemPrompt } from '@/lib/agents/tenants/merital/prompt-template';
+import { getTenantConfig } from '@/lib/agents/core/tenant-registry';
+import { buildSystemPrompt } from '@/lib/agents/core/prompt-template';
 import { renderLinkTokens } from '@/lib/agents/core/link-tokens';
-import { persistConversationTurn } from '@/lib/conversation/state';
+import type { CapabilityResult, ConversationTurn, RetrievedProduct } from '@/lib/types';
+
+// Hebrew phrases that count as explicit link requests
+const EXPLICIT_LINK_REQUEST_PATTERNS = [
+  /שלח\s*(לי)?\s*(את)?\s*ה?קישור/,
+  /תן\s*(לי)?\s*(את)?\s*ה?קישור/,
+  /לינק/,
+  /איפה\s*(ה)?קישור/,
+  /אפשר\s*(את)?\s*ה?קישור/,
+];
+
+function isExplicitLinkRequest(message: string): boolean {
+  return EXPLICIT_LINK_REQUEST_PATTERNS.some(p => p.test(message));
+}
 
 export async function productQA(params: {
+  tenantId: string;
   chatId: string;
   message: string;
   history: ConversationTurn[];
   activeSku: string | null;
   linkedSkus: string[];
 }): Promise<CapabilityResult> {
-  const systemPrompt = buildSystemPrompt(meritalConfig, {
+  const config = getTenantConfig(params.tenantId);
+
+  const systemPrompt = buildSystemPrompt(config, {
     activeProductSku: params.activeSku,
     linkedProductSkus: params.linkedSkus,
     queriesTriedThisTurn: [],
@@ -649,23 +770,59 @@ export async function productQA(params: {
     history: params.history,
     activeProductSku: params.activeSku,
     linkedProductSkus: params.linkedSkus,
-    config: meritalConfig,
+    config,
     systemPrompt,
   });
 
-  const { renderedText, productSkus } = renderLinkTokens(result.text);
+  // Defensive post-processing — three narrow guardrails, not broad auto-attach
+  const { renderedText: parsed, productSkus: emittedSkus } = renderLinkTokens(result.text);
+
+  // Guardrail 1: SKU validation — drop any [[PRODUCT:sku]] where sku doesn't exist in catalog
+  const validSkus = await filterExistingSkus(emittedSkus, config);
+  const invalidSkus = emittedSkus.filter(s => !validSkus.includes(s));
+  if (invalidSkus.length > 0) {
+    console.warn('[productQA] dropped hallucinated SKUs:', invalidSkus);
+  }
+
+  // Guardrail 2: dedupe within single message
+  const uniqueValidSkus = [...new Set(validSkus)];
+
+  // Guardrail 3: explicit link request + active product + no token emitted → force inject
+  let finalSkus = uniqueValidSkus;
+  let finalText = parsed;
+  if (
+    isExplicitLinkRequest(params.message) &&
+    params.activeSku &&
+    !uniqueValidSkus.includes(params.activeSku)
+  ) {
+    finalSkus = [...uniqueValidSkus, params.activeSku];
+    // Text stays as-is; the card is appended by the UI layer from productSkus
+    console.log('[productQA] force-injected link for active product on explicit request');
+  }
 
   return {
-    reply: renderedText,
-    productSkus,
+    reply: finalText,
+    productSkus: finalSkus,
     escalated: result.escalated,
     escalationReason: result.escalationReason,
-    debugTrace: result.trace,
+    debugTrace: {
+      ...result.trace,
+      invalidSkusDropped: invalidSkus,
+      forceLinkInjected: finalSkus.length > uniqueValidSkus.length,
+    },
   };
 }
 ```
 
-State persistence (writing `linked_product_skus += productSkus`, updating `active_product_sku`) happens in the caller (router) after this returns.
+**State persistence** (writing `linked_product_skus += finalSkus`, updating `active_product_sku`) happens in the caller (router) after this returns.
+
+**What's NOT in this file** (intentional):
+- `autoAttachMentionedProducts` — the old substring-based heuristic that caused the free-shipping false positive. GONE.
+- `strip already-linked SKUs` — the agent now judges this from the injected `<current_context>` showing what's already been linked. If the agent gets it wrong, we iterate on the prompt, not re-add deterministic stripping.
+- `clarifyTooSimilar` Jaccard guard — the agent has full history, can't loop on clarification
+- `forceAnswer` re-call path — no more two-pass decide layer
+
+Why this matters: the three guardrails that remain are all **narrow and justified by specific observed failures**. They do not trigger on normal turns, they do not guess user intent, they do not fire unless the specific precondition is met. This is not "trust the LLM blindly" — it's "trust the LLM for judgment, verify it for correctness at the SKU-level output".
 
 ---
 
@@ -754,7 +911,8 @@ for (const journey of journeys) {
 | **K** | `prompt-template.ts` — XML-tagged assembler from config + knowledge | 40 min |
 | **L** | `agent-loop.ts` — Vercel AI SDK wrapper + Langfuse integration | 30 min |
 | **M** | `link-tokens.ts` — parser + renderer | 20 min |
-| **N** | `productQA.ts` thin wrapper refactor | 20 min |
+| **N** | `productQA.ts` thin wrapper + 3 defensive guardrails + tenantId plumbing | 30 min |
+| **N2** | `core/tenant-registry.ts` (dynamic config lookup) | 10 min |
 | **O** | Conversation state: add `queries_tried_this_turn` | 15 min |
 | **P** | Delete legacy files (decide.ts, understand-query.ts, old post-processing) | 10 min |
 | **Q** | Regression test script | 30 min |

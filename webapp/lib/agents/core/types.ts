@@ -147,6 +147,8 @@ export type RunAgentResult = {
   escalationReason?: string;
   escalationSummary?: string;
   topSearchResultSku?: string | null;
+  /** Optional follow-up messages to send after the main reply (e.g. link card + "I'm here"). */
+  followupMessages?: Array<{ text: string; delayMs: number }>;
 };
 
 export type CapabilityResult = {

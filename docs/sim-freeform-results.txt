@@ -1,0 +1,347 @@
+
+══════════════════════════════════════════════════════════════════════
+  [ff1] Short WhatsApp messages — tami4 filter
+══════════════════════════════════════════════════════════════════════
+
+  C: "היי"
+  B: "היי! במה אפשר לעזור?"
+     [smalltalk]
+[productQA] intent=product_new (rule, 8ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=tami4_replacement constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=Z3IY86D2SW alt=O0BRQNZFRU
+
+  C: "תמי 4"
+  B: "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל ב-₪399. יש גם סנן פחם בלוק לתמי4 בייסיק ב-₪89. | רוצה שאשלח קישור?"
+     [product_new]
+[productQA] intent=product_new (rule, 3ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=tami4_replacement constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=Z3IY86D2SW alt=O0BRQNZFRU
+
+  C: "פרימו"
+  B: "סט מסנן FPB ומנורה התואם פרימו / פמלי / באבל ב-₪399. יש גם סנן פחם בלוק לתמי4 בייסיק ב-₪89. | רוצה שאשלח קישור?"
+     [product_new]
+[productQA] intent=product_followup (rule, 2ms)
+[followup-agent] action=answer pattern=price sku=Z3IY86D2SW
+
+  C: "כמה עולה?"
+  B: "₪399."
+     [product_followup_agent]
+[productQA] intent=product_followup (rule, 1ms)
+[followup-agent] action=escalate pattern=none sku=Z3IY86D2SW
+
+  C: "יש הנחה?"
+  B: "בוודאי. אני מעביר את הפנייה ליעקב, הוא יחזור אליך בהקדם.  | אם זה דחוף אפשר גם להתקשר ל-055-966-1561."
+     [followup_agent→escalation]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=send_link pattern=affirm sku=Z3IY86D2SW
+
+  C: "אוקיי שלח קישור"
+  B: "מצוין, על זה. | https://www.merital.co.il/p/סט_מסנן_FBP_ומנורה_התואם_פרימו___פמלי___באבל"
+     [product_followup_agent]
+
+══════════════════════════════════════════════════════════════════════
+  [ff2] Indecisive customer — changes from scale to drinking water
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=product_new (llm, 828ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=whole_house_scale constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=clarify primary=— alt=—
+
+  C: "אני צריך משהו נגד אבנית"
+  B: "האבנית היא בכל הבית (צנרת, דוד, ברזים) או בעיקר במכשיר ספציפי כמו מדיח, קומקום, או מכונת כביסה?"
+     [product_new]
+[productQA] intent=product_followup (llm, 2489ms)
+[followup-agent] action=answer pattern=price sku=none
+
+  C: "כמה זה עולה?"
+  B: "₪X."
+     [product_followup_agent]
+[productQA] intent=product_new (llm, 710ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=whole_house_entry budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=G3ARWDIH46 alt=LW066GTE9R
+
+  C: "רגע, בעצם הבעיה שלי יותר עם הטעם של המים"
+  B: "מערכת טיהור MicroFilter M9-F2 דו שלבית ב-₪499. יש גם אוסמוזה חשמלית ROP DOMO 500 ב-₪1549. | רוצה שאשלח קישור?"
+     [product_new]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=search_new pattern=alternatives sku=G3ARWDIH46
+[productQA] followup-agent search_new: query="alternatives|drinking_water_filtration"
+[slot-extractor] gated (established=drinking_water_filtration, words=4)
+[product-new] extraction gated=true
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=meri3 alt=—
+
+  C: "אז מה מתאים לי?"
+  B: "מערכת טיהור מים מריטל 3 שלבים ב-₪349. | רוצה שאשלח קישור?"
+     [followup_agent→product_new]
+[productQA] intent=policy (llm, 868ms)
+
+  C: "ומה ההבדל בין זה לאוסמוזה?"
+  B: "אוסמוזה הפוכה מסננת כ-99% מהמומסים והזיהומים מהמים, כולל מינרלים וכלור, מה שמוביל למים טהורים יותר. מערכת טיהור מים רגילה פחות יעילה בסינון חומרים מזיקים. פילטרים בשיטה הרגילה צריכים להחליף כל 6-12 חודשים, בעוד במערכת אוסמוזה הפוכה יש להחליף ממברנה כ"
+     [policy]
+
+══════════════════════════════════════════════════════════════════════
+  [ff3] Frustrated customer — product not working
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=policy (rule, 0ms)
+
+  C: "קניתי מכם פילטר לפני חודש ועדיין יש טעם רע"
+  B: "אם יש טעם רע במים אחרי שהחלפת את הפילטר, יש להריץ את הברז (הברז הכחול) 10 דקות ישר לכיור כדי לשטוף את המערכת. אם הטעם עדיין לא משתפר אחרי יומיים, שים לב לבדוק גם את מנורת ה-UV — אם היא מהבהבת או אדומה, היא צריכה החלפה. אם הכל נראה בסדר ושום דבר לא עז"
+     [policy]
+[productQA] intent=product_followup (llm, 720ms)
+[followup-agent] action=escalate pattern=none sku=none
+
+  C: "ניסיתי הכל"
+  B: "בוודאי. אני מעביר את הפנייה ליעקב, הוא יחזור אליך בהקדם.  | אם זה דחוף אפשר גם להתקשר ל-055-966-1561."
+     [followup_agent→escalation]
+[productQA] intent=escalation (llm, 1223ms)
+
+  C: "אני רוצה להחזיר"
+  B: "בוודאי. אני מעביר את הפנייה ליעקב, הוא יחזור אליך בהקדם.  | אם זה דחוף אפשר גם להתקשר ל-055-966-1561."
+     [escalation]
+
+══════════════════════════════════════════════════════════════════════
+  [ff4] Vague opener → advice → specific product
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=product_new (llm, 634ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=clarify primary=— alt=—
+
+  C: "שלום, אני צריך לשפר את המים בבית"
+  B: "שלום! זה לדירה שכורה שאי אפשר לקדוח בה, או שמותר לך להתקין מתחת לכיור?"
+     [product_new]
+[productQA] intent=product_new (llm, 730ms)
+[slot-extractor] gated (established=drinking_water_filtration, words=3)
+[product-new] extraction gated=true
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=clarify primary=— alt=—
+
+  C: "אנחנו 4 נפשות"
+  B: "זה לדירה שכורה שאי אפשר לקדוח בה, או שמותר לך להתקין מתחת לכיור?"
+     [product_new]
+[productQA] intent=product_new (llm, 773ms)
+[slot-extractor] gated (established=drinking_water_filtration, words=4)
+[product-new] extraction gated=true
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=clarify primary=— alt=—
+
+  C: "יש לנו מים קשים"
+  B: "זה לדירה שכורה שאי אפשר לקדוח בה, או שמותר לך להתקין מתחת לכיור?"
+     [product_new]
+[productQA] intent=product_followup (llm, 706ms)
+[followup-agent] action=search_new pattern=alternatives sku=none
+[productQA] followup-agent search_new: query="alternatives|drinking_water_filtration"
+[slot-extractor] gated (established=drinking_water_filtration, words=3)
+[product-new] extraction gated=true
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=G3ARWDIH46 alt=LW066GTE9R
+
+  C: "מה אתה ממליץ?"
+  B: "מערכת טיהור MicroFilter M9-F2 דו שלבית ב-₪499. יש גם אוסמוזה חשמלית ROP DOMO 500 ב-₪1549. | רוצה שאשלח קישור?"
+     [followup_agent→product_new]
+[productQA] intent=policy (rule, 0ms)
+
+  C: "כמה זה עולה כולל התקנה?"
+  B: "מחירי ההתקנה הם:  |  התקנת מערכת מתחת לכיור: ₪350., התקנת מערכת בכניסה לבית: ₪400.. החלפת פילטרים ב-₪199. כך שסך הכול כולל התקנה תלוי בהתקנה שתבחר."
+     [policy]
+
+══════════════════════════════════════════════════════════════════════
+  [ff5] Out of scope questions
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=policy (llm, 715ms)
+
+  C: "האם המוצרים שלכם כשרים לפסח?"
+  B: "רגע, אני מעביר את זה ליעקב."
+     [policy]
+[productQA] intent=policy (rule, 0ms)
+
+  C: "יש לכם סניף בחיפה?"
+  B: "אין סניף בחיפה. יש לנו מחסן ראשי בפתח תקווה ונקודת איסוף בכפר סבא. אנחנו נותנים שירות לכל הארץ, אבל המחסנים הפיזיים הם רק בפ"ת ובכפר סבא."
+     [policy]
+[productQA] intent=policy (rule, 0ms)
+
+  C: "אפשר לשלם בביט?"
+  B: "רגע, אני מעביר את זה ליעקב."
+     [policy]
+
+══════════════════════════════════════════════════════════════════════
+  [ff6] Tami4 taste-after-filter — helper's exact scenario
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=product_new (rule, 1ms)
+[product-new] tami4-taste-after-filter → policy troubleshooting
+
+  C: "יש לי תמי 4 פרימו והחלפתי פילטר אבל הטעם עדיין לא טוב"
+  B: "ששטפת את המערכת אחרי החלפת הפילטר? אם לא, כדאי להריץ את הברז 5-10 דקות ישר לכיור. אם הטעם עדיין לא משתפר לאחר יומיים, ייתכן שהמנורה (UV) צריכה החלפה. אם הוחלף ממזמן, ייתכן שהפילטר הישן השפיע על הטעם.  |  | כמה זמן מאז שהחלפת את מחסנית הפחם?"
+     [product_new]
+[productQA] intent=product_new (rule, 0ms)
+[product-new] tami4-taste-after-filter → policy troubleshooting
+
+  C: "אז מה עושים?"
+  B: "אם הפילטר הוחלף לאחרונה, הרץ את הברז כ-5-10 דקות ישר לכיור לשטוף את המערכת. אם הטעם לא משתפר תוך יומיים, ייתכן שגם המנורה (UV) צריכה החלפה.  |  | בדוק את אינדיקטור המנורה: אם הוא מהבהב או אדום, יש להחליף את המנורה. אם האינדיקטור ירוק אבל הטעם לא טוב,"
+     [product_new]
+[productQA] intent=product_new (rule, 0ms)
+[product-new] tami4-taste-after-filter → policy troubleshooting
+
+  C: "כמה זמן צריך לחכות?"
+  B: "צריך לחכות כמה ימים אחרי החלפת הפילטר כדי לראות אם הטעם משתפר. פילטר פחם מוחלף כל 6-12 חודשים, אז אם זה היה יותר מחצי שנה, כדאי להחליף אותו. אם הבעיה נמשכת לאחר השטיפה, ייתכן שיש להחליף גם את המנורה (UV)."
+     [product_new]
+
+══════════════════════════════════════════════════════════════════════
+  [ff7] Customer saw specific product — ROP DOMO
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=product_new (rule, 0ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=ro_system constraint=under_sink_ok budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=LW066GTE9R alt=—
+
+  C: "ראיתי באתר שלכם ROP DOMO 500"
+  B: "אוסמוזה חשמלית ROP DOMO 500 ב-₪1549. | רוצה שאשלח קישור?"
+     [product_new]
+[productQA] intent=product_followup (rule, 1ms)
+[followup-agent] action=answer pattern=price sku=LW066GTE9R
+
+  C: "כמה זה עולה?"
+  B: "₪1549."
+     [product_followup_agent]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=clarify pattern=none sku=LW066GTE9R
+
+  C: "זה מתאים לשתייה?"
+  B: "האם אתה מתכוון אם המוצר מתאים לשתייה ישירה?"
+     [product_followup_agent]
+[productQA] intent=policy (rule, 1ms)
+
+  C: "יש התקנה?"
+  B: "כן, יש שירות התקנה. המחירים הם: ₪350 להתקנה מתחת לכיור, ₪400 להתקנה בכניסה לבית. חשוב שההתקנה תתבצע על ידי טכנאי מוסמך של מריטל כדי לשמור על האחריות."
+     [policy]
+
+══════════════════════════════════════════════════════════════════════
+  [ff8] Budget-conscious uncertain customer
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=product_new (llm, 757ms)
+
+  C: "כמה עולה הכי זול שיש לכם?"
+  B: "בטח! מה תרצה לסנן — מים לשתייה, נגד אבנית, מיני בר, או משהו אחר?"
+     [product_new]
+[productQA] intent=product_new (llm, 3106ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=budget confidence=medium
+[product-new] recommendation: action=recommend primary=meri3 alt=—
+
+  C: "בתקציב של 300 שקל"
+  B: "מערכת טיהור מים מריטל 3 שלבים ב-₪349. | רוצה שאשלח קישור?"
+     [product_new]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=search_new pattern=budget_down sku=meri3
+[productQA] followup-agent search_new: query="budget=cheap|drinking_water_filtration"
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=budget confidence=high
+[product-new] recommendation: action=recommend primary=meri3 alt=—
+
+  C: "יש משהו?"
+  B: "מערכת טיהור מים מריטל 3 שלבים ב-₪349. | רוצה שאשלח קישור?"
+     [followup_agent→product_new]
+[productQA] intent=product_followup (rule, 0ms)
+
+  C: "מה זה עושה?"
+  B: "מערכת טיהור מים מריטל 3 שלבים מסננת ומטהרת מים לשתייה, מסלקת מזהמים ושומרת על טעם טוב."
+     [product_followup_agent]
+
+══════════════════════════════════════════════════════════════════════
+  [ff9] Renter → product → then complaints about delivery
+══════════════════════════════════════════════════════════════════════
+[productQA] intent=product_new (rule, 0ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=renter_no_drill budget=unspecified confidence=medium
+[product-new] recommendation: action=recommend primary=meri_top alt=22VN9ARUUX
+
+  C: "אני שוכר, אין לי אפשרות לקדוח"
+  B: "מערכת טיהור ללא חור בשיש והתקנה עצמית פשוט ב-₪499. יש גם אוסמוזה הפוכה  Aquaphor Morion RO-101S + התקנה חינם ב-₪1800. | רוצה שאשלח קישור?"
+     [product_new]
+[productQA] intent=browse (rule, 0ms)
+[browse] no match — fall through
+[productQA] browse miss — redirecting to product_new
+[slot-extractor] gated (established=drinking_water_filtration, words=3)
+[product-new] extraction gated=true
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=clarify primary=— alt=—
+
+  C: "מה יש לכם?"
+  B: "זה לדירה שכורה שאי אפשר לקדוח בה, או שמותר לך להתקין מתחת לכיור?"
+     [browse_miss→product_new]
+
+  C: "הזמנתי לפני שבוע ועדיין לא קיבלתי"
+  B: "אני מעביר את הפנייה לבעל החנות, הוא יוכל לבדוק את סטטוס ההזמנה שלך."
+     [escalation_rules]
+
+══════════════════════════════════════════════════════════════════════
+  [ff10] Real customer — multi-need, hesitant, eventual commit
+══════════════════════════════════════════════════════════════════════
+
+  C: "שלום"
+  B: "היי! במה אפשר לעזור?"
+     [smalltalk]
+[productQA] intent=product_new (llm, 850ms)
+[product-new] extraction gated=false
+[product-new] confirmed_constraint override: no_constraint → under_sink_ok
+[product-new] decision: use_case=whole_house_scale constraint=under_sink_ok budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=avnitondual alt=—
+
+  C: "אנחנו גרים בבית פרטי ויש בעיה עם האבנית"
+  B: "אבניתון כפול - מערכת דואלית לסינון וטיפול מאבנית ב-₪499. | רוצה שאשלח קישור?"
+     [product_new]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=clarify pattern=none sku=avnitondual
+
+  C: "קומקום, כלים, בדוד"
+  B: "האם אתה מחפש פתרון ספציפי לאבנית בכלים ובדוד או מערכת לסינון מים לבית?"
+     [product_followup_agent]
+[productQA] intent=product_followup (rule, 1ms)
+[followup-agent] action=search_new pattern=alternatives sku=avnitondual
+[productQA] followup-agent search_new: query="alternatives|whole_house_scale"
+[slot-extractor] gated (established=whole_house_scale, words=6)
+[product-new] extraction gated=true
+[product-new] decision: use_case=whole_house_scale constraint=under_sink_ok budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=ZGEKMEWD23 alt=—
+
+  C: "ומים לשתייה גם לא ממש טעימים"
+  B: "אבניתון פלוס - מערכת סיליפוס נגד אבנית אחרי השעון ב-₪329. | רוצה שאשלח קישור?"
+     [followup_agent→product_new]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=search_new pattern=alternatives sku=ZGEKMEWD23
+[productQA] followup-agent search_new: query="alternatives|whole_house_scale"
+[slot-extractor] gated (established=whole_house_scale, words=4)
+[product-new] extraction gated=true
+[product-new] decision: use_case=whole_house_scale constraint=under_sink_ok budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=sapir-alpha alt=—
+
+  C: "יש פתרון שעושה הכל?"
+  B: "מסנן אבנית עמיעד ספיר אלפא (החדש) - המקורי ב-₪649. | רוצה שאשלח קישור?"
+     [followup_agent→product_new]
+[productQA] intent=product_followup (rule, 0ms)
+
+  C: "כמה משהו כזה עולה בערך?"
+  B: "₪649."
+     [product_followup_agent]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=clarify pattern=none sku=sapir-alpha
+
+  C: "זה ניתן להתקנה עצמית?"
+  B: "האם אתה מתכוון להתקנה עצמית או התקנה מקצועית?"
+     [product_followup_agent]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=send_link pattern=affirm sku=sapir-alpha
+
+  C: "אוקיי, אחשוב על זה"
+  B: "מסנן אבנית עמיעד ספיר אלפא (החדש) - המקורי | https://www.merital.co.il/p/sapir-alpha"
+     [product_followup_agent]
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=escalate pattern=none sku=sapir-alpha
+
+  C: "בסוף, יש הנחה אם קונים שניים?"
+  B: "בוודאי. אני מעביר את הפנייה ליעקב, הוא יחזור אליך בהקדם.  | אם זה דחוף אפשר גם להתקשר ל-055-966-1561."
+     [followup_agent→escalation]

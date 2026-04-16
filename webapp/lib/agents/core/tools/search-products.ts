@@ -10,6 +10,77 @@ import type { StoreConfig, SearchProductsToolReturn, VocabularyAlias } from '../
 const INITIAL_TOP_K = 25;
 const DUPLICATE_COSINE_THRESHOLD = 0.9;
 
+// Family → tag filter criteria for lane-aware search.
+// When an active lane is set, search results are filtered to products
+// whose tags match the lane's compatibility criteria.
+// Products with NO tags pass through (soft filter — only blocks explicit mismatches).
+type TagFilter = {
+  tagKey: string;       // e.g., 'תואם'
+  requiredValue: string; // e.g., 'תמי4'
+  modelKey?: string;     // e.g., 'דגם תמי4' (optional second-level filter)
+  modelValue?: string;   // e.g., 'פרימו'
+};
+
+const FAMILY_TAG_FILTERS: Record<string, TagFilter> = {
+  tami4_primo: { tagKey: 'תואם', requiredValue: 'תמי4', modelKey: 'דגם תמי4', modelValue: 'פרימו' },
+  tami4_family: { tagKey: 'תואם', requiredValue: 'תמי4', modelKey: 'דגם תמי4', modelValue: 'פמילי' },
+  tami4_bubblebar: { tagKey: 'תואם', requiredValue: 'תמי4', modelKey: 'דגם תמי4', modelValue: 'באבל-בר' },
+  tami4_edge: { tagKey: 'תואם', requiredValue: 'תמי4' },
+  tami4_generic: { tagKey: 'תואם', requiredValue: 'תמי4' },
+  amiad_sapir: { tagKey: 'תואם', requiredValue: 'עמיעד' },
+  amiad_generic: { tagKey: 'תואם', requiredValue: 'עמיעד' },
+  olympic: { tagKey: 'תואם', requiredValue: 'מיני בר' },
+  klearbar: { tagKey: 'תואם', requiredValue: 'מיני בר' },
+  rop_domo: { tagKey: 'תואם', requiredValue: 'אוסמוזה הפוכה' },
+  aquaphor: { tagKey: 'תואם', requiredValue: 'אוסמוזה הפוכה' },
+  noga: { tagKey: 'מותג', requiredValue: 'Noga Water' },
+  microfilter: { tagKey: 'מותג', requiredValue: 'מיקרופילטר / Microfilter' },
+};
+
+// Family → allowed category patterns for within-lane filtering.
+// When active, products from unrelated categories get filtered out.
+const FAMILY_CATEGORY_PATTERNS: Record<string, RegExp> = {
+  tami4_primo: /תמי4|תמי 4|mini.?bar|מיני.?בר/i,
+  tami4_family: /תמי4|תמי 4|mini.?bar|מיני.?בר/i,
+  tami4_bubblebar: /תמי4|תמי 4|mini.?bar|מיני.?בר/i,
+  tami4_edge: /תמי4|תמי 4|mini.?bar|מיני.?בר/i,
+  tami4_generic: /תמי4|תמי 4|mini.?bar|מיני.?בר|SmartFilter/i,
+  amiad_sapir: /אבנית|עמיעד|ריכוך|כניסה לבית/i,
+  amiad_generic: /אבנית|עמיעד|ריכוך|כניסה לבית/i,
+  olympic: /בר מים|מיני.?בר|mini.?bar/i,
+  klearbar: /בר מים|מיני.?בר|mini.?bar/i,
+  rop_domo: /אוסמוזה|osmoz|טיהור|RO/i,
+  aquaphor: /אוסמוזה|Aquaphor|טיהור|RO/i,
+  noga: /Noga|נוגה|טיהור/i,
+  microfilter: /Microfilter|מיקרופילטר|טיהור/i,
+};
+
+function isCompatibleWithLane(
+  tags: Record<string, string[]> | null,
+  filter: TagFilter
+): boolean {
+  // No tags → pass through (soft filter)
+  if (!tags || Object.keys(tags).length === 0) return true;
+
+  const tagValues = tags[filter.tagKey];
+  if (!tagValues) return true; // tag key not present → allow
+
+  // Check primary compatibility
+  if (!tagValues.some(v => v.includes(filter.requiredValue) || filter.requiredValue.includes(v))) {
+    return false; // explicitly tagged for a DIFFERENT system
+  }
+
+  // Check model-specific filter (optional)
+  if (filter.modelKey && filter.modelValue && tags[filter.modelKey]) {
+    const modelValues = tags[filter.modelKey];
+    if (modelValues.length > 0 && !modelValues.includes(filter.modelValue)) {
+      return false; // tagged for a different model
+    }
+  }
+
+  return true;
+}
+
 const SearchParams = z.object({
   query: z.string().min(1).max(200),
   category: z.enum(['ro', 'filter', 'scale', 'bar', 'main_unit', 'replacement_part', 'accessory', 'any']).default('any'),
@@ -142,6 +213,7 @@ export function buildSearchProductsTool(
   state: {
     priorQueryEmbeddings: Map<string, number[]>;
     queriesTriedThisTurn: string[];
+    activeFamilyId?: string | null;
   }
 ) {
   return tool({
@@ -178,6 +250,17 @@ export function buildSearchProductsTool(
       if (isSystemsQuery(query)) {
         productType = 'main_unit';
         console.log(`[search_products] systems-query override → force main_unit`);
+      }
+
+      // Layer 5: no-signal default — when everything above left productType null
+      // AND no active lane is set, default to main_unit.
+      // Rationale: 68% of the catalog is replacement_part. Without a filter,
+      // an open-ended "buy" query (e.g. "מה יש לכם לסינון מים?") returns mostly
+      // parts. We only skip this default when the query explicitly mentions parts.
+      const PARTS_SIGNALS = /(?:להחלפה|ערכת\s*החלפה|חלקי\s*חילוף|מחסנית|ממברנ|קרטרידג|cartridge)/i;
+      if (productType === null && !state.activeFamilyId && !PARTS_SIGNALS.test(query)) {
+        productType = 'main_unit';
+        console.log(`[search_products] no-signal default → main_unit`);
       }
 
       if (effectiveCategory !== category && effectiveCategory !== 'any') {
@@ -241,7 +324,47 @@ export function buildSearchProductsTool(
         };
       }
 
-      const rerankInputs = candidates.map((c) => ({
+      // Lane-aware filtering: when an active family is set, filter candidates
+      // using BOTH tag compatibility AND category matching.
+      let laneFiltered = candidates;
+      const activeFam = state.activeFamilyId ?? null;
+      const laneTagFilter = activeFam ? FAMILY_TAG_FILTERS[activeFam] : null;
+      const laneCatPattern = activeFam ? FAMILY_CATEGORY_PATTERNS[activeFam] : null;
+
+      if (laneTagFilter || laneCatPattern) {
+        const candidateSkus = candidates.map(c => c.sku);
+        const { data: extraRows } = await supabase
+          .from(TABLES.products)
+          .select('sku, tags, category')
+          .in('sku', candidateSkus);
+        const tagMap = new Map((extraRows ?? []).map(r => [r.sku, r.tags as Record<string, string[]> | null]));
+        const catMap = new Map((extraRows ?? []).map(r => [r.sku, r.category as string | null]));
+
+        const beforeCount = laneFiltered.length;
+        laneFiltered = candidates.filter(c => {
+          // Tag check: block products explicitly tagged for a different system
+          if (laneTagFilter && !isCompatibleWithLane(tagMap.get(c.sku) ?? null, laneTagFilter)) {
+            return false;
+          }
+          // Category check: block products from unrelated categories
+          if (laneCatPattern) {
+            const cat = catMap.get(c.sku);
+            if (cat && !laneCatPattern.test(cat)) return false;
+          }
+          return true;
+        });
+        const afterCount = laneFiltered.length;
+        if (beforeCount !== afterCount) {
+          console.log(`[search_products] lane filter (${activeFam}): ${beforeCount} → ${afterCount} candidates (tag+category)`);
+        }
+        // If lane filter removed too many (< 3), fall back to unfiltered
+        if (laneFiltered.length < 3) {
+          console.log(`[search_products] lane filter too aggressive — falling back to unfiltered`);
+          laneFiltered = candidates;
+        }
+      }
+
+      const rerankInputs = laneFiltered.map((c) => ({
         id: c.sku,
         text: `${c.title}. ${c.one_line_he ?? c.short_description ?? ''}`.trim(),
       }));
@@ -257,7 +380,7 @@ export function buildSearchProductsTool(
         }));
       }
 
-      const bySku = new Map(candidates.map((c) => [c.sku, c]));
+      const bySku = new Map(laneFiltered.map((c) => [c.sku, c]));
       const results = reranked
         .map(({ id, score }) => {
           const c = bySku.get(id);
@@ -267,7 +390,7 @@ export function buildSearchProductsTool(
             id: c.sku,
             title_he: c.title,
             price_ils: price ? Number(price) : null,
-            url: c.permalink_url ? `https://www.${config.domain}/p/${c.permalink_url}` : '',
+            url: c.permalink_url ? `https://www.${config.domain}/${c.permalink_url.startsWith('page/') ? c.permalink_url : `p/${c.permalink_url}`}` : '',
             one_line_he: c.one_line_he ?? c.short_description ?? '',
             score: Number(score.toFixed(3)),
           };

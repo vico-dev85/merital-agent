@@ -60,15 +60,25 @@ CREATE INDEX IF NOT EXISTS merital_products_product_type_idx
   ON merital_products (product_type);
 
 -- ============================================================================
+-- one_line_he column (added 2026-04-11 for agentic refactor)
+-- Short one-line Hebrew summary generated at ingest time. The agent's
+-- search_products tool returns this instead of the full description — lean
+-- payloads prevent context bloat and reduce hallucination risk.
+-- ============================================================================
+
+ALTER TABLE merital_products
+  ADD COLUMN IF NOT EXISTS one_line_he text;
+
+-- ============================================================================
 -- merital_product_embeddings — vector embeddings for RAG
 -- Separate table so we can re-embed independently of product updates
 -- ============================================================================
 
 CREATE TABLE IF NOT EXISTS merital_product_embeddings (
   product_sku   text        PRIMARY KEY REFERENCES merital_products(sku) ON DELETE CASCADE,
-  embedding     vector(1536) NOT NULL,       -- text-embedding-3-small dimension
+  embedding     vector(1536) NOT NULL,       -- 1536 dim — compatible with both text-embedding-3-small AND Cohere embed-v4
   embedded_text text        NOT NULL,         -- the actual text that was embedded, for debugging
-  model         text        NOT NULL DEFAULT 'text-embedding-3-small',
+  model         text        NOT NULL DEFAULT 'embed-v4.0',
   embedded_at   timestamptz NOT NULL DEFAULT now()
 );
 

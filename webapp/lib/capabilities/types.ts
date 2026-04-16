@@ -16,6 +16,8 @@ export type CapabilityResult =
       provisionalActiveProductSku?: string | null;
       capability: string;
       metadata?: Record<string, unknown>;
+      /** Follow-up messages to send after the main reply with delays (link card + "I'm here"). */
+      followupMessages?: Array<{ text: string; delayMs: number }>;
     }
   | {
       action: 'clarify';

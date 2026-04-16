@@ -1,0 +1,99 @@
+Overall take
+The overall shift from a rigid query pipeline to a Vercel AI SDK autonomous tool-loop is absolutely the right call. The tenant-aware directory structure provides a robust foundation for scaling beyond a single customer, and integrating Cohere's Rerank 3.5 will meaningfully raise retrieval precision over your existing hand-tuned weighting. However, the execution plan contains critical API hallucinations regarding the AI SDK and Cohere platforms, relies on Postgres extensions that aren't natively supported on Supabase, and fundamentally mismanages observability tracing. Most dangerously, the plan junks working, battle-tested defensive code in favor of trusting an LLM to magically adhere to prompt instructions—a move that almost guarantees a regression against the ground-truth user impressions. Once these blind spots are addressed, this architecture is solid and highly demo-able.
+
+P0 — must fix before refactor starts (blocker-class)
+Fatal Regression: Dropping Deterministic Post-Processing
+
+Where: lib/capabilities/productQA.ts — thin wrapper (Section 16)
+What's wrong: The legacy productQA.ts explicitly noted: "We enforce THREE rules in code because the LLM keeps violating them in prompt" (auto-attach, guaranteed link on request, stripping already-linked items). The refactor completely throws this out and relies entirely on <product_linking> in the agent's system prompt to handle formatting [[PRODUCT:SKU]]. As 
+
+my-impressions-tests.txt
+ repeatedly complains about context-blind linking ("it also added 3 products links... that I never asked for", "not gave me link when I asked"), trusting the agent to nail this without programmatic guardrails is an inevitable regression.
+Evidence: Turn 1 in test 1 notes: "say politely we have sent before... it attached an unrelated product...". The old code was defensively written to combat this.
+Proposed action: Do not toss your post-processing logic. Re-implement 
+
+autoAttachMentionedProducts
+, 
+
+isExplicitLinkRequest
+, and the alreadyLinkedSkus deduplicator inside the new productQA.ts after runAgent() returns, rather than hoping the LLM honors the prompt instructions perfectly.
+Vercel AI SDK API Hallucination (stopWhen)
+
+Where: lib/agents/core/agent-loop.ts (Section 13)
+What's wrong: The plan instructs implementing stopWhen: stepCountIs(MAX_STEPS) in the generateText configuration. This API parameter does not exist in Vercel AI SDK syntax and will cause a TypeScript/runtime failure. The ai@^6 versioning is also misstated (current baseline AI SDK versions are v3/v4).
+Evidence: Vercel AI SDK Core documentation. Capping tool loops is handled natively by the maxSteps numeric configuration directly on the call, not via a declarative callback string.
+Proposed action: Change the install command to grab the standard latest version of the ai package layout. Remove stopWhen: stepCountIs(MAX_STEPS) and replace it simply with maxSteps: 6.
+Botched Langfuse & Vercel AI SDK Telemetry Integration
+
+Where: lib/agents/core/langfuse-client.ts and agent-loop.ts (Sections 13, 15)
+What's wrong: You cannot manually instantiate a Langfuse SDK trace (langfuseTrace()) and run experimental_telemetry: true and expect the spans to automatically merge parent-child relationships. Vercel AI SDK utilizes standard OpenTelemetry behind the scenes. If you use both simultaneously, you'll spawn orphaned, disconnected traces.
+Evidence: AI SDK and Langfuse Native Integration docs dictate that if you utilize experimental_telemetry, you must pipe the OpenTelemetry NodeSDK directly to a @langfuse/opentelemetry exporter, skipping the manual @langfuse/langfuse wrapper logic.
+Proposed action: Delete the manual tracing initialization singleton langfuseTrace. Instead, install @langfuse/opentelemetry, and configure the NodeSDK to use the Langfuse generic exporter at your middleware or app entry point.
+Cohere embed-v4 does not exist & PostgreSQL Schema Constraints
+
+Where: Sections 10 and 12
+What's wrong: Cohere's flagship embedding model is presently embed-multilingual-v3.0 (or v3), not embed-v4.0. Setting the model to v4 will result in an HTTP 400 error. Crucially, the planned SQL migration "ALTER TABLE... potentially resize embedding column" will fail. PostgreSQL's pgvector extension enforces strict dimension constraints (e.g., you cannot cast vector(1536) to vector(1024)).
+Evidence: Cohere Developer Documentation. Attempting to ALTER the type of an explicitly sized pgvector column containing legacy data throws: cannot cast type vector to vector.
+Proposed action: Change the target Cohere model to embed-multilingual-v3.0. Update the 
+
+schema.sql
+ migration to use DROP COLUMN embedding, ADD COLUMN embedding vector(1024) (wiping the slate clean) before re-running the ingest script.
+pg_hspell is unavailable; Fallback destroys Hebrew Full-Text Search (BM25)
+
+Where: 
+
+supabase/search_function.sql
+ (Section 11)
+What's wrong: Supabase Cloud does not bundle pg_hspell due to OS dependency limitations. The plan specifies a BM25-lite fallback mapping the query to to_tsvector('simple', ...) plus unaccent. For a highly morphological language like Hebrew, the simple Postgres dictionary splits prefixed variants (e.g., מים vs המים vs במים) into totally disconnected tokens. This completely poisons BM25 recall and will tank your entire Reciprocal Rank Fusion output accuracy.
+Evidence: Supabase Extensions List does not include hspell. Hebrew morphological structures demand a dedicated analyzer.
+Proposed action: If pg_hspell fails to load, do not use the "simple" BM25 fusion fallback. Stick exclusively to pure pgvector similarity combined with the native hard parameters (tag_boost, title_boost, product_type), which handles morphology well natively via embeddings.
+P1 — strongly consider before refactor
+Missing Hebrew RTL & Punctuation Normalization
+
+Where: lib/rag/hebrew-normalize.ts (Section 10)
+What's wrong: Stripping niqqud (U+0591–U+05C7) is insufficient for Israeli e-commerce. Texts copy-pasted over WhatsApp easily carry invisible directional marks (U+200E LTR markup/ U+200F RTL markup). Furthermore, inches and acronyms vary constantly between dual-apostrophes (״) and double-quotes ("). Both of these corrupt exact strpos and exact keyword targeting overrides.
+Proposed action: Expand hebrew-normalize.ts to actively flush out invisible BiDi characters and homogenize " / '' to standardized gershayim (״) boundaries.
+SQL LIKE wildcard injection in Retrieval
+
+Where: 
+
+supabase/search_function.sql
+ (Section 11)
+What's wrong: Inside the title_boost query logic: lower(p.title) LIKE '%' || lower(t) || '%'. Because the query acts heavily on unescaped LLM and user generated token arrays, searching for something like "מסנן 100%" introduces an unescaped % wildcard directly into the LIKE condition, generating false matches.
+Proposed action: Rip out the LIKE concatenation and rewrite as strpos(lower(p.title), lower(t)) > 0, which relies on strict substring safety and evaluates faster.
+Database Race Condition on queries_tried_this_turn
+
+Where: 
+
+lib/conversation/state.ts
+ and Tools structure (Section 14)
+What's wrong: The plan requires the tool block to open a DB connection, pull active_context, append the query to queries_tried_this_turn, and upsert it mid-turn. Vercel AI SDK frequently invokes multi-tools concurrently in parallel. Forcing atomic database checks creates latent race conditions and bogs down an active turn stream immensely.
+Proposed action: Manage queries_tried_this_turn entirely in an active memory Array (pass it by reference initialized from the DB state via ctx). Once the turn completely ends, productQA.ts flushes the aggregate list to Supabase.
+Extracting domain prose to rigid YAML limits LLM inference
+
+Where: Knowledge extraction (Section 9)
+What's wrong: Migrating 
+
+docs/research/03-domain-knowledge.md
+ into troubleshooting.yaml forces LLMs native to reading rich markdown to instead parse and execute out of fragmented JSON/YAML structures.
+Proposed action: Maintain troubleshooting as a pure markdown raw string block injected into the tenant configuration, rather than structuring it into YAML interfaces.
+Regression Tests completely ignore Escalation scenarios
+
+Where: scripts/regression-test.ts (Section 18)
+What's wrong: Every recorded journey strictly traverses product-info searches or troubleshooting loops. There is zero recorded coverage evaluating escalate_to_human. Punting angry customers on delay or price inquiries are the highest risk chat vectors for an e-commerce assistant.
+Proposed action: Integrate a 4th automated regression track actively probing a request for discount, price haggling, and a shipping delay complaint. Assert it correctly triggers <escalated_to_human> within MAX_STEPS.
+P2 — nice to know / FYI
+API Model String Check: The plan explicitly binds gpt-5-mini. Assuming your timeline represents roughly current conditions, the canonical lightweight model parameter string for OpenAI is gpt-4o-mini, not gpt-5-mini. Update the environment parameter unless you have pre-release environment access.
+Rerank Costing Calculation: The documented estimate sets Rerank usage at ~$0.003/turn. Because Cohere V3 rerank relies on $2/1k search buckets (where 1 search constitutes up to 100 documents relative to 1 query), evaluating 4 tool calls effectively bills at exactly $0.008/turn. This doesn't shatter budgets but should be tightly monitored alongside total traffic.
+Zod Tool Validations: Invoking structured tooling natively surfaces Zod schema errors when strict schemas aren't adhered to perfectly. If running into repetitive runtime breakdowns on explicit arrays, confirm strict: true gets baked natively alongside Vercel's standard open-api schema mappings.
+Things I'm NOT worried about
+The Architect Pivot: Refactoring the state-machine inference pipeline out in favor of the Vercel AI autonomous loop. Building nested manual branching conditionals around RAG has historically shown diminishing returns versus giving prompt tooling control alongside clear <effort_budget> budgets and standard tool configurations.
+Hybrid Fusion Integration Protocol: Pushing the top-25 limit upstream via Cohere's Rerank 3.5. Assuming the fallback strategy is deployed intelligently, migrating generic embeddings up alongside standard keyword logic before Rerank processing dramatically upgrades contextual selection.
+Tenant-Bound Architecture: Establishing the file system with agents/tenants/merital/ overrides versus global core logic directly addresses Chatflow's future white-label scaling, ensuring custom store environments never overwrite the global loop schema logic.
+Questions you couldn't answer from the files alone
+Is gpt-5-mini currently provisioned specifically in your isolated OpenAI organization environment? If not, gpt-4o-mini is the expected API call logic.
+If 
+
+ingest.ts
+ pivots to a weekly cron trigger, does CashCow (store 7108) enforce arbitrary connection throttling, or IP-blocking against Algolia payload scripts?
+The RLF configurations specify only service_role can read/write data schemas. Do you require any authenticated tenant dashboard views leveraging external supabase web-client read paths eventually, or is standard backend the definitive cap?

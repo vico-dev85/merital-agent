@@ -164,11 +164,14 @@ export function transformProduct(doc: AlgoliaProduct): MeritalProductRow {
 }
 
 // Build the text that gets embedded for semantic search.
-// Optimized for retrieval: title first (most weight), then desc, category, tags flattened.
+// Optimized for retrieval: title first (most weight), then one-line summary, desc, category, tags.
 export function buildEmbeddableText(row: MeritalProductRow): string {
   const parts: string[] = [row.title];
 
-  if (row.short_description) parts.push(row.short_description);
+  // one_line_he is a GPT-4o-mini generated Hebrew summary — include it first for high weight
+  if (row.one_line_he) parts.push(row.one_line_he);
+
+  if (row.short_description) parts.push(stripHtml(row.short_description));
   if (row.description_plain) parts.push(row.description_plain);
   if (row.category) parts.push(`קטגוריה: ${row.category}`);
   if (row.more_categories.length > 0) {

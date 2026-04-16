@@ -1,0 +1,65 @@
+=== Running Simulated Journeys ===
+
+Running: Buying Under-sink System
+[productQA] intent=product_new (rule, 3ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=under_sink_ok budget=unspecified confidence=medium
+[product-new] recommendation: action=recommend primary=G3ARWDIH46 alt=—
+[productQA] intent=policy (rule, 4ms)
+[productQA] intent=policy (rule, 1ms)
+Running: Tami 4 Edge UV Lamp
+[productQA] intent=product_new (rule, 3ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=tami4_replacement constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=NRNKJDXEBK alt=—
+[productQA] intent=product_followup (rule, 2ms)
+[followup-agent] action=answer pattern=price sku=NRNKJDXEBK
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=send_link pattern=link sku=NRNKJDXEBK
+Running: ROP DOMO bad taste
+[productQA] intent=product_new (rule, 0ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=ro_system constraint=under_sink_ok budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=LW066GTE9R alt=—
+[productQA] intent=product_followup (rule, 0ms)
+[followup-agent] action=clarify pattern=none sku=LW066GTE9R
+Running: Whole house scale
+[productQA] intent=product_new (llm, 1246ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=appliance_scale constraint=no_constraint budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=avnit4 alt=—
+[productQA] intent=policy (rule, 0ms)
+[productQA] intent=policy (llm, 934ms)
+Running: Amiad Filter Leaking
+[productQA] intent=policy (llm, 1077ms)
+[productQA] intent=product_new (llm, 858ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=under_sink_ok budget=unspecified confidence=medium
+[product-new] recommendation: action=recommend primary=G3ARWDIH46 alt=—
+Running: Sanyo bar beeping
+[productQA] intent=policy (llm, 1263ms)
+[productQA] intent=guide (rule, 0ms)
+[guide] no confident match — honest fallback
+Running: Shipping and Warranty
+[productQA] intent=policy (rule, 0ms)
+Running: New Apartment Advice
+[productQA] intent=product_new (llm, 740ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=no_constraint budget=unspecified confidence=medium
+[product-new] recommendation: action=clarify primary=— alt=—
+[productQA] intent=product_new (llm, 739ms)
+[product-new] extraction gated=false
+[product-new] decision: use_case=drinking_water_filtration constraint=renter_no_drill budget=unspecified confidence=medium
+[product-new] recommendation: action=recommend primary=meri_top alt=22VN9ARUUX
+Running: Brita Pitcher Filters
+[productQA] intent=browse (rule, 0ms)
+[browse] no match — fall through
+[productQA] browse miss — redirecting to product_new
+[product-new] extraction gated=false
+[product-new] decision: use_case=pitcher_portable constraint=no_installation budget=unspecified confidence=high
+[product-new] recommendation: action=recommend primary=D9392HX9K3 alt=—
+Running: Aquaphor Tank Pressure
+[productQA] intent=policy (llm, 1119ms)
+[productQA] intent=policy (llm, 805ms)
+
+Report saved to: C:\Users\User\chatflow\merital-bot\webapp\test-reports\sim-insights-1776254919802.md
